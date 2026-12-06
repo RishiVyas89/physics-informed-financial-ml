@@ -1,0 +1,25 @@
+# D1 implementation audit
+
+## Prerequisites and leakage checks
+
+D1 ran on local main at 23af122ffcfe1f206f67f8c0586fc31b39130f78, equal to the local origin/main tracking ref. The D0 verification was repeated before financial fitting. The original .venv inventory and all 52 recorded Ridge and XGBoost research-file hashes matched before and after fitting. Both environments passed pip check. The isolated environment used Windows AMD64 CPython 3.14.6 and PyTorch 2.15.0+cpu, with two intra-op threads and one inter-op thread.
+
+The SHA-256 check preceded parsing of the 2,990 × 28 snapshot. Filtering on all 24 audited predictors retained 2,502 observations. The four inner/outer training sizes were 1232/1489, 1484/1741, 1736/1993 and 1988/2245. Each evaluation block had 252 rows. All eight boundaries are six session positions apart, leaving the five intervening sessions needed by the target. The 1,008 dates, folds and realized targets reproduce the conventional Ridge and both conventional XGBoost archives exactly. The same uncompressed session positions preserve the five-session scoring gap for inference. Zero original test observations were accessed. As in D0, verification of the last five targets relies on the frozen input and upstream split provenance.
+
+The pre-fit synthetic suite passed training-only scaling, first-epoch invariance to validation perturbations, outer-weight and selection invariance to scoring perturbations, scoring-target invariance of forecasts, early-stop checkpoint restoration and earliest ties, model ranking ties, fresh per-seed initialization, exact refit epoch counts, partial minibatches, dropout modes, inverse scaling, five-seed averaging, floor handling and independent metric calculations. It also tested split horizons, missing-session HAC and both gap and fold boundaries in bootstrap. The same-process adversarial fixtures were repeated in two fresh processes with identical digests. A post-fit test extension separately asserted outer-training means and variances with a larger synthetic outer partition and also passed in two fresh processes. Its weight and forecast digests are a0dc33477dd532bc5974c87503f05056ffe48904b35024c8377df5f1d4c1f694 and 0e66e5c5f58f30bb67bcd0ad62b4583539ca0e0e914baabb071add188699ad18.
+
+## Archived training and independent refits
+
+All 320 trials, 64 ensemble candidate scores and 20 outer fits were verified. The audit recalculated every checkpoint RMSE from retained predictions and compared all logged validation curves, best and stopping epochs, and optimizer step counts. It recalculated all candidate ensemble RMSEs from individual validation forecasts and verified all four ranks and winners using the frozen tie-breaks. Training and forecasts were finite. No negative or below-floor forecasts were observed across the conventional comparisons or seeds.
+
+A separate CPU process refitted the 20 winning inner candidate-seed combinations and all 20 outer models using the original training implementation. The selected inner epochs and predictions were exact. Outer weights, scaler means and scales, target scales, model metadata, reloaded model forecasts and archived arrays all matched exactly. This is deterministic refitting of the selected fits. Losing candidates were audited from their stored trajectories and predictions. They were not independently refitted. The audit used an independently expressed scorer and rank checks, not a second full MLP implementation.
+
+## Forecast and statistical checks
+
+All 5,040 seed predictions and 1,008 ensemble means were verified exactly against saved arrays. Pooled results were computed over individual origins. Archived conventional reference scores matched within relative tolerance 10⁻¹². RMSE, MAE and variance QLIKE matched separate formulas within relative tolerance 10⁻¹³. The 36 DM tests reproduced with a dense trading-session Bartlett kernel to absolute tolerance 10⁻¹². Holm matched statsmodels. The 27 bootstrap intervals use the audited paired routine. A direct index-based implementation reproduced its replicate means to relative tolerance 10⁻¹² and absolute tolerance 10⁻¹⁴, retaining each contiguous segment length.
+
+Market regime cutpoints used outer training observations and were applied once to the common scoring dates. The extreme set is retrospective. Figure values come from the audited tables. The representative curves use the prescribed first seed in each fold's selected configuration. Dated forecasts, per-origin errors, memberships and fitted objects were kept in ignored paths. No protocol change or financial rerun was required to resolve an audit defect.
+
+## Status
+
+D1 is complete and ready for independent research review. The only modified tracked file is the D0 ignore file. D1 scripts, documentation updates, aggregate CSVs and figures remain unstaged. The five pre-existing unrelated untracked files remain local. The conventional architecture and ensemble are suitable as a controlled comparison for D2 under the same sample, budgets and loss definitions. Further work requires separate review.

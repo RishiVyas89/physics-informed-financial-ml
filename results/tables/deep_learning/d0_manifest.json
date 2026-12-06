@@ -1,0 +1,182 @@
+{
+  "reference_commit": "23af122ffcfe1f206f67f8c0586fc31b39130f78",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "architecture": "AMD64",
+  "abi": "cp314-win_amd64",
+  "python_tag": "cpython-314",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hardware": {
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "physical_cores": 14,
+    "logical_processors": 20,
+    "os": "Microsoft Windows 11 Home Single Language",
+    "os_version": "10.0.26300",
+    "os_architecture": "64-bit",
+    "visible_memory_KiB": 16391664,
+    "available_memory_KiB_at_D0_sampling": 824692,
+    "graphics": "Intel(R) Iris(R) Xe Graphics"
+  },
+  "pip_check": {
+    "original": "No broken requirements found.",
+    "dl": "No broken requirements found."
+  },
+  "installed": [
+    "cloudpickle==3.1.2",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "filelock==4.2.4",
+    "fonttools==4.66.1",
+    "formulaic==1.2.2",
+    "fsspec==2026.9.0",
+    "interface_meta==2.0.1",
+    "Jinja2==3.1.6",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "MarkupSafe==3.0.3",
+    "matplotlib==3.11.2",
+    "mpmath==1.3.0",
+    "narwhals==2.27.1",
+    "networkx==3.7",
+    "numpy==2.5.4",
+    "packaging==26.3",
+    "pandas==3.0.6",
+    "patsy==1.0.3",
+    "pillow==12.3.0",
+    "pip==26.1.2",
+    "pyparsing==3.3.3",
+    "python-dateutil==2.9.0.post0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "setuptools==78.1.0",
+    "six==1.17.0",
+    "statsmodels==0.15.0",
+    "sympy==1.14.0",
+    "threadpoolctl==3.7.0",
+    "torch==2.15.0+cpu",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5",
+    "wrapt==2.5.0",
+    "xgboost==3.4.1"
+  ],
+  "development": {
+    "sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+    "shape": [
+      2990,
+      28
+    ],
+    "candidate_predictors": 24,
+    "matched": 2502,
+    "labels": {
+      "train": 1946,
+      "val": 556
+    },
+    "cutoff": "2023-03-21",
+    "target": "RV5_target",
+    "origins": 1008,
+    "folds": [
+      {
+        "fold": 1,
+        "inner_train": 1232,
+        "inner_validation": 252,
+        "outer_train": 1489,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2019-03-14",
+        "score_end": "2020-03-12"
+      },
+      {
+        "fold": 2,
+        "inner_train": 1484,
+        "inner_validation": 252,
+        "outer_train": 1741,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2020-03-13",
+        "score_end": "2021-03-19"
+      },
+      {
+        "fold": 3,
+        "inner_train": 1736,
+        "inner_validation": 252,
+        "outer_train": 1993,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2021-03-22",
+        "score_end": "2022-03-18"
+      },
+      {
+        "fold": 4,
+        "inner_train": 1988,
+        "inner_validation": 252,
+        "outer_train": 2245,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2022-03-21",
+        "score_end": "2023-03-21"
+      }
+    ],
+    "missing_scoring_sessions": 5,
+    "references": [
+      "Ridge conventional",
+      "X0 fixed",
+      "X1 tuned",
+      "X1-X10 tuned and fixed physics archives"
+    ]
+  },
+  "smoke": [
+    {
+      "seconds": 0.2893839000025764,
+      "initial_mse": 1.3178529739379883,
+      "final_mse": 0.016481367871165276,
+      "state_prediction_lstm_digest": "13ce519afadfd08bf7037fd95a84435aa46ed72663423ab09440b81027abe6ab",
+      "torch": "2.15.0+cpu",
+      "cuda_available": false,
+      "cuda_build": null,
+      "threads": 2,
+      "interop_threads": 1,
+      "deterministic": true,
+      "batch_size": 64,
+      "epochs": 10,
+      "examples": 1536,
+      "steps": 240
+    },
+    {
+      "seconds": 0.5159480000147596,
+      "initial_mse": 1.3178529739379883,
+      "final_mse": 0.016481367871165276,
+      "state_prediction_lstm_digest": "13ce519afadfd08bf7037fd95a84435aa46ed72663423ab09440b81027abe6ab",
+      "torch": "2.15.0+cpu",
+      "cuda_available": false,
+      "cuda_build": null,
+      "threads": 2,
+      "interop_threads": 1,
+      "deterministic": true,
+      "batch_size": 64,
+      "epochs": 10,
+      "examples": 1536,
+      "steps": 240
+    }
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "smoke_seed": 42,
+  "historical_files_verified": 52,
+  "original_freeze_unchanged": true
+}

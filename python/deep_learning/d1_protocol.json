@@ -1,0 +1,257 @@
+{
+  "phase": "D1 conventional MLP; design only",
+  "reference_commit": "23af122ffcfe1f206f67f8c0586fc31b39130f78",
+  "target": "RV5_target",
+  "features": [
+    "r",
+    "r_lag1",
+    "r_lag2",
+    "abs_r",
+    "RV5_past",
+    "RV22_past",
+    "sigma20",
+    "M10"
+  ],
+  "grid": [
+    {
+      "id": 1,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0
+    },
+    {
+      "id": 2,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0.1
+    },
+    {
+      "id": 3,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "dropout": 0
+    },
+    {
+      "id": 4,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "dropout": 0.1
+    },
+    {
+      "id": 5,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "dropout": 0
+    },
+    {
+      "id": 6,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "dropout": 0.1
+    },
+    {
+      "id": 7,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "dropout": 0
+    },
+    {
+      "id": 8,
+      "hidden": [
+        16
+      ],
+      "parameters": 161,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "dropout": 0.1
+    },
+    {
+      "id": 9,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0
+    },
+    {
+      "id": 10,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0.1
+    },
+    {
+      "id": 11,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "dropout": 0
+    },
+    {
+      "id": 12,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "dropout": 0.1
+    },
+    {
+      "id": 13,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "dropout": 0
+    },
+    {
+      "id": 14,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "dropout": 0.1
+    },
+    {
+      "id": 15,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "dropout": 0
+    },
+    {
+      "id": 16,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "dropout": 0.1
+    }
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "device": "cpu",
+  "threads": 2,
+  "interop_threads": 1,
+  "deterministic_algorithms": true,
+  "training_dtype": "float32",
+  "metric_dtype": "float64",
+  "batch_size": 64,
+  "epochs_max": 200,
+  "patience": 20,
+  "min_delta": 0,
+  "inner_fits": 320,
+  "outer_refits": 20,
+  "objective": "mean squared error on y / training mean(y)",
+  "checkpoint": "earliest strictly lowest original-unit validation RMSE per seed",
+  "selection": [
+    "minimum RMSE of arithmetic mean of five checkpoint forecasts",
+    "fewer parameters",
+    "lowest grid id"
+  ],
+  "aggregation": "arithmetic mean of five raw original-unit predictions per origin",
+  "optimizer": {
+    "name": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decay_bias": true
+  },
+  "init": "Linear.reset_parameters; independent uniform(-1/sqrt(fan_in),1/sqrt(fan_in)) weights and biases",
+  "preprocessing": "training-only StandardScaler with_mean=True, with_std=True; target divided by positive training mean",
+  "rng": "seed Python, NumPy and torch at start of every fit; independent CPU torch.Generator seeded with same seed for randperm each epoch; keep generator state across epochs",
+  "statistics": {
+    "references": [
+      "conventional Ridge",
+      "X0 fixed conventional",
+      "X1 tuned conventional"
+    ],
+    "losses": [
+      "SE",
+      "AE",
+      "variance QLIKE"
+    ],
+    "floor": 1e-06,
+    "hac_lags": [
+      4,
+      10,
+      20,
+      40
+    ],
+    "holm_family": 36,
+    "bootstrap_blocks": [
+      5,
+      20,
+      60
+    ],
+    "bootstrap_reps": 5000,
+    "bootstrap_seed": 42
+  }
+}

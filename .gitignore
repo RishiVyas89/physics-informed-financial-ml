@@ -36,3 +36,7 @@ desktop.ini
 /results/tables/xgboost/physics/x10_attributions.pdf
 /results/tables/xgboost/physics/x10_attributions.png
 /results/tables/xgboost/physics/*.ubj
+
+# Isolated neural environment and private observation-level outputs
+/.venv-dl/
+/results/tables/deep_learning/private/

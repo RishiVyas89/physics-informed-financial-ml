@@ -1,0 +1,162 @@
+{
+  "reference_commit": "23af122ffcfe1f206f67f8c0586fc31b39130f78",
+  "protocol_sha256": "e26df69a54f147e202867f9909d8fe756b3da27d1b38b147b2487579b671d48b",
+  "development": {
+    "sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+    "shape": [
+      2990,
+      28
+    ],
+    "candidate_predictors": 24,
+    "matched": 2502,
+    "labels": {
+      "train": 1946,
+      "val": 556
+    },
+    "cutoff": "2023-03-21",
+    "target": "RV5_target",
+    "origins": 1008,
+    "folds": [
+      {
+        "fold": 1,
+        "inner_train": 1232,
+        "inner_validation": 252,
+        "outer_train": 1489,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2019-03-14",
+        "score_end": "2020-03-12"
+      },
+      {
+        "fold": 2,
+        "inner_train": 1484,
+        "inner_validation": 252,
+        "outer_train": 1741,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2020-03-13",
+        "score_end": "2021-03-19"
+      },
+      {
+        "fold": 3,
+        "inner_train": 1736,
+        "inner_validation": 252,
+        "outer_train": 1993,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2021-03-22",
+        "score_end": "2022-03-18"
+      },
+      {
+        "fold": 4,
+        "inner_train": 1988,
+        "inner_validation": 252,
+        "outer_train": 2245,
+        "outer_score": 252,
+        "session_distances": [
+          6,
+          6
+        ],
+        "score_start": "2022-03-21",
+        "score_end": "2023-03-21"
+      }
+    ],
+    "missing_scoring_sessions": 5,
+    "references": [
+      "Ridge conventional",
+      "X0 fixed",
+      "X1 tuned",
+      "X1-X10 tuned and fixed physics archives"
+    ]
+  },
+  "environment": [
+    "cloudpickle==3.1.2",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "filelock==4.2.4",
+    "fonttools==4.66.1",
+    "formulaic==1.2.2",
+    "fsspec==2026.9.0",
+    "interface_meta==2.0.1",
+    "Jinja2==3.1.6",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "MarkupSafe==3.0.3",
+    "matplotlib==3.11.2",
+    "mpmath==1.3.0",
+    "narwhals==2.27.1",
+    "networkx==3.7",
+    "numpy==2.5.4",
+    "packaging==26.3",
+    "pandas==3.0.6",
+    "patsy==1.0.3",
+    "pillow==12.3.0",
+    "pip==26.1.2",
+    "pyparsing==3.3.3",
+    "python-dateutil==2.9.0.post0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "setuptools==78.1.0",
+    "six==1.17.0",
+    "statsmodels==0.15.0",
+    "sympy==1.14.0",
+    "threadpoolctl==3.7.0",
+    "torch==2.15.0+cpu",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5",
+    "wrapt==2.5.0",
+    "xgboost==3.4.1"
+  ],
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "hardware": {
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "physical_cores": 14,
+    "logical_processors": 20,
+    "os": "Microsoft Windows 11 Home Single Language",
+    "os_version": "10.0.26300",
+    "os_architecture": "64-bit",
+    "visible_memory_KiB": 16391664,
+    "available_memory_KiB_at_D0_sampling": 824692,
+    "graphics": "Intel(R) Iris(R) Xe Graphics"
+  },
+  "available_ram_before_run_bytes": 2587365376,
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "threads": 2,
+  "interop_threads": 1,
+  "artifact_hashes_verified": 52,
+  "counts": {
+    "inner": 320,
+    "candidates": 64,
+    "outer": 20,
+    "seed_forecasts": 5040,
+    "ensemble": 1008,
+    "dm": 36,
+    "bootstrap": 27
+  },
+  "source_sha256": {
+    "evaluate_d1.py": "f0d289aa84ac61484f02e1de8e732076222a632b22bf626bcecc0f9dc89209d4",
+    "mlp.py": "517a6dc517237700840b54ce6ea509fe068436e6893dcda059a676c0bcbeb7d0",
+    "plot_d1.py": "9363e0c4051b820523fc6cf95d460c4535d0753d6873cd6582963c2dcbac0663",
+    "report_d1.py": "c519b7434a948dea22eddb52a16565550ab97d2350ab40753197131a21438b69",
+    "run_d1.py": "a751eea3973d38ad6cc468769486a4d700a602a790d2f5d58ba5618162a0a2a1",
+    "synthetic_smoke.py": "0146c61f37d1f5371341981dca39dcd9fdad31d70413186a2e1d1a949b44984b",
+    "test_d1.py": "9b5b5f53a9b29929443513dd638a45b9563d51b34d0e4a423f87d50847b7ce16",
+    "verify_development.py": "bf637c0c900945799dc599f3f5532851d936d48cc21a605cc2b67b63e8dc493b",
+    "verify_environment.py": "aefe22a9f5fe5005e7ce66ee7997fc6f10a66232f128288a9ee6bcc6ef065a12"
+  }
+}

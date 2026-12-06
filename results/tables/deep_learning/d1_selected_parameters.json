@@ -1,0 +1,86 @@
+{
+  "1": {
+    "winner": {
+      "id": 11,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "dropout": 0,
+      "ensemble_rmse": 0.008482263211523617
+    },
+    "epochs": [
+      27,
+      36,
+      27,
+      43,
+      26
+    ]
+  },
+  "2": {
+    "winner": {
+      "id": 9,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0,
+      "ensemble_rmse": 0.01208937607829702
+    },
+    "epochs": [
+      6,
+      5,
+      3,
+      4,
+      3
+    ]
+  },
+  "3": {
+    "winner": {
+      "id": 9,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0,
+      "ensemble_rmse": 0.020341204740244045
+    },
+    "epochs": [
+      6,
+      10,
+      10,
+      9,
+      15
+    ]
+  },
+  "4": {
+    "winner": {
+      "id": 13,
+      "hidden": [
+        32,
+        16
+      ],
+      "parameters": 833,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "dropout": 0,
+      "ensemble_rmse": 0.006732155912354434
+    },
+    "epochs": [
+      114,
+      159,
+      131,
+      161,
+      16
+    ]
+  }
+}

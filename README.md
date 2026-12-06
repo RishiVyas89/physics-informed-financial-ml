@@ -45,3 +45,7 @@ docs/                data log, notes
 Ridge had lower RMSE in all ten matched comparisons. Absolute Hurst was the only augmentation to improve both fixed and tuned XGBoost RMSE. Its tuned RMSE fell by 3.56% and variance QLIKE by 21.67%. None of the 228 paired tests passed global Holm correction at 5%.
 
 The phase uses private development snapshots through 21 March 2023. Its clean-checkout instructions regenerate the forecast archives and boosters. The original test period was previously evaluated for Hurst alone in the physics phase and remains excluded from further development. [Results](results/tables/xgboost/physics/results.md) · [Reproduction and methods](results/tables/xgboost/physics/methodology.md) · [Implementation audit](results/tables/xgboost/physics/audit.md)
+
+## Conventional neural forecasting
+
+The D0–D1 checkpoint covers deterministic CPU environment verification and the five-seed conventional MLP. On 1,008 development origins, the MLP had lower QLIKE than all three conventional references, higher RMSE than Ridge and slightly lower RMSE than both XGBoost models. None of the 36 D1 DM tests passed global Holm correction at 5%. The original test period remains excluded. [D1 results](results/tables/deep_learning/d1_results.md) · [Audit](results/tables/deep_learning/d1_audit.md) · [Private inputs and reproduction](docs/deep_learning_methodology.md)
