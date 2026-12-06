@@ -28,7 +28,7 @@ results/models/      trained models (git-ignored)
 docs/                data log, notes
 ```
 
-## Reproducing the results
+## Reproducing the original baseline
 1. `pip install yfinance pandas openpyxl`
 2. `python python/download_sp500.py`, then move `SP500_2011_2026.csv` into `data/raw/`
 3. Evaluate `mathematica/01_Data_Collection_and_EDA.nb` and `02_Feature_Engineering.nb` in Mathematica 13.0
@@ -38,5 +38,10 @@ docs/                data log, notes
 ## Progress
 - [x] Milestone 1: data collection, validation, log returns, stylized facts, realized volatility, target construction and aligned dataset
 - [x] Feature engineering (`features_v1`, leakage-tested) and baseline ML pipeline: naive, HAR, linear, Ridge, Random Forest, XGBoost. Best test RMSE ≈ 0.77 of naive (R²_oos ≈ 0.38); see [`docs/methodology.md`](docs/methodology.md)
-- [ ] Physics-inspired features and physics-augmented models
-- [ ] Advanced models, explainability, regime analysis
+- [x] Development-only Ridge and XGBoost physics ablations, paired inference, regime analysis and native TreeSHAP.
+
+## Development-only physics forecasting
+
+Ridge had lower RMSE in all ten matched comparisons. Absolute Hurst was the only augmentation to improve both fixed and tuned XGBoost RMSE. Its tuned RMSE fell by 3.56% and variance QLIKE by 21.67%. None of the 228 paired tests passed global Holm correction at 5%.
+
+The phase uses private development snapshots through 21 March 2023. Its clean-checkout instructions regenerate the forecast archives and boosters. The original test period was previously evaluated for Hurst alone in the physics phase and remains excluded from further development. [Results](results/tables/xgboost/physics/results.md) · [Reproduction and methods](results/tables/xgboost/physics/methodology.md) · [Implementation audit](results/tables/xgboost/physics/audit.md)

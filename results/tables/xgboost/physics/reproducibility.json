@@ -1,0 +1,389 @@
+{
+  "source_commit_before_phase": "8d7334d782a702d3311c1ddbe7e291f590f4cea9",
+  "phase": "Development-only matched Ridge and XGBoost physics forecasting",
+  "development_cutoff": "2023-03-21",
+  "original_test_start": "2023-03-29",
+  "private_required_inputs": {
+    "data/processed/ml_dataset_v1_all_physics_dev.csv": {
+      "sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+      "dimensions": [
+        2990,
+        28
+      ]
+    },
+    "data/processed/ml_dataset_v1_physics_dev.csv": {
+      "sha256": "8eda17643a228dbb53a6e0ca9635ce632e42f1d504e871eb4d8c623614f50178",
+      "dimensions": [
+        2990,
+        24
+      ]
+    }
+  },
+  "environment": {
+    "platform": "Windows AMD64",
+    "python": "3.14.6",
+    "dependencies": {
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.66.1",
+      "formulaic": "1.2.2",
+      "interface_meta": "2.0.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.27.1",
+      "numpy": "2.5.4",
+      "packaging": "26.3",
+      "pandas": "3.0.6",
+      "patsy": "1.0.3",
+      "pillow": "12.3.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "2.9.0.post0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "six": "1.17.0",
+      "statsmodels": "0.15.0",
+      "threadpoolctl": "3.7.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.5",
+      "wrapt": "2.5.0",
+      "xgboost": "3.4.1"
+    }
+  },
+  "seeds": {
+    "xgboost": 42,
+    "paired_moving_block_bootstrap": 42,
+    "ridge": "deterministic StandardScaler and Ridge"
+  },
+  "matched_sample": {
+    "development": 2502,
+    "train_label": 1946,
+    "validation_label": 556,
+    "outer_folds": 4,
+    "outer_scoring_per_fold": 252,
+    "inner_validation_per_fold": 252,
+    "purge_trading_sessions": 5,
+    "scoring_origins": 1008,
+    "first_scoring_origin": "2019-03-14"
+  },
+  "target": "RV5_target = sqrt(sum of squared daily log returns at t+1 through t+5), unannualized.",
+  "feature_definitions": {
+    "r": "log(Close[t]/Close[t-1])",
+    "r_lag1": "r[t-1]",
+    "r_lag2": "r[t-2]",
+    "abs_r": "abs(r[t])",
+    "RV5_past": "sqrt(sum of squared returns over 5 sessions ending at t)",
+    "RV22_past": "sqrt(sum of squared returns over 22 sessions ending at t)",
+    "sigma20": "sample standard deviation of the last 20 returns including t, ddof=1",
+    "M10": "log(Close[t]/Close[t-10])",
+    "hurst_{r,abs_r}_{252,504}": "DFA-1 slope on signed or absolute returns over the trailing window ending at t. Demeaned integrated profile, linear detrending, 20 log-spaced candidate sizes from 10 to floor(window/4); floor and deduplicate sizes.",
+    "pe_{r,abs_r}_{252,504}_m{3,4}": "Normalized ordinal-pattern entropy on signed or absolute returns ending at t-1, embedding order 3 or 4, delay 1, divided by log(order!).",
+    "diff_{raw,centered}_{252,504}": "Slope of log mean squared displacement versus log session scale, using accumulated returns over trailing windows ending at t-1 and scales 1, 2, 4, 8, 16. Centered variant subtracts the within-scale displacement mean before squaring."
+  },
+  "ordered_xgboost_columns": {
+    "X1": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10"
+    ],
+    "X2": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "hurst_r_252",
+      "hurst_r_504",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504"
+    ],
+    "X3": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504"
+    ],
+    "X4": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "pe_r_252_m3",
+      "pe_r_252_m4",
+      "pe_r_504_m3",
+      "pe_r_504_m4",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4"
+    ],
+    "X5": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4"
+    ],
+    "X6": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "diff_raw_252",
+      "diff_raw_504",
+      "diff_centered_252",
+      "diff_centered_504"
+    ],
+    "X7": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "diff_raw_252",
+      "diff_raw_504"
+    ],
+    "X8": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4"
+    ],
+    "X9": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4",
+      "diff_raw_252",
+      "diff_raw_504"
+    ],
+    "X10": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "pe_r_252_m3",
+      "pe_r_252_m4",
+      "pe_r_504_m3",
+      "pe_r_504_m4",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4",
+      "hurst_r_252",
+      "hurst_r_504",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504",
+      "diff_raw_252",
+      "diff_raw_504",
+      "diff_centered_252",
+      "diff_centered_504"
+    ]
+  },
+  "ridge_definitions": [
+    "python/evaluate_physics_combined.py",
+    "python/evaluate_diffusion_combined.py",
+    "python/walk_forward_pe.py"
+  ],
+  "ridge_alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ],
+  "xgboost_settings": {
+    "base_parameters": {
+      "objective": "reg:squarederror",
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "min_child_weight": 5,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "tree_method": "hist",
+      "device": "cpu",
+      "random_state": 42,
+      "n_jobs": 2,
+      "verbosity": 0
+    },
+    "search_grid": {
+      "max_depth": [
+        1,
+        2,
+        3
+      ],
+      "n_estimators": [
+        100,
+        300
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ],
+      "min_child_weight": [
+        1,
+        5
+      ],
+      "reg_lambda": [
+        1.0,
+        10.0
+      ]
+    },
+    "selection_metric": "Inner RMSE",
+    "candidates_per_fold": 48,
+    "selected_parameters": {
+      "1": {
+        "max_depth": 3,
+        "n_estimators": 300,
+        "learning_rate": 0.03,
+        "min_child_weight": 5,
+        "reg_lambda": 10.0,
+        "inner_rmse": 0.00863776759983538
+      },
+      "2": {
+        "max_depth": 1,
+        "n_estimators": 300,
+        "learning_rate": 0.1,
+        "min_child_weight": 5,
+        "reg_lambda": 1.0,
+        "inner_rmse": 0.013608044689673436
+      },
+      "3": {
+        "max_depth": 1,
+        "n_estimators": 300,
+        "learning_rate": 0.1,
+        "min_child_weight": 1,
+        "reg_lambda": 10.0,
+        "inner_rmse": 0.02790932239382867
+      },
+      "4": {
+        "max_depth": 2,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "min_child_weight": 1,
+        "reg_lambda": 1.0,
+        "inner_rmse": 0.00657041175035847
+      }
+    },
+    "features": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10"
+    ],
+    "outer_folds": 4,
+    "inner_validation_rows": 252,
+    "purge": 5
+  },
+  "inference": {
+    "hac_lags_in_trading_sessions": [
+      4,
+      10,
+      20,
+      40
+    ],
+    "comparisons": 19,
+    "holm_family_size": 228,
+    "bootstrap_block_lengths": [
+      5,
+      20,
+      60
+    ],
+    "bootstrap_replicates": 5000,
+    "continuous_within_fold_run_lengths": [
+      252,
+      200,
+      52,
+      252,
+      252
+    ],
+    "short_run_policy": "cap block length at run length; preserve run sample counts",
+    "forecast_floor_for_variance_qlike_only": 1e-06
+  },
+  "commands_from_repository_root": [
+    ".\\.venv\\Scripts\\python.exe python/walk_forward_xgboost.py",
+    ".\\.venv\\Scripts\\python.exe python/tune_xgboost.py",
+    ".\\.venv\\Scripts\\python.exe python/evaluate_xgboost_physics.py",
+    ".\\.venv\\Scripts\\python.exe python/audit_xgboost_physics.py",
+    ".\\.venv\\Scripts\\python.exe python/validate_xgboost_physics.py",
+    ".\\.venv\\Scripts\\python.exe python/diagnose_xgboost_physics.py",
+    ".\\.venv\\Scripts\\python.exe python/verify_xgboost_research.py"
+  ],
+  "audit_limit": "Losing hyperparameter candidates were not independently retrained during the final implementation audit. A pipeline replay uses the original tuning implementation.",
+  "optional_ridge_rebuild_in_separate_scratch_checkout": {
+    "private_inputs": "same two development CSVs",
+    "prior_tracked_reference": "results/tables/pe_walk_forward_predictions.csv",
+    "commands": [
+      ".\\.venv\\Scripts\\python.exe python/evaluate_physics_combined.py",
+      ".\\.venv\\Scripts\\python.exe python/evaluate_diffusion_combined.py"
+    ],
+    "order": "Run before the XGBoost sequence only when independently rebuilding the archived Ridge comparisons. These scripts write to tracked Ridge output paths in the scratch checkout."
+  }
+}

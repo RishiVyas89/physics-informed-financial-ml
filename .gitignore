@@ -26,3 +26,13 @@ venv/
 .DS_Store
 Thumbs.db
 desktop.ini
+# Development-only XGBoost outputs kept in private research storage
+/results/tables/xgboost/*_predictions.csv
+/results/tables/xgboost/physics/*predictions.csv
+/results/tables/xgboost/physics/*floored.csv
+/results/tables/xgboost/physics/regime_observations.csv
+/results/tables/xgboost/physics/shap_dependence.csv.gz
+/results/tables/xgboost/physics/tails.csv
+/results/tables/xgboost/physics/x10_attributions.pdf
+/results/tables/xgboost/physics/x10_attributions.png
+/results/tables/xgboost/physics/*.ubj
