@@ -49,3 +49,7 @@ The phase uses private development snapshots through 21 March 2023. Its clean-ch
 ## Conventional neural forecasting
 
 The D0–D1 checkpoint covers deterministic CPU environment verification and the five-seed conventional MLP. On 1,008 development origins, the MLP had lower QLIKE than all three conventional references, higher RMSE than Ridge and slightly lower RMSE than both XGBoost models. None of the 36 D1 DM tests passed global Holm correction at 5%. The original test period remains excluded. [D1 results](results/tables/deep_learning/d1_results.md) · [Audit](results/tables/deep_learning/d1_audit.md) · [Private inputs and reproduction](docs/deep_learning_methodology.md)
+
+## Physics-enhanced neural forecasting
+
+Across the same 1,008 development origins, none of the nine tuned feature augmentations improved conventional MLP RMSE or MAE. M9 reduced tuned QLIKE by 3.24%. All 42 of the 108 DM tests significant after global Holm correction favored the conventional MLP. Under the inherited D1 settings, M6 reduced RMSE by 5.18% and MAE by 0.91% while increasing QLIKE by 12.38%. The controlled and retrospective extreme-volatility comparisons are descriptive. The original test period remains excluded. [D2 results](results/tables/deep_learning/d2_results.md) · [Audit](results/tables/deep_learning/d2_audit.md) · [Reproduction](docs/d2_methodology.md)

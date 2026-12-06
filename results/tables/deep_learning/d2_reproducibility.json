@@ -1,0 +1,67 @@
+{
+  "signature": {
+    "code": {
+      "evaluate_xgboost_physics.py": "aefc7eb4079a9136eadfa1ce68f3891c4cc5a5a1793cfc34a720185b3ed372b1",
+      "metrics.py": "53e58a18371bdd45b2522cc1061293ab355964b4aec7c6470f77c6cef3c53a0a",
+      "mlp.py": "517a6dc517237700840b54ce6ea509fe068436e6893dcda059a676c0bcbeb7d0",
+      "run_d1.py": "48240fdbd382b830ae985002ef4ec29986c18d3d477846d0fb456cbe59230128",
+      "run_d2.py": "9e922fb23c3956ae01ebbaaf84abff0dbc717b3a059d0467a978691d6b0a1250",
+      "verify_development.py": "bf637c0c900945799dc599f3f5532851d936d48cc21a605cc2b67b63e8dc493b",
+      "walk_forward_xgboost.py": "be2ea7d3ff19f2d9d0b71a8ef516a7785fa331926b9b53bf660232041921b798"
+    },
+    "packages": [
+      "cloudpickle==3.1.2",
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "filelock==4.2.4",
+      "fonttools==4.66.1",
+      "formulaic==1.2.2",
+      "fsspec==2026.9.0",
+      "interface_meta==2.0.1",
+      "Jinja2==3.1.6",
+      "joblib==1.6.0",
+      "kiwisolver==1.5.1",
+      "MarkupSafe==3.0.3",
+      "matplotlib==3.11.2",
+      "mpmath==1.3.0",
+      "narwhals==2.27.1",
+      "networkx==3.7",
+      "numpy==2.5.4",
+      "packaging==26.3",
+      "pandas==3.0.6",
+      "patsy==1.0.3",
+      "pillow==12.3.0",
+      "pip==26.1.2",
+      "pyparsing==3.3.3",
+      "python-dateutil==2.9.0.post0",
+      "scikit-learn==1.9.1",
+      "scipy==1.18.1",
+      "setuptools==78.1.0",
+      "six==1.17.0",
+      "statsmodels==0.15.0",
+      "sympy==1.14.0",
+      "threadpoolctl==3.7.0",
+      "torch==2.15.0+cpu",
+      "typing_extensions==4.16.0",
+      "tzdata==2026.5",
+      "wrapt==2.5.0",
+      "xgboost==3.4.1"
+    ],
+    "protocol": "e02278a24f9880feddd5af893bdd381e74d457a1afa0f71a175329ab79db4263",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "PYTHONHASHSEED": "42"
+    }
+  },
+  "database_bytes": 19173376,
+  "original_environment_preserved": true,
+  "historical_hashes_verified": 52,
+  "counts": {
+    "inner": 2880,
+    "outer": 360,
+    "dm": 108,
+    "bootstrap": 81
+  }
+}
