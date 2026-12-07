@@ -1,0 +1,11 @@
+{
+  "phase": "D3-B",
+  "approval": "Explicit authorization of the D3-A candidate, including the secondary control and bounded audit",
+  "frozen_protocol": "python/deep_learning/d3_protocol.json",
+  "candidate_sha256": "10257d5f1cfcbff60b63a08b0beb2fe36fd1c55849d19e9603afb21937d58499",
+  "frozen_sha256": "10257d5f1cfcbff60b63a08b0beb2fe36fd1c55849d19e9603afb21937d58499",
+  "parent": "abbdb7ffa3710c5727641a2373cf21ed120fe163",
+  "original_fits": 380,
+  "replay_limit": 21,
+  "budget_hours": 6
+}

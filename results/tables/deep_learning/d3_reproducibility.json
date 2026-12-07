@@ -1,0 +1,219 @@
+{
+  "signature": {
+    "code": {
+      "d3_protocol.json": "10257d5f1cfcbff60b63a08b0beb2fe36fd1c55849d19e9603afb21937d58499",
+      "lstm.py": "6115e0d391d52c07377749297d24bd290d6b2cb2c14d32787cd153e00af4fe6c",
+      "mlp.py": "517a6dc517237700840b54ce6ea509fe068436e6893dcda059a676c0bcbeb7d0",
+      "run_d3.py": "ec36986e43dc6d000d333853dd38282e9041d4f09a1d5abd9e9da9451ede67fc",
+      "sequence_data.py": "e06153357cf5bb74cb4a8dac1a1052fc8977f98c8b81edc939c7bacbf32661ac"
+    },
+    "dataset": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+    "environment": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "PYTHONHASHSEED": "42"
+    },
+    "maps": "dfe85b3bc334d8d22917763715b862e45a667bc9d86e43b29bdd3b1eefa7c352",
+    "packages": [
+      "cloudpickle==3.1.2",
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "filelock==4.2.4",
+      "fonttools==4.66.1",
+      "formulaic==1.2.2",
+      "fsspec==2026.9.0",
+      "interface_meta==2.0.1",
+      "Jinja2==3.1.6",
+      "joblib==1.6.0",
+      "kiwisolver==1.5.1",
+      "MarkupSafe==3.0.3",
+      "matplotlib==3.11.2",
+      "mpmath==1.3.0",
+      "narwhals==2.27.1",
+      "networkx==3.7",
+      "numpy==2.5.4",
+      "packaging==26.3",
+      "pandas==3.0.6",
+      "patsy==1.0.3",
+      "pillow==12.3.0",
+      "pip==26.1.2",
+      "pyparsing==3.3.3",
+      "python-dateutil==2.9.0.post0",
+      "scikit-learn==1.9.1",
+      "scipy==1.18.1",
+      "setuptools==78.1.0",
+      "six==1.17.0",
+      "statsmodels==0.15.0",
+      "sympy==1.14.0",
+      "threadpoolctl==3.7.0",
+      "torch==2.15.0+cpu",
+      "typing_extensions==4.16.0",
+      "tzdata==2026.5",
+      "wrapt==2.5.0",
+      "xgboost==3.4.1"
+    ],
+    "parent": "abbdb7ffa3710c5727641a2373cf21ed120fe163",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "development_shape": [
+    2990,
+    28
+  ],
+  "matched": 2502,
+  "scoring_origins": 1008,
+  "folds": 4,
+  "cutoff": "2023-03-21",
+  "private_reference_sha256": {
+    "results/tables/deep_learning/private/d1/fold1_forecasts.csv": "4bc6305bdc27415ae26952eed960eb4de690238b01618fbeaeaf34488847e15a",
+    "results/tables/deep_learning/private/d1/fold2_forecasts.csv": "fefa58fe86f777d586ad93431bbe55b40510ed70824dba9e8b5b51c72a5deb15",
+    "results/tables/deep_learning/private/d1/fold3_forecasts.csv": "88d30ad540282d5a02fd9dcb89323237ede5d657a970dde0939d0f0f5553248f",
+    "results/tables/deep_learning/private/d1/fold4_forecasts.csv": "48020f876f92118575203be7bb7a53a5cb4ea1df7cc1bb787ec53c1121f091e7",
+    "results/tables/deep_learning/private/d1/fold1_selected.json": "7bfe40cf3443949f2eab86eccb95ece12c28b23efaa389350e239f0718ea6381",
+    "results/tables/deep_learning/private/d1/fold2_selected.json": "b68b3817e0f753336476c4ef5b47b1d5b9c949c03c46332b45622159ad28b0bb",
+    "results/tables/deep_learning/private/d1/fold3_selected.json": "8294346fde51030e58f421993ffc375123317855ca5df37e2a521faf0eba759f",
+    "results/tables/deep_learning/private/d1/fold4_selected.json": "68840c201d3f34205839cfd87a5ad780e77fc0122f184b8548fdffc895228d27",
+    "results/tables/xgboost/xgb_fixed_predictions.csv": "c7e6c1d623200e54ca6bd443c6b6fe3deab9978d1221ba8663dbd0bf8772280d",
+    "results/tables/xgboost/xgb_tuned_predictions.csv": "336992d65e75479307351783e5f0fccbf8ce5e0133e5d19d5a1ce593b532aa15",
+    "results/tables/xgboost/physics/predictions.csv": "ff8da95c4cd1074726dc59dd9ba44296e3763106990f6475c2ec25b21a4f3378",
+    "results/tables/xgboost/physics/fixed_predictions.csv": "92a55ec591e9d506ab3e9008a74738b3fdab7481964e3138510258e91bd8ed31"
+  },
+  "protocol_sha256": "10257d5f1cfcbff60b63a08b0beb2fe36fd1c55849d19e9603afb21937d58499",
+  "record_counts": {
+    "original": 380,
+    "independent_replay": 21
+  },
+  "replay_slots": [
+    [
+      1,
+      42,
+      1
+    ],
+    [
+      2,
+      123,
+      5
+    ],
+    [
+      3,
+      2026,
+      9
+    ],
+    [
+      4,
+      31415,
+      13
+    ],
+    [
+      4,
+      27182,
+      16
+    ]
+  ],
+  "replayed_keys": [
+    "2/lstm/inner/5/123",
+    "2/lstm/outer/6/123",
+    "2/flat/inner/6/123",
+    "2/flat/outer/6/123",
+    "3/lstm/inner/9/2026",
+    "3/lstm/outer/6/2026",
+    "3/flat/inner/6/2026",
+    "3/flat/outer/6/2026",
+    "4/lstm/inner/13/31415",
+    "4/lstm/inner/16/27182",
+    "4/lstm/outer/13/31415",
+    "4/flat/inner/13/31415",
+    "4/flat/outer/13/31415",
+    "4/lstm/outer/13/27182",
+    "4/flat/inner/13/27182",
+    "4/flat/outer/13/27182",
+    "1/lstm/inner/1/42",
+    "1/lstm/inner/10/42",
+    "1/lstm/outer/10/42",
+    "1/flat/inner/10/42",
+    "1/flat/outer/10/42"
+  ],
+  "runner_resources": [
+    {
+      "mode": "train",
+      "replayed": [],
+      "wall_seconds": 1478.0795997999994,
+      "peak_MiB": 423.64453125
+    },
+    {
+      "mode": "audit",
+      "replayed": [
+        "2/lstm/inner/5/123",
+        "2/lstm/outer/6/123",
+        "2/flat/inner/6/123",
+        "2/flat/outer/6/123",
+        "3/lstm/inner/9/2026",
+        "3/lstm/outer/6/2026",
+        "3/flat/inner/6/2026",
+        "3/flat/outer/6/2026",
+        "4/lstm/inner/13/31415",
+        "4/lstm/inner/16/27182",
+        "4/lstm/outer/13/31415",
+        "4/flat/inner/13/31415",
+        "4/flat/outer/13/31415",
+        "4/lstm/outer/13/27182",
+        "4/flat/inner/13/27182",
+        "4/flat/outer/13/27182"
+      ],
+      "wall_seconds": 22.146978199998557,
+      "peak_MiB": 437.76171875
+    },
+    {
+      "mode": "clean",
+      "replayed": [
+        "1/lstm/inner/1/42",
+        "1/lstm/inner/10/42",
+        "1/lstm/outer/10/42",
+        "1/flat/inner/10/42",
+        "1/flat/outer/10/42"
+      ],
+      "wall_seconds": 7.98029310000129,
+      "peak_MiB": 428.78125
+    }
+  ],
+  "analysis_sha256": {
+    "evaluate_d3.py": "e07ed0de7421f9c18afc2dc3fede5fbbaf7ffdc4c92069199d8c1e0dc673ca05",
+    "report_d3.py": "f5b94331af3b5d7543bf0e139d917b0ea5c3058392d9221ca888ede917bc9242",
+    "audit_d3.py": "df786b9e6e58b5bfe2b115e1f9ed12f4989740dbf373c18b97ffdc4a2a784c95"
+  },
+  "aggregate_sha256": {
+    "d3_approval.json": "5a2093306dba5c1830a8073967c1b825c8206616cd73000de710df767b54857f",
+    "d3_bootstrap.csv": "4da05a2f16acb50abcda19f6c037201fe880911da3e67ba73bb000c492eef322",
+    "d3_bootstrap_figure.pdf": "499f85e30da1b2e1a622800cbcf3c05f3ae85e6a045b290cd1c5f3e978489595",
+    "d3_bootstrap_figure.png": "3fc4b9c82a218fa5de30b34fce9767a19f0061f77b329be5ed18a6893d28585d",
+    "d3_configuration_scores.csv": "560f19909acb08b8a5704c785ca99d82ed7525df5b2e779229df807698d59606",
+    "d3_design_report.md": "329f5cd331cb05829f698b411f240c172f6616e346bbf4082e156f2ecaed4517",
+    "d3_dispersion.csv": "ac275c4710c6dbe94effd145aafc65e915e2619d97f1fb68f9313c4a823dff33",
+    "d3_dm.csv": "b0811f4ffac438b3fa934f1d65c19efbc1e32fec72960f744d54731d13182597",
+    "d3_eligibility.csv": "e8c4768e137d6b218f84d41c98f6e018e400876796138de700f578ac9d168720",
+    "d3_fold_figure.pdf": "880bce45eca11b7a1069c496e5814d45902ec11b739a9a0dfce753697f4fdd6a",
+    "d3_fold_figure.png": "9d4b532e30c4cfaf58268b375f07c08120aeb8ba59af0be40406a8ac8957c7bd",
+    "d3_folds.csv": "2d8502903ac4aff5902d2c2b808826f964026f4b6687188399605d3e222ea82e",
+    "d3_percent_differences.csv": "9b9977b5d3b6154cab938c08fac1048cea3c21bab1721f9984ec92eae605e550",
+    "d3_pooled.csv": "baa2a0f7a729d66422c00931d13c41194f5b77baf8121c51297ded848763bbd2",
+    "d3_pooled_figure.pdf": "eeb5c84604d191a1ef662733d667b3a76560009a768363b4d936755d2b6e0425",
+    "d3_pooled_figure.png": "bc342ec3b945dc6f8ff224cd439e5a55412aedda810335d8817d4f5421b4e636",
+    "d3_regimes.csv": "79572027e5b05985e160c3ebe39fa9a485aa99fceccb451f31b0fb6b30d89de2",
+    "d3_results.md": "c0aff2e022c9accc34462222d66ccc4e1b5dd248de33d23a951a7e9586871bdb",
+    "d3_seeds.csv": "5ce108460b1135f813408c9f0f44de28faac523c357207836b7f8b3ffa49edfb",
+    "d3_selected.csv": "7f049938ca6d597432455d7935e426150ede5b5c1d71b9733a6e8ba5c6f106af",
+    "d3_synthetic_benchmark.csv": "ff477bf9e16776092d33afa5804692b3bca147fa22c21ee8432b7c5611f0ed5e",
+    "d3_trials.csv": "ed30da8f7bacb4d30fd5dd6a1c382502786fbbff1553aafdf62cde2c974e041b"
+  },
+  "private_forecast_sha256": "9abbb39de3a670f618904e04987f3cdea88e4ee7bf89c0e237c14c9310eb8207",
+  "execution_order": [
+    "verify_development.py",
+    "verify_d3_design.py",
+    "test_d3.py",
+    "run_d3.py train",
+    "run_d3.py audit",
+    "evaluate_d3.py",
+    "isolated test_d3.py and run_d3.py clean",
+    "report_d3.py",
+    "audit_d3.py"
+  ]
+}

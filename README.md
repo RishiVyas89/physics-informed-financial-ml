@@ -53,3 +53,7 @@ The D0–D1 checkpoint covers deterministic CPU environment verification and the
 ## Physics-enhanced neural forecasting
 
 Across the same 1,008 development origins, none of the nine tuned feature augmentations improved conventional MLP RMSE or MAE. M9 reduced tuned QLIKE by 3.24%. All 42 of the 108 DM tests significant after global Holm correction favored the conventional MLP. Under the inherited D1 settings, M6 reduced RMSE by 5.18% and MAE by 0.91% while increasing QLIKE by 12.38%. The controlled and retrospective extreme-volatility comparisons are descriptive. The original test period remains excluded. [D2 results](results/tables/deep_learning/d2_results.md) · [Audit](results/tables/deep_learning/d2_audit.md) · [Reproduction](docs/d2_methodology.md)
+
+## Conventional sequence forecasting
+
+On 1,008 development origins, the conventional LSTM had pooled RMSE 0.0174070, MAE 0.0089651 and variance QLIKE 0.856821. Its MAE was lower than the conventional MLP’s. It beat the flattened-sequence control on RMSE in three folds, but its larger first-fold errors gave it higher pooled RMSE. None of the 48 primary DM tests passed Holm correction at 5%. These exploratory results establish no forecasting advantage from recurrence. [Results](results/tables/deep_learning/d3_results.md) · [Design and audit](docs/d3b_methodology.md) · [Integration and clean-checkout verification](docs/d3_integration.md)

@@ -1,0 +1,252 @@
+{
+  "phase": "D3 candidate for review; financial execution requires approval",
+  "reference_commit": "abbdb7ffa3710c5727641a2373cf21ed120fe163",
+  "target": "RV5_target",
+  "features": [
+    "r",
+    "r_lag1",
+    "r_lag2",
+    "abs_r",
+    "RV5_past",
+    "RV22_past",
+    "sigma20",
+    "M10"
+  ],
+  "grid": [
+    {
+      "id": 1,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "parameters": 585
+    },
+    {
+      "id": 2,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "parameters": 585
+    },
+    {
+      "id": 3,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "parameters": 585
+    },
+    {
+      "id": 4,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "parameters": 585
+    },
+    {
+      "id": 5,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "parameters": 1681
+    },
+    {
+      "id": 6,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "parameters": 1681
+    },
+    {
+      "id": 7,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "parameters": 1681
+    },
+    {
+      "id": 8,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "parameters": 1681
+    },
+    {
+      "id": 9,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "parameters": 585
+    },
+    {
+      "id": 10,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "parameters": 585
+    },
+    {
+      "id": 11,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "parameters": 585
+    },
+    {
+      "id": 12,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "parameters": 585
+    },
+    {
+      "id": 13,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "parameters": 1681
+    },
+    {
+      "id": 14,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "parameters": 1681
+    },
+    {
+      "id": 15,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "parameters": 1681
+    },
+    {
+      "id": 16,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "parameters": 1681
+    }
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "device": "cpu",
+  "threads": 2,
+  "interop_threads": 1,
+  "deterministic_algorithms": true,
+  "training_dtype": "float32",
+  "metric_dtype": "float64",
+  "batch_size": 64,
+  "epochs_max": 200,
+  "patience": 20,
+  "min_delta": 0,
+  "inner_fits": 320,
+  "outer_refits": 20,
+  "objective": "mean squared error on y / training mean(y)",
+  "checkpoint": "earliest strictly lowest original-unit validation RMSE per seed",
+  "selection": [
+    "minimum RMSE of arithmetic mean of five checkpoint forecasts",
+    "fewer parameters",
+    "lowest grid id"
+  ],
+  "aggregation": "arithmetic mean of five raw original-unit predictions per origin",
+  "optimizer": {
+    "name": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decay_bias": true
+  },
+  "init": "Default torch LSTM then Linear head; flattened control Linear, ReLU, Linear",
+  "preprocessing": "Common eligible training origins; StandardScaler over distinct sessions in union of both training window lengths; target divided by positive mean of supervised training labels",
+  "rng": "seed Python, NumPy and torch at start of every fit; independent CPU torch.Generator seeded with same seed for randperm each epoch; keep generator state across epochs",
+  "statistics": {
+    "references": [
+      "conventional Ridge",
+      "fixed XGBoost",
+      "tuned XGBoost",
+      "conventional MLP"
+    ],
+    "losses": [
+      "SE",
+      "AE",
+      "variance QLIKE"
+    ],
+    "floor": 1e-06,
+    "hac_lags": [
+      4,
+      10,
+      20,
+      40
+    ],
+    "holm_family": 48,
+    "bootstrap_blocks": [
+      5,
+      20,
+      60
+    ],
+    "bootstrap_reps": 5000,
+    "bootstrap_seed": 42,
+    "bootstrap_intervals": 36,
+    "differential": "LSTM minus reference"
+  },
+  "dataset_sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+  "d1_sha256": "e26df69a54f147e202867f9909d8fe756b3da27d1b38b147b2487579b671d48b",
+  "control": {
+    "widths_by_length_and_hidden": [
+      [
+        5,
+        8,
+        14
+      ],
+      [
+        5,
+        16,
+        40
+      ],
+      [
+        20,
+        8,
+        4
+      ],
+      [
+        20,
+        16,
+        10
+      ]
+    ],
+    "inner_fits": 20,
+    "outer_refits": 20,
+    "selection": "inherit winning LSTM length, size mapping, lr and decay; own seed-specific inner stopping epochs"
+  },
+  "architecture": "one unidirectional biased batch-first LSTM; implicit zero states per window; biased scalar head on final hidden state",
+  "origins": "fixed D1 folds first, intersect lengths 5 and 20 within partition; last row is origin",
+  "audit": "See prespecified fold/seed refit schedule in docs/d3_methodology.md"
+}
