@@ -1,0 +1,73 @@
+{
+  "training_rows": 1232,
+  "held_out": 252,
+  "epochs": 20,
+  "batch": 64,
+  "peak_MiB": 408.66015625,
+  "runs": {
+    "aligned": {
+      "rmse": 6.196045001791743e-10,
+      "mean_abs_g": 0.0,
+      "mean_g2": 0.0,
+      "seconds": 0.8824279000109527,
+      "cpu_seconds": 1.015625,
+      "digest": "22dc9d22b1f3a09faf8c44372ec0c1881d4a0a225d6e8c6e66dcfdd73e313e12"
+    },
+    "free": {
+      "rmse": 0.0025519917857470637,
+      "mean_abs_g": 0.3390457034111023,
+      "mean_g2": 0.15095990896224976,
+      "seconds": 0.6858950000023469,
+      "cpu_seconds": 0.84375,
+      "digest": "d62fb4b8a248f33d3aad7a85fb45cee88d7481a35d990e751668b94acb2aa5df"
+    },
+    "weak": {
+      "rmse": 0.002553416673000335,
+      "mean_abs_g": 0.33887478709220886,
+      "mean_g2": 0.15082469582557678,
+      "seconds": 0.7205550000071526,
+      "cpu_seconds": 0.90625,
+      "digest": "8d105c4ab53f484f669937b57cb73599353a117d9c2f11deb2d8d940dc82cb55"
+    },
+    "medium": {
+      "rmse": 0.0025679717580581922,
+      "mean_abs_g": 0.33732494711875916,
+      "mean_g2": 0.14960238337516785,
+      "seconds": 0.6717428999836557,
+      "cpu_seconds": 0.859375,
+      "digest": "e2234c174ec51f5011bdb6a36db6e8282bbbcf02ee130dbc835bd57ddf3afaab"
+    },
+    "guided": {
+      "rmse": 0.002756223718479668,
+      "mean_abs_g": 0.3219471275806427,
+      "mean_g2": 0.13766174018383026,
+      "seconds": 0.6633103000058327,
+      "cpu_seconds": 0.859375,
+      "digest": "488001729b1a8fe6c9427ec337ce0cf72d43821947b1fdf02097aa7b7479d12c"
+    },
+    "strong": {
+      "rmse": 0.011996954750922918,
+      "mean_abs_g": 0.004703049082309008,
+      "mean_g2": 3.344845026731491e-05,
+      "seconds": 0.6796606999996584,
+      "cpu_seconds": 0.84375,
+      "digest": "d58e7e9c08cbb0ca1414197df6e540e4821c4270401c7f4f63adaf04730dc61c"
+    },
+    "positive": {
+      "rmse": 0.0033992626542329028,
+      "mean_abs_g": 0.0,
+      "mean_g2": 0.0,
+      "seconds": 0.7733988999971189,
+      "cpu_seconds": 0.9375,
+      "digest": "42c57ecfcc624c9cf1ac383135267673241a9ca7b9fba27c03de7413f0e58a58"
+    },
+    "generic": {
+      "rmse": 0.003304691027498893,
+      "mean_abs_g": 0.0,
+      "mean_g2": 0.0,
+      "seconds": 0.7172854999953415,
+      "cpu_seconds": 0.875,
+      "digest": "c145d756bdb51bb5d8a053f44600dee63b23530f1ce321d67794b0ea71122a73"
+    }
+  }
+}

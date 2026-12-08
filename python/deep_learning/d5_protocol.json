@@ -1,0 +1,179 @@
+{
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "device": "cpu",
+  "threads": 2,
+  "interop_threads": 1,
+  "deterministic_algorithms": true,
+  "training_dtype": "float32",
+  "metric_dtype": "float64",
+  "batch_size": 64,
+  "epochs_max": 200,
+  "patience": 20,
+  "min_delta": 0,
+  "selection": [
+    "minimum RMSE of arithmetic mean of five checkpoint forecasts",
+    "fewer parameters",
+    "lowest grid id"
+  ],
+  "aggregation": "arithmetic mean of five raw original-unit predictions per origin",
+  "optimizer": {
+    "name": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decay_bias": true
+  },
+  "rng": "seed Python, NumPy and torch at start of every fit; independent CPU torch.Generator seeded with same seed for randperm each epoch; keep generator state across epochs",
+  "preprocessing": "training-only StandardScaler with_mean=True, with_std=True; target divided by positive training mean",
+  "status": "candidate awaiting researcher approval",
+  "parent": "ac8cfd9b0909b7b9bc2697e83ab114769080cf50",
+  "snapshot": "data/processed/ml_dataset_v1_all_physics_dev.csv",
+  "dataset_sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+  "features": [
+    "r",
+    "r_lag1",
+    "r_lag2",
+    "abs_r",
+    "RV5_past",
+    "RV22_past",
+    "sigma20",
+    "M10"
+  ],
+  "outer_train": [
+    1489,
+    1741,
+    1993,
+    2245
+  ],
+  "inner_train": [
+    1232,
+    1484,
+    1736,
+    1988
+  ],
+  "validation": 252,
+  "score": 252,
+  "purge": 5,
+  "groups": {
+    "P0": "archived D1 ensemble",
+    "P1": "softplus MLP",
+    "P2": "NNLS variance proxy",
+    "P3": "frozen P2 times exp(g)",
+    "P4": "P3 plus mean squared log correction penalty",
+    "P5": "P1 plus mean squared nonbias weights penalty"
+  },
+  "strength_grid": {
+    "P1": [
+      0
+    ],
+    "P3": [
+      0
+    ],
+    "P4": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "P5": [
+      0.001,
+      0.01,
+      0.1
+    ]
+  },
+  "grid_id": "one-based ascending listed order per group",
+  "width": 8,
+  "activation": "ReLU",
+  "lr": 0.001,
+  "weight_decay": 0,
+  "dropout": 0,
+  "bound": "ln(2)",
+  "positive_epsilon_scaled": 1e-08,
+  "baseline": "float64 scipy.optimize.nnls; see structured_d5.fit_baseline; separate inner and outer fits shared within partition",
+  "neural_parameters": 81,
+  "baseline_parameters": 4,
+  "inner_fits": 160,
+  "candidate_fold_scores": 32,
+  "outer_refits": 80,
+  "structural_solves": 8,
+  "statistics": {
+    "contrasts": [
+      "P4-P3",
+      "P4-P5",
+      "P4-P2",
+      "P4-P1"
+    ],
+    "losses": [
+      "SE",
+      "AE",
+      "variance QLIKE"
+    ],
+    "floor": 1e-06,
+    "HAC": [
+      4,
+      10,
+      20,
+      40
+    ],
+    "holm_tests": 48,
+    "blocks": [
+      5,
+      20,
+      60
+    ],
+    "bootstrap_intervals": 36,
+    "reps": 5000,
+    "seed": 42,
+    "implementation": "validate_xgboost_physics.dm_test, holm, block_means; resample aligned differences and recompute nonlinear RMSE differences from paired MSEs as in evaluate_d4.py"
+  },
+  "audit": {
+    "slots": [
+      [
+        1,
+        "P1",
+        42
+      ],
+      [
+        2,
+        "P3",
+        123
+      ],
+      [
+        3,
+        "P4",
+        2026
+      ],
+      [
+        4,
+        "P5",
+        31415
+      ],
+      [
+        1,
+        "P4",
+        27182
+      ]
+    ],
+    "schedule": "Each slot repeat inner winner and selected outer, plus inner farthest grid ID from winner (tie lower ID) for P4/P5. 13 distinct fresh neural fits. First slot in separate checkout and independently restored locked environment. Verify all eight structural fits independently by feasibility, objective and KKT checks."
+  },
+  "persistence": "one atomic checksummed record per fold/group/stage/grid/seed; unique key, exclusive writer; fingerprint protocol, software, sources, maps, dataset, partition-specific scaling and baseline. Resume only after verification. Separate elapsed and CPU clocks.",
+  "source_hashes": {
+    "structured_d5.py": "03a977dd0531eb107e7b119735e29c1da991127574142e96afd411cfda954f45",
+    "verify_d5.py": "35902f53046e48c3640dfaabd34154c1953ea5d6121217e8a0d272a2314bfbe9",
+    "test_d5.py": "a0d234cfd0eceeb73bd1388242f98dc3bcfaf3d58fac9fd10ebe763080dcd851",
+    "d1_protocol.json": "e26df69a54f147e202867f9909d8fe756b3da27d1b38b147b2487579b671d48b"
+  }
+}

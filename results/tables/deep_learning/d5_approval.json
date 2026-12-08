@@ -1,0 +1,6 @@
+{
+  "start": 1796757771,
+  "protocol": "23e0f709d20558d7736c65ee206fe5f51243360965756840702b5c04ce40af33",
+  "saturation": "abs(g) >= 0.95 * log(2), per seed; severe underprediction when forecast < 0.5 * realized volatility",
+  "approval": "Researcher authorized D5-B, 240 original neural fits, eight structural solves, 13 targeted refits and two elapsed hours."
+}
