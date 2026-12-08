@@ -1,0 +1,6 @@
+{
+  "overall_hours": 36,
+  "starts_at": "d4_approval.json started_utc",
+  "frozen_protocol_sha256": "fc7a3d7cbd11d2938e065352f61fcb79028ca9f5a38b1fac6a2a612cce4ec28c",
+  "authorization": "Overall allowance extended to 36 hours; allow original in-memory deadline to checkpoint before verified resume."
+}

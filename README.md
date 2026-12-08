@@ -57,3 +57,7 @@ Across the same 1,008 development origins, none of the nine tuned feature augmen
 ## Conventional sequence forecasting
 
 On 1,008 development origins, the conventional LSTM had pooled RMSE 0.0174070, MAE 0.0089651 and variance QLIKE 0.856821. Its MAE was lower than the conventional MLP’s. It beat the flattened-sequence control on RMSE in three folds, but its larger first-fold errors gave it higher pooled RMSE. None of the 48 primary DM tests passed Holm correction at 5%. These exploratory results establish no forecasting advantage from recurrence. [Results](results/tables/deep_learning/d3_results.md) · [Design and audit](docs/d3b_methodology.md) · [Integration and clean-checkout verification](docs/d3_integration.md)
+
+## Physics-enhanced sequence forecasting
+
+On 1,008 matched development origins, tuned diffusion reduced pooled RMSE by 0.12% while increasing MAE and variance QLIKE. Every controlled augmentation worsened all three pooled losses. None of the 48 primary DM tests passed Holm correction. D4 uses a newly trained conventional LSTM reference because matching changed the training origins. [Results](results/tables/deep_learning/d4_results.md) · [Integration review and reproduction](docs/d4_integration.md)

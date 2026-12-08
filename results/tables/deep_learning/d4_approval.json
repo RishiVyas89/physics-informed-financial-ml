@@ -1,0 +1,14 @@
+{
+  "candidate_sha256": "fc7a3d7cbd11d2938e065352f61fcb79028ca9f5a38b1fac6a2a612cce4ec28c",
+  "hours": 8,
+  "parent": "618ad6ca1a2e0ac9fc9fb2c99c5b0a750bfcf670",
+  "frozen_sha256": "fc7a3d7cbd11d2938e065352f61fcb79028ca9f5a38b1fac6a2a612cce4ec28c",
+  "audit_range": [
+    25,
+    30
+  ],
+  "started_utc": 1796724812,
+  "phase": "D4-B",
+  "original": 1780,
+  "approval": "Matched L1 retuning, 19 excluded training origins, both physics policies and the D4-A audit slots approved."
+}

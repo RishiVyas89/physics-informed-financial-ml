@@ -1,0 +1,345 @@
+{
+  "status": "D4-A candidate; D4-B requires approval",
+  "parent": "618ad6ca1a2e0ac9fc9fb2c99c5b0a750bfcf670",
+  "dataset_sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+  "folds": "Original D3 boundaries before intersection; reject nonfinite, insufficient or discontinuous windows; include origin",
+  "eligibility": "Common across all five ordered feature groups and both lengths in every partition",
+  "features": {
+    "L1": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10"
+    ],
+    "L2": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "hurst_r_252",
+      "hurst_r_504",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504"
+    ],
+    "L3": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "pe_r_252_m3",
+      "pe_r_252_m4",
+      "pe_r_504_m3",
+      "pe_r_504_m4",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4"
+    ],
+    "L4": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "diff_raw_252",
+      "diff_raw_504",
+      "diff_centered_252",
+      "diff_centered_504"
+    ],
+    "L5": [
+      "r",
+      "r_lag1",
+      "r_lag2",
+      "abs_r",
+      "RV5_past",
+      "RV22_past",
+      "sigma20",
+      "M10",
+      "pe_r_252_m3",
+      "pe_r_252_m4",
+      "pe_r_504_m3",
+      "pe_r_504_m4",
+      "pe_abs_r_252_m3",
+      "pe_abs_r_252_m4",
+      "pe_abs_r_504_m3",
+      "pe_abs_r_504_m4",
+      "hurst_r_252",
+      "hurst_r_504",
+      "hurst_abs_r_252",
+      "hurst_abs_r_504",
+      "diff_raw_252",
+      "diff_raw_504",
+      "diff_centered_252",
+      "diff_centered_504"
+    ]
+  },
+  "d2_models": {
+    "L1": "M1",
+    "L2": "M2",
+    "L3": "M4",
+    "L4": "M6",
+    "L5": "M10"
+  },
+  "grid": [
+    {
+      "id": 1,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 2,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 3,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 4,
+      "length": 5,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 5,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 6,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 7,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 8,
+      "length": 5,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 9,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 10,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.001,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 11,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 12,
+      "length": 20,
+      "hidden": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 13,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 14,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.001,
+      "weight_decay": 0.01
+    },
+    {
+      "id": 15,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    {
+      "id": 16,
+      "length": 20,
+      "hidden": 16,
+      "lr": 0.0003,
+      "weight_decay": 0.01
+    }
+  ],
+  "parameter_count": "4*h*(d+h+2)+h+1",
+  "shared_d3_policy": {
+    "target": "RV5_target",
+    "seeds": [
+      42,
+      123,
+      2026,
+      31415,
+      27182
+    ],
+    "device": "cpu",
+    "threads": 2,
+    "interop_threads": 1,
+    "deterministic_algorithms": true,
+    "training_dtype": "float32",
+    "metric_dtype": "float64",
+    "batch_size": 64,
+    "epochs_max": 200,
+    "patience": 20,
+    "min_delta": 0,
+    "objective": "mean squared error on y / training mean(y)",
+    "checkpoint": "earliest strictly lowest original-unit validation RMSE per seed",
+    "selection": [
+      "minimum RMSE of arithmetic mean of five checkpoint forecasts",
+      "fewer parameters",
+      "lowest grid id"
+    ],
+    "aggregation": "arithmetic mean of five raw original-unit predictions per origin",
+    "optimizer": {
+      "name": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false,
+      "decay_bias": true
+    },
+    "rng": "seed Python, NumPy and torch at start of every fit; independent CPU torch.Generator seeded with same seed for randperm each epoch; keep generator state across epochs"
+  },
+  "preprocessing": "Unique-session StandardScaler over both training-window lengths using only common supervised origins; supervised training target mean; fresh outer preprocessing",
+  "baseline": "Retune L1 on common sample. Archived D3 serves as contextual reference only.",
+  "tuned": "Rank by original-unit inner ensemble RMSE, fewer parameters then grid ID; fresh outer fit at each seed's earliest best epoch.",
+  "controlled": "Inherit matched L1 winner and seed budgets, initialize augmented models afresh; no additional inner search.",
+  "counts": {
+    "baseline_inner": 320,
+    "baseline_outer": 20,
+    "augmented_inner": 1280,
+    "tuned_augmented_outer": 80,
+    "controlled_outer": 80,
+    "total": 1780
+  },
+  "statistics": {
+    "references": [
+      "matched L1"
+    ],
+    "losses": [
+      "SE",
+      "AE",
+      "variance QLIKE"
+    ],
+    "floor": 1e-06,
+    "hac_lags": [
+      4,
+      10,
+      20,
+      40
+    ],
+    "holm_family": 48,
+    "bootstrap_blocks": [
+      5,
+      20,
+      60
+    ],
+    "bootstrap_reps": 5000,
+    "bootstrap_seed": 42,
+    "bootstrap_intervals": 36,
+    "differential": "tuned augmentation minus matched L1",
+    "contrasts": [
+      "L2-L1",
+      "L3-L1",
+      "L4-L1",
+      "L5-L1"
+    ],
+    "controlled": "descriptive only"
+  },
+  "audit_slots": [
+    [
+      1,
+      "L2",
+      42,
+      1
+    ],
+    [
+      2,
+      "L3",
+      123,
+      5
+    ],
+    [
+      3,
+      "L4",
+      2026,
+      9
+    ],
+    [
+      4,
+      "L5",
+      31415,
+      13
+    ],
+    [
+      4,
+      "L2",
+      27182,
+      16
+    ]
+  ],
+  "audit_per_slot": "Fixed augmented inner; selected augmented inner if distinct; tuned and controlled augmented outer; selected matched L1 inner and outer. First slot in a fresh locked environment. 25–30 refits.",
+  "hashes": {
+    "python/deep_learning/d3_protocol.json": "10257d5f1cfcbff60b63a08b0beb2fe36fd1c55849d19e9603afb21937d58499",
+    "results/tables/deep_learning/d2_protocol.json": "e02278a24f9880feddd5af893bdd381e74d457a1afa0f71a175329ab79db4263",
+    "results/tables/deep_learning/d3_selected.csv": "7f049938ca6d597432455d7935e426150ede5b5c1d71b9733a6e8ba5c6f106af",
+    "results/tables/deep_learning/private/d3/forecasts.csv": "9abbb39de3a670f618904e04987f3cdea88e4ee7bf89c0e237c14c9310eb8207",
+    "results/tables/deep_learning/private/d2/forecasts.csv": "10a3142f0d88b094d46ff79408a7e52ec55ae231aff5b35c8d823659119bf596",
+    "results/tables/deep_learning/d4_eligibility.csv": "0de400678490dfb9b3f7f59697a52221f4acc1576125086a1454b98df292f2c5",
+    "results/tables/deep_learning/private/d4/maps.npz": "1b3a18b4079bb13e8005d0bc7cab9ccb3154e5cb41401ff238f7b5bdb3ab1c68"
+  }
+}
