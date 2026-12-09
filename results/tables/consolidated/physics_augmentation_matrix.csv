@@ -1,0 +1,106 @@
+family_policy,augmentation,baseline,model_id,status,rmse_pct,mae_pct,qlike_pct
+Ridge/tuned,E1 All Hurst,Ridge/E0 Conventional,Ridge/E1 All Hurst,evaluated,2.341816190589463,1.3544392553712203,-21.376716596191557
+Ridge/tuned,E1 Signed Hurst,Ridge/E0 Conventional,Ridge/E1 Signed Hurst,evaluated,4.141469309654422,2.236468298556571,31.86042261833435
+Ridge/tuned,E1 Absolute Hurst,Ridge/E0 Conventional,Ridge/E1 Absolute Hurst,evaluated,-0.4350133007807955,2.987847750089423,-31.2046194878446
+Ridge/tuned,E2 All PE,Ridge/E0 Conventional,Ridge/E2 All PE,evaluated,4.674745031781402,9.171985084943678,-34.18152961295472
+Ridge/tuned,E2 Signed PE,Ridge/E0 Conventional,Ridge/E2 Signed PE,evaluated,3.7218886201424883,3.139257573135601,-8.120291843863503
+Ridge/tuned,E2 Absolute PE,Ridge/E0 Conventional,Ridge/E2 Absolute PE,evaluated,0.19758072831430606,0.7979707117107937,-11.717324627754955
+Ridge/tuned,E3 All Physics,Ridge/E0 Conventional,Ridge/E3 All Physics,evaluated,5.221077055396406,7.355893206106834,-36.07861882731122
+Ridge/tuned,E3 Absolute Physics,Ridge/E0 Conventional,Ridge/E3 Absolute Physics,evaluated,-1.4322558310783995,1.769929287692218,-32.473409001393975
+Ridge/tuned,E4 All Diffusion,Ridge/E0 Conventional,Ridge/E4 All Diffusion,evaluated,1.3230498313898664,0.40149470850792124,-8.916147969813725
+Ridge/tuned,E4 Raw Diffusion,Ridge/E0 Conventional,Ridge/E4 Raw Diffusion,evaluated,-0.3573861743421447,0.37892475636147616,-14.714724104016463
+Ridge/tuned,E4 Centered Diffusion,Ridge/E0 Conventional,Ridge/E4 Centered Diffusion,evaluated,0.18409004359172254,0.06304634385609909,-7.952532889327479
+Ridge/tuned,E5 All Physics,Ridge/E0 Conventional,Ridge/E5 All Physics,evaluated,7.351848541014627,13.416147146278945,-41.49612645149867
+Ridge/tuned,E5 Absolute + Diffusion,Ridge/E0 Conventional,Ridge/E5 Absolute + Diffusion,evaluated,1.2518969866974539,7.129002616129565,-38.83343020787371
+Ridge/tuned,E5 Absolute + Raw,Ridge/E0 Conventional,Ridge/E5 Absolute + Raw,evaluated,-1.0657493754446468,3.2099783242971913,-34.98132806910923
+Ridge/tuned,E5 Absolute + Centered,Ridge/E0 Conventional,Ridge/E5 Absolute + Centered,evaluated,-0.8852598018402436,1.2498342056233236,-36.193769998912074
+XGB/tuned,E1 All Hurst,XGB/tuned/X1,XGB/tuned/X2,evaluated,1.8459601280377713,4.4764648418595065,8.09805770457308
+XGB/tuned,E1 Signed Hurst,XGB/tuned/X1,,not evaluated,,,
+XGB/tuned,E1 Absolute Hurst,XGB/tuned/X1,XGB/tuned/X3,evaluated,-3.559494600716784,0.43567953704723994,-21.667446708470294
+XGB/tuned,E2 All PE,XGB/tuned/X1,XGB/tuned/X4,evaluated,4.817886297927809,12.326158281104394,-5.0950709620041
+XGB/tuned,E2 Signed PE,XGB/tuned/X1,,not evaluated,,,
+XGB/tuned,E2 Absolute PE,XGB/tuned/X1,XGB/tuned/X5,evaluated,1.7954062808812399,0.4348252725602242,-2.4901457281800043
+XGB/tuned,E3 All Physics,XGB/tuned/X1,,not evaluated,,,
+XGB/tuned,E3 Absolute Physics,XGB/tuned/X1,XGB/tuned/X8,evaluated,3.9057635712594907,9.686725687900545,-12.033996184699635
+XGB/tuned,E4 All Diffusion,XGB/tuned/X1,XGB/tuned/X6,evaluated,1.5100129650492455,2.6979956697738006,-3.713207922848316
+XGB/tuned,E4 Raw Diffusion,XGB/tuned/X1,XGB/tuned/X7,evaluated,1.2348247854178096,2.063527205420468,-5.665880161005477
+XGB/tuned,E4 Centered Diffusion,XGB/tuned/X1,,not evaluated,,,
+XGB/tuned,E5 All Physics,XGB/tuned/X1,XGB/tuned/X10,evaluated,2.9825229520424656,3.6581930170151766,-2.9720333893824114
+XGB/tuned,E5 Absolute + Diffusion,XGB/tuned/X1,,not evaluated,,,
+XGB/tuned,E5 Absolute + Raw,XGB/tuned/X1,XGB/tuned/X9,evaluated,1.8341402600331236,9.269308198952464,-12.121380923024716
+XGB/tuned,E5 Absolute + Centered,XGB/tuned/X1,,not evaluated,,,
+XGB/fixed,E1 All Hurst,XGB/fixed/X1,XGB/fixed/X2,evaluated,1.9276788986049898,3.1245789695367066,4.857639762491206
+XGB/fixed,E1 Signed Hurst,XGB/fixed/X1,,not evaluated,,,
+XGB/fixed,E1 Absolute Hurst,XGB/fixed/X1,XGB/fixed/X3,evaluated,-2.635111070482088,4.365189521560309,-17.610697571419763
+XGB/fixed,E2 All PE,XGB/fixed/X1,XGB/fixed/X4,evaluated,0.395456920503201,2.773306841986334,-8.85787042948828
+XGB/fixed,E2 Signed PE,XGB/fixed/X1,,not evaluated,,,
+XGB/fixed,E2 Absolute PE,XGB/fixed/X1,XGB/fixed/X5,evaluated,6.180319234961118,10.414679345646682,9.108062934336814
+XGB/fixed,E3 All Physics,XGB/fixed/X1,,not evaluated,,,
+XGB/fixed,E3 Absolute Physics,XGB/fixed/X1,XGB/fixed/X8,evaluated,1.691093837222435,7.931806199633451,-14.762940961720016
+XGB/fixed,E4 All Diffusion,XGB/fixed/X1,XGB/fixed/X6,evaluated,4.2852111464372955,6.309877484886628,1.2631645452598317
+XGB/fixed,E4 Raw Diffusion,XGB/fixed/X1,XGB/fixed/X7,evaluated,2.662091156309221,3.548981973257881,4.269038899245325
+XGB/fixed,E4 Centered Diffusion,XGB/fixed/X1,,not evaluated,,,
+XGB/fixed,E5 All Physics,XGB/fixed/X1,XGB/fixed/X10,evaluated,3.029676808046733,3.5659625571604403,-1.5877928246350925
+XGB/fixed,E5 Absolute + Diffusion,XGB/fixed/X1,,not evaluated,,,
+XGB/fixed,E5 Absolute + Raw,XGB/fixed/X1,XGB/fixed/X9,evaluated,3.978881285931224,10.905356779682517,-15.1675576728864
+XGB/fixed,E5 Absolute + Centered,XGB/fixed/X1,,not evaluated,,,
+MLP/tuned,E1 All Hurst,D1/MLP,D2/tuned/M2,evaluated,19.397222487918242,40.00678136182068,27.473887425397024
+MLP/tuned,E1 Signed Hurst,D1/MLP,,not evaluated,,,
+MLP/tuned,E1 Absolute Hurst,D1/MLP,D2/tuned/M3,evaluated,26.2234086251911,51.04480109556819,8.530398824499974
+MLP/tuned,E2 All PE,D1/MLP,D2/tuned/M4,evaluated,18.89720092092537,42.85383273002148,16.238851558359556
+MLP/tuned,E2 Signed PE,D1/MLP,,not evaluated,,,
+MLP/tuned,E2 Absolute PE,D1/MLP,D2/tuned/M5,evaluated,13.41324880995749,32.59234424363069,23.08206255138017
+MLP/tuned,E3 All Physics,D1/MLP,,not evaluated,,,
+MLP/tuned,E3 Absolute Physics,D1/MLP,D2/tuned/M8,evaluated,19.833925678969887,51.420178252925155,5.833854897741397
+MLP/tuned,E4 All Diffusion,D1/MLP,D2/tuned/M6,evaluated,1.1930042277348063,3.965001373453436,12.875808723812243
+MLP/tuned,E4 Raw Diffusion,D1/MLP,D2/tuned/M7,evaluated,5.378748337123662,7.327192023892093,3.394868378773741
+MLP/tuned,E4 Centered Diffusion,D1/MLP,,not evaluated,,,
+MLP/tuned,E5 All Physics,D1/MLP,D2/tuned/M10,evaluated,63.75623659899365,102.41034868694979,13.494335770475164
+MLP/tuned,E5 Absolute + Diffusion,D1/MLP,,not evaluated,,,
+MLP/tuned,E5 Absolute + Raw,D1/MLP,D2/tuned/M9,evaluated,23.07816684136508,54.50049481618788,-3.2359743886032466
+MLP/tuned,E5 Absolute + Centered,D1/MLP,,not evaluated,,,
+MLP/controlled,E1 All Hurst,D1/MLP,D2/controlled/M2,evaluated,1.824138422123056,19.44249919843135,3.1011050384269545
+MLP/controlled,E1 Signed Hurst,D1/MLP,,not evaluated,,,
+MLP/controlled,E1 Absolute Hurst,D1/MLP,D2/controlled/M3,evaluated,22.22044265186076,44.07525068239091,-6.54859299871513
+MLP/controlled,E2 All PE,D1/MLP,D2/controlled/M4,evaluated,46.090327261996045,75.827427700154,25.959621970764402
+MLP/controlled,E2 Signed PE,D1/MLP,,not evaluated,,,
+MLP/controlled,E2 Absolute PE,D1/MLP,D2/controlled/M5,evaluated,34.27615057799116,60.337524617705164,36.29194483964191
+MLP/controlled,E3 All Physics,D1/MLP,,not evaluated,,,
+MLP/controlled,E3 Absolute Physics,D1/MLP,D2/controlled/M8,evaluated,49.33886964798035,84.65345003625251,5.260247740582491
+MLP/controlled,E4 All Diffusion,D1/MLP,D2/controlled/M6,evaluated,-5.183234655181024,-0.9111868311810767,12.382079178350413
+MLP/controlled,E4 Raw Diffusion,D1/MLP,D2/controlled/M7,evaluated,4.133782359956584,5.9200536841147455,-7.70396086200309
+MLP/controlled,E4 Centered Diffusion,D1/MLP,,not evaluated,,,
+MLP/controlled,E5 All Physics,D1/MLP,D2/controlled/M10,evaluated,44.95580204950394,69.72003696263222,-8.849435269815508
+MLP/controlled,E5 Absolute + Diffusion,D1/MLP,,not evaluated,,,
+MLP/controlled,E5 Absolute + Raw,D1/MLP,D2/controlled/M9,evaluated,27.588115978567807,64.67888719720023,-5.688693304958237
+MLP/controlled,E5 Absolute + Centered,D1/MLP,,not evaluated,,,
+LSTM/tuned,E1 All Hurst,D4/tuned/L1,D4/tuned/L2,evaluated,5.177769599112159,7.1318194482203445,39.24093837751927
+LSTM/tuned,E1 Signed Hurst,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E1 Absolute Hurst,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E2 All PE,D4/tuned/L1,D4/tuned/L3,evaluated,3.128666064699792,8.866896940263992,119.12662586982475
+LSTM/tuned,E2 Signed PE,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E2 Absolute PE,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E3 All Physics,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E3 Absolute Physics,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E4 All Diffusion,D4/tuned/L1,D4/tuned/L4,evaluated,-0.11680382441997539,3.7313555282864064,11.859248005445
+LSTM/tuned,E4 Raw Diffusion,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E4 Centered Diffusion,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E5 All Physics,D4/tuned/L1,D4/tuned/L5,evaluated,2.2918537739776257,12.378799366185333,8.219327081631667
+LSTM/tuned,E5 Absolute + Diffusion,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E5 Absolute + Raw,D4/tuned/L1,,not evaluated,,,
+LSTM/tuned,E5 Absolute + Centered,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E1 All Hurst,D4/tuned/L1,D4/controlled/L2,evaluated,8.674259076177183,13.188495365127384,70.03837835854063
+LSTM/controlled,E1 Signed Hurst,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E1 Absolute Hurst,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E2 All PE,D4/tuned/L1,D4/controlled/L3,evaluated,6.283629936612356,14.856908934209345,351.63735304409505
+LSTM/controlled,E2 Signed PE,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E2 Absolute PE,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E3 All Physics,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E3 Absolute Physics,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E4 All Diffusion,D4/tuned/L1,D4/controlled/L4,evaluated,8.821195453233543,14.689797147747319,94.36164222706806
+LSTM/controlled,E4 Raw Diffusion,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E4 Centered Diffusion,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E5 All Physics,D4/tuned/L1,D4/controlled/L5,evaluated,18.36675568769177,30.599182846987304,81617776.89651062
+LSTM/controlled,E5 Absolute + Diffusion,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E5 Absolute + Raw,D4/tuned/L1,,not evaluated,,,
+LSTM/controlled,E5 Absolute + Centered,D4/tuned/L1,,not evaluated,,,

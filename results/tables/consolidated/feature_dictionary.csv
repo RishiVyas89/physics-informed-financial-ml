@@ -1,0 +1,26 @@
+feature,definition,alignment,source
+r,log(C_t/C_{t-1}),known at close t,python/01_prepare_ml_data.py
+r_lag1,r_{t-1},known at close t,python/01_prepare_ml_data.py
+r_lag2,r_{t-2},known at close t,python/01_prepare_ml_data.py
+abs_r,abs(r_t),known at close t,python/01_prepare_ml_data.py
+RV5_past,sqrt(sum last 5 r²),known at close t,python/01_prepare_ml_data.py
+RV22_past,sqrt(sum last 22 r²),known at close t,python/01_prepare_ml_data.py
+sigma20,sample SD last 20 returns (ddof=1),known at close t,python/01_prepare_ml_data.py
+M10,log(C_t/C_{t-10}),known at close t,python/01_prepare_ml_data.py
+pe_r_252_m3,normalized ordinal entropy on signed returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_r_252_m4,normalized ordinal entropy on signed returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_r_504_m3,normalized ordinal entropy on signed returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_r_504_m4,normalized ordinal entropy on signed returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_abs_r_252_m3,normalized ordinal entropy on absolute returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_abs_r_252_m4,normalized ordinal entropy on absolute returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_abs_r_504_m3,normalized ordinal entropy on absolute returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+pe_abs_r_504_m4,normalized ordinal entropy on absolute returns; window and embedding dimension in feature name,rolling window lagged one session,docs/permutation_entropy_results.md
+hurst_r_252,DFA slope on signed returns; window 252,trailing window ending at t,python/build_hurst_features.py
+hurst_r_504,DFA slope on signed returns; window 504,trailing window ending at t,python/build_hurst_features.py
+hurst_abs_r_252,DFA slope on absolute returns; window 252,trailing window ending at t,python/build_hurst_features.py
+hurst_abs_r_504,DFA slope on absolute returns; window 504,trailing window ending at t,python/build_hurst_features.py
+diff_raw_252,log MSD versus log lag slope; raw displacements; trailing window in feature name,rolling window lagged one session,docs/diffusion_scaling_results.md
+diff_raw_504,log MSD versus log lag slope; raw displacements; trailing window in feature name,rolling window lagged one session,docs/diffusion_scaling_results.md
+diff_centered_252,log MSD versus log lag slope; centered displacements; trailing window in feature name,rolling window lagged one session,docs/diffusion_scaling_results.md
+diff_centered_504,log MSD versus log lag slope; centered displacements; trailing window in feature name,rolling window lagged one session,docs/diffusion_scaling_results.md
+RV5_target,sqrt(sum of squared log returns from t+1 through t+5),future label; unannualized decimal volatility; final five labels retained as supplied,python/01_prepare_ml_data.py

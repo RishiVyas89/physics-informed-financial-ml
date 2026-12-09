@@ -1,0 +1,565 @@
+scope,metric,rank,model_id,value,training,policy
+all aligned,rmse,1.0,Ridge/E3 Absolute Physics,0.014383742849175565,snapshot/outer_train,tuned
+all aligned,rmse,2.0,Ridge/E5 Absolute + Raw,0.014437226213889322,snapshot/outer_train,tuned
+all aligned,rmse,3.0,Ridge/E5 Absolute + Centered,0.014463564603142036,snapshot/outer_train,tuned
+all aligned,rmse,4.0,Ridge/E1 Absolute Hurst,0.014529267941943029,snapshot/outer_train,tuned
+all aligned,rmse,5.0,Ridge/E4 Raw Diffusion,0.01454059587314637,snapshot/outer_train,tuned
+all aligned,rmse,6.0,Ridge/E0 Conventional,0.014592748338163508,snapshot/outer_train,tuned
+all aligned,rmse,7.0,Ridge/E4 Centered Diffusion,0.014619612134940466,snapshot/outer_train,tuned
+all aligned,rmse,8.0,Ridge/E2 Absolute PE,0.014621580796611125,snapshot/outer_train,tuned
+all aligned,rmse,9.0,Ridge/E5 Absolute + Diffusion,0.01477543451488532,snapshot/outer_train,tuned
+all aligned,rmse,10.0,Ridge/E4 All Diffusion,0.014785817670446727,snapshot/outer_train,tuned
+all aligned,rmse,11.0,D5/P5,0.01486854080575422,snapshot/outer_train,tuned
+all aligned,rmse,12.0,D5/P1,0.014872205003365918,snapshot/outer_train,fixed
+all aligned,rmse,13.0,Ridge/E1 All Hurst,0.014934483681398596,snapshot/outer_train,tuned
+all aligned,rmse,14.0,Ridge/E2 Signed PE,0.015135874177927647,snapshot/outer_train,tuned
+all aligned,rmse,15.0,Ridge/E1 Signed Hurst,0.015197102532023657,snapshot/outer_train,tuned
+all aligned,rmse,16.0,Ridge/E2 All PE,0.015274922116102171,snapshot/outer_train,tuned
+all aligned,rmse,17.0,Ridge/E3 All Physics,0.015354646973399104,snapshot/outer_train,tuned
+all aligned,rmse,18.0,D2/controlled/M6,0.015493229146178024,snapshot/outer_train,controlled
+all aligned,rmse,19.0,Ridge/E5 All Physics,0.01566558509395672,snapshot/outer_train,tuned
+all aligned,rmse,20.0,XGB/tuned/X3,0.01585192747963727,snapshot/outer_train,tuned
+all aligned,rmse,21.0,XGB/fixed/X3,0.015980895058300748,snapshot/outer_train,fixed
+all aligned,rmse,22.0,D5/P2,0.01605500950853609,snapshot/outer_train,structural
+all aligned,rmse,23.0,D1/MLP,0.01634017896501108,snapshot/outer_train,tuned
+all aligned,rmse,24.0,XGB/fixed/X1,0.016413406551379378,snapshot/outer_train,fixed
+all aligned,rmse,25.0,XGB/tuned/X1,0.01643700166647518,snapshot/outer_train,tuned
+all aligned,rmse,26.0,D5/P3,0.016477022136892474,snapshot/outer_train,fixed
+all aligned,rmse,27.0,XGB/fixed/X4,0.016478314503477132,snapshot/outer_train,fixed
+all aligned,rmse,28.0,D2/tuned/M6,0.016535117990883093,snapshot/outer_train,tuned
+all aligned,rmse,29.0,D5/P4,0.016610379769739437,snapshot/outer_train,tuned
+all aligned,rmse,30.0,D2/controlled/M2,0.016638246447755516,snapshot/outer_train,controlled
+all aligned,rmse,31.0,XGB/tuned/X7,0.016639969837032354,snapshot/outer_train,tuned
+all aligned,rmse,32.0,XGB/tuned/X6,0.016685202522704317,snapshot/outer_train,tuned
+all aligned,rmse,33.0,XGB/fixed/X8,0.016690972658048017,snapshot/outer_train,fixed
+all aligned,rmse,34.0,XGB/fixed/X2,0.01672980432601257,snapshot/outer_train,fixed
+all aligned,rmse,35.0,XGB/tuned/X5,0.01673211262678363,snapshot/outer_train,tuned
+all aligned,rmse,36.0,XGB/tuned/X9,0.016738479331582318,snapshot/outer_train,tuned
+all aligned,rmse,37.0,XGB/tuned/X2,0.016740422163483218,snapshot/outer_train,tuned
+all aligned,rmse,38.0,D3/Flat,0.016741393889961077,sequence-D3/outer_train,controlled
+all aligned,rmse,39.0,XGB/fixed/X7,0.016850346395632727,snapshot/outer_train,fixed
+all aligned,rmse,40.0,XGB/fixed/X10,0.016910679723076943,snapshot/outer_train,fixed
+all aligned,rmse,41.0,XGB/tuned/X10,0.016927239013805405,snapshot/outer_train,tuned
+all aligned,rmse,42.0,D2/controlled/M7,0.01701564640065204,snapshot/outer_train,controlled
+all aligned,rmse,43.0,XGB/fixed/X9,0.01706647651303602,snapshot/outer_train,fixed
+all aligned,rmse,44.0,XGB/tuned/X8,0.017078992089771684,snapshot/outer_train,tuned
+all aligned,rmse,45.0,XGB/fixed/X6,0.017116755678429157,snapshot/outer_train,fixed
+all aligned,rmse,46.0,D2/tuned/M7,0.01721907606937464,snapshot/outer_train,tuned
+all aligned,rmse,47.0,XGB/tuned/X4,0.017228917717554453,snapshot/outer_train,tuned
+all aligned,rmse,48.0,D3/LSTM,0.017407036733572447,sequence-D3/outer_train,tuned
+all aligned,rmse,49.0,XGB/fixed/X5,0.017427807473586646,snapshot/outer_train,fixed
+all aligned,rmse,50.0,D4/tuned/L4,0.018459853307583648,sequence-D4/outer_train,tuned
+all aligned,rmse,51.0,D4/tuned/L1,0.018481440336704815,sequence-D4/outer_train,tuned
+all aligned,rmse,52.0,D2/tuned/M5,0.01853192782558035,snapshot/outer_train,tuned
+all aligned,rmse,53.0,D4/tuned/L5,0.018905007924547006,sequence-D4/outer_train,tuned
+all aligned,rmse,54.0,D4/tuned/L3,0.01905966288878704,sequence-D4/outer_train,tuned
+all aligned,rmse,55.0,D2/tuned/M4,0.019428015414868004,snapshot/outer_train,tuned
+all aligned,rmse,56.0,D4/tuned/L2,0.01943836673593677,sequence-D4/outer_train,tuned
+all aligned,rmse,57.0,D2/tuned/M2,0.019509719833778295,snapshot/outer_train,tuned
+all aligned,rmse,58.0,D2/tuned/M8,0.019581077916742046,snapshot/outer_train,tuned
+all aligned,rmse,59.0,D4/controlled/L3,0.01964274565441915,sequence-D4/outer_train,controlled
+all aligned,rmse,60.0,D2/controlled/M3,0.01997103906114278,snapshot/outer_train,controlled
+all aligned,rmse,61.0,D4/controlled/L2,0.0200845683525197,sequence-D4/outer_train,controlled
+all aligned,rmse,62.0,D2/tuned/M9,0.020111192728733976,snapshot/outer_train,tuned
+all aligned,rmse,63.0,D4/controlled/L4,0.020111724311378292,sequence-D4/outer_train,controlled
+all aligned,rmse,64.0,D2/tuned/M3,0.020625130865093457,snapshot/outer_train,tuned
+all aligned,rmse,65.0,D2/controlled/M9,0.020848126488983876,snapshot/outer_train,controlled
+all aligned,rmse,66.0,D4/controlled/L5,0.021875881330913907,sequence-D4/outer_train,controlled
+all aligned,rmse,67.0,D2/controlled/M5,0.021940963311771512,snapshot/outer_train,controlled
+all aligned,rmse,68.0,D2/controlled/M10,0.02368603747505614,snapshot/outer_train,controlled
+all aligned,rmse,69.0,D2/controlled/M4,0.023871420925180523,snapshot/outer_train,controlled
+all aligned,rmse,70.0,D2/controlled/M8,0.0244022385648046,snapshot/outer_train,controlled
+all aligned,rmse,71.0,D2/tuned/M10,0.026758062126642532,snapshot/outer_train,tuned
+all aligned,mae,1.0,Ridge/E0 Conventional,0.008341934373015615,snapshot/outer_train,tuned
+all aligned,mae,2.0,Ridge/E4 Centered Diffusion,0.008347193657644678,snapshot/outer_train,tuned
+all aligned,mae,3.0,Ridge/E4 Raw Diffusion,0.008373544027514399,snapshot/outer_train,tuned
+all aligned,mae,4.0,Ridge/E4 All Diffusion,0.008375426798110477,snapshot/outer_train,tuned
+all aligned,mae,5.0,D5/P5,0.008390623029650402,snapshot/outer_train,tuned
+all aligned,mae,6.0,D5/P1,0.008395425509542444,snapshot/outer_train,fixed
+all aligned,mae,7.0,Ridge/E2 Absolute PE,0.008408500566102416,snapshot/outer_train,tuned
+all aligned,mae,8.0,Ridge/E5 Absolute + Centered,0.008446194722220215,snapshot/outer_train,tuned
+all aligned,mae,9.0,Ridge/E1 All Hurst,0.008454920806821043,snapshot/outer_train,tuned
+all aligned,mae,10.0,Ridge/E3 Absolute Physics,0.008489580712643684,snapshot/outer_train,tuned
+all aligned,mae,11.0,Ridge/E1 Signed Hurst,0.008528499090754503,snapshot/outer_train,tuned
+all aligned,mae,12.0,Ridge/E1 Absolute Hurst,0.008591178671493699,snapshot/outer_train,tuned
+all aligned,mae,13.0,Ridge/E2 Signed PE,0.00860380917956651,snapshot/outer_train,tuned
+all aligned,mae,14.0,Ridge/E5 Absolute + Raw,0.008609708658216513,snapshot/outer_train,tuned
+all aligned,mae,15.0,XGB/tuned/X1,0.008622310708436326,snapshot/outer_train,tuned
+all aligned,mae,16.0,XGB/fixed/X1,0.00863182293778069,snapshot/outer_train,fixed
+all aligned,mae,17.0,XGB/tuned/X5,0.008659802694475274,snapshot/outer_train,tuned
+all aligned,mae,18.0,XGB/tuned/X3,0.008659876351813617,snapshot/outer_train,tuned
+all aligned,mae,19.0,XGB/tuned/X7,0.008800234435640791,snapshot/outer_train,tuned
+all aligned,mae,20.0,XGB/tuned/X6,0.00885494027798438,snapshot/outer_train,tuned
+all aligned,mae,21.0,XGB/fixed/X4,0.008871209873902308,snapshot/outer_train,fixed
+all aligned,mae,22.0,XGB/fixed/X2,0.00890153106198223,snapshot/outer_train,fixed
+all aligned,mae,23.0,Ridge/E5 Absolute + Diffusion,0.00893663109270371,snapshot/outer_train,tuned
+all aligned,mae,24.0,XGB/tuned/X10,0.008937731476677696,snapshot/outer_train,tuned
+all aligned,mae,25.0,XGB/fixed/X7,0.008938164777806066,snapshot/outer_train,fixed
+all aligned,mae,26.0,XGB/fixed/X10,0.008939630511742336,snapshot/outer_train,fixed
+all aligned,mae,27.0,Ridge/E3 All Physics,0.008955558156818162,snapshot/outer_train,tuned
+all aligned,mae,28.0,D3/LSTM,0.008965088889178479,sequence-D3/outer_train,tuned
+all aligned,mae,29.0,XGB/tuned/X2,0.009008285415855365,snapshot/outer_train,tuned
+all aligned,mae,30.0,XGB/fixed/X3,0.009008618368180333,snapshot/outer_train,fixed
+all aligned,mae,31.0,D2/controlled/M6,0.00904378449349268,snapshot/outer_train,controlled
+all aligned,mae,32.0,D5/P4,0.009065056792788012,snapshot/outer_train,tuned
+all aligned,mae,33.0,Ridge/E2 All PE,0.009107055349504397,snapshot/outer_train,tuned
+all aligned,mae,34.0,D1/MLP,0.009126948042141411,snapshot/outer_train,tuned
+all aligned,mae,35.0,D5/P3,0.00913289952983527,snapshot/outer_train,fixed
+all aligned,mae,36.0,XGB/fixed/X6,0.009176480389866994,snapshot/outer_train,fixed
+all aligned,mae,37.0,XGB/fixed/X8,0.009316482404700961,snapshot/outer_train,fixed
+all aligned,mae,38.0,D4/tuned/L1,0.009339458816714847,sequence-D4/outer_train,tuned
+all aligned,mae,39.0,XGB/tuned/X9,0.009421539261872572,snapshot/outer_train,tuned
+all aligned,mae,40.0,D3/Flat,0.009451889073142278,sequence-D3/outer_train,controlled
+all aligned,mae,41.0,XGB/tuned/X8,0.009457530294721028,snapshot/outer_train,tuned
+all aligned,mae,42.0,Ridge/E5 All Physics,0.009461100563345412,snapshot/outer_train,tuned
+all aligned,mae,43.0,D2/tuned/M6,0.009488831657366699,snapshot/outer_train,tuned
+all aligned,mae,44.0,XGB/fixed/X5,0.009530799618434529,snapshot/outer_train,fixed
+all aligned,mae,45.0,XGB/fixed/X9,0.009573154025736148,snapshot/outer_train,fixed
+all aligned,mae,46.0,D2/controlled/M7,0.009667268265957442,snapshot/outer_train,controlled
+all aligned,mae,47.0,XGB/tuned/X4,0.009685110373846801,snapshot/outer_train,tuned
+all aligned,mae,48.0,D4/tuned/L4,0.009687947229584368,sequence-D4/outer_train,tuned
+all aligned,mae,49.0,D2/tuned/M7,0.009795697051109973,snapshot/outer_train,tuned
+all aligned,mae,50.0,D5/P2,0.00985642505413193,snapshot/outer_train,structural
+all aligned,mae,51.0,D4/tuned/L2,0.010005532156963846,sequence-D4/outer_train,tuned
+all aligned,mae,52.0,D4/tuned/L3,0.010167579004771351,sequence-D4/outer_train,tuned
+all aligned,mae,53.0,D4/tuned/L5,0.010495571685523484,sequence-D4/outer_train,tuned
+all aligned,mae,54.0,D4/controlled/L2,0.010571192909885264,sequence-D4/outer_train,controlled
+all aligned,mae,55.0,D4/controlled/L4,0.01071140637158766,sequence-D4/outer_train,controlled
+all aligned,mae,56.0,D4/controlled/L3,0.010727013708062158,sequence-D4/outer_train,controlled
+all aligned,mae,57.0,D2/controlled/M2,0.010901454842076,snapshot/outer_train,controlled
+all aligned,mae,58.0,D2/tuned/M5,0.012101634366973452,snapshot/outer_train,tuned
+all aligned,mae,59.0,D4/controlled/L5,0.0121972568969605,sequence-D4/outer_train,controlled
+all aligned,mae,60.0,D2/tuned/M2,0.012778346190367898,snapshot/outer_train,tuned
+all aligned,mae,61.0,D2/tuned/M4,0.013038195089476663,snapshot/outer_train,tuned
+all aligned,mae,62.0,D2/controlled/M3,0.013149673271366806,snapshot/outer_train,controlled
+all aligned,mae,63.0,D2/tuned/M3,0.01378578051634835,snapshot/outer_train,tuned
+all aligned,mae,64.0,D2/tuned/M8,0.013820040994462386,snapshot/outer_train,tuned
+all aligned,mae,65.0,D2/tuned/M9,0.014101179886724852,snapshot/outer_train,tuned
+all aligned,mae,66.0,D2/controlled/M5,0.014633922563913644,snapshot/outer_train,controlled
+all aligned,mae,67.0,D2/controlled/M9,0.01503015647086513,snapshot/outer_train,controlled
+all aligned,mae,68.0,D2/controlled/M10,0.015490259590682641,snapshot/outer_train,controlled
+all aligned,mae,69.0,D2/controlled/M4,0.016047677970026812,snapshot/outer_train,controlled
+all aligned,mae,70.0,D2/controlled/M8,0.016853224442830318,snapshot/outer_train,controlled
+all aligned,mae,71.0,D2/tuned/M10,0.018473887356575167,snapshot/outer_train,tuned
+all aligned,qlike,1.0,Ridge/E5 All Physics,0.4913984291497605,snapshot/outer_train,tuned
+all aligned,qlike,2.0,Ridge/E5 Absolute + Diffusion,0.5137635252033669,snapshot/outer_train,tuned
+all aligned,qlike,3.0,Ridge/E5 Absolute + Centered,0.5359351319961637,snapshot/outer_train,tuned
+all aligned,qlike,4.0,Ridge/E3 All Physics,0.5369023347027077,snapshot/outer_train,tuned
+all aligned,qlike,5.0,D5/P2,0.5410604882510379,snapshot/outer_train,structural
+all aligned,qlike,6.0,Ridge/E5 Absolute + Raw,0.5461189373342238,snapshot/outer_train,tuned
+all aligned,qlike,7.0,Ridge/E2 All PE,0.5528367780711265,snapshot/outer_train,tuned
+all aligned,qlike,8.0,Ridge/E3 Absolute Physics,0.5671839953476616,snapshot/outer_train,tuned
+all aligned,qlike,9.0,Ridge/E1 Absolute Hurst,0.577841087537685,snapshot/outer_train,tuned
+all aligned,qlike,10.0,XGB/fixed/X3,0.5829526690367968,snapshot/outer_train,fixed
+all aligned,qlike,11.0,XGB/tuned/X3,0.5869164344346179,snapshot/outer_train,tuned
+all aligned,qlike,12.0,D2/controlled/M10,0.595751791917564,snapshot/outer_train,controlled
+all aligned,qlike,13.0,XGB/fixed/X9,0.6002393176998914,snapshot/outer_train,fixed
+all aligned,qlike,14.0,XGB/fixed/X8,0.6031022184012997,snapshot/outer_train,fixed
+all aligned,qlike,15.0,D2/controlled/M7,0.6032385083528378,snapshot/outer_train,controlled
+all aligned,qlike,16.0,D2/controlled/M3,0.6107898875123114,snapshot/outer_train,controlled
+all aligned,qlike,17.0,D2/controlled/M9,0.6164101136177828,snapshot/outer_train,controlled
+all aligned,qlike,18.0,D5/P5,0.6164309365328957,snapshot/outer_train,tuned
+all aligned,qlike,19.0,D5/P1,0.6169491152110543,snapshot/outer_train,fixed
+all aligned,qlike,20.0,D2/tuned/M9,0.6324408611377124,snapshot/outer_train,tuned
+all aligned,qlike,21.0,D5/P4,0.6447540781716596,snapshot/outer_train,tuned
+all aligned,qlike,22.0,XGB/fixed/X4,0.6448840581079666,snapshot/outer_train,fixed
+all aligned,qlike,23.0,D1/MLP,0.6535908951097051,snapshot/outer_train,tuned
+all aligned,qlike,24.0,XGB/tuned/X9,0.6584415240460894,snapshot/outer_train,tuned
+all aligned,qlike,25.0,XGB/tuned/X8,0.6590962651069466,snapshot/outer_train,tuned
+all aligned,qlike,26.0,Ridge/E1 All Hurst,0.6603897420091017,snapshot/outer_train,tuned
+all aligned,qlike,27.0,D5/P3,0.6647795915036131,snapshot/outer_train,fixed
+all aligned,qlike,28.0,D2/controlled/M2,0.673859435288652,snapshot/outer_train,controlled
+all aligned,qlike,29.0,D2/tuned/M7,0.6757794457343288,snapshot/outer_train,tuned
+all aligned,qlike,30.0,D2/controlled/M8,0.6879713954023663,snapshot/outer_train,controlled
+all aligned,qlike,31.0,D2/tuned/M8,0.6917204395552545,snapshot/outer_train,tuned
+all aligned,qlike,32.0,XGB/fixed/X10,0.6963241239772904,snapshot/outer_train,fixed
+all aligned,qlike,33.0,XGB/tuned/X7,0.7068101693988509,snapshot/outer_train,tuned
+all aligned,qlike,34.0,XGB/fixed/X1,0.7075586900885992,snapshot/outer_train,fixed
+all aligned,qlike,35.0,D2/tuned/M3,0.7093448051431823,snapshot/outer_train,tuned
+all aligned,qlike,36.0,XGB/tuned/X4,0.7110870285811826,snapshot/outer_train,tuned
+all aligned,qlike,37.0,Ridge/E4 Raw Diffusion,0.7163465948993357,snapshot/outer_train,tuned
+all aligned,qlike,38.0,XGB/fixed/X6,0.7164963205987033,snapshot/outer_train,fixed
+all aligned,qlike,39.0,XGB/tuned/X6,0.7214408099114025,snapshot/outer_train,tuned
+all aligned,qlike,40.0,XGB/tuned/X10,0.7269941526303176,snapshot/outer_train,tuned
+all aligned,qlike,41.0,XGB/tuned/X5,0.7306047560898826,snapshot/outer_train,tuned
+all aligned,qlike,42.0,D2/controlled/M6,0.734519037244678,snapshot/outer_train,controlled
+all aligned,qlike,43.0,D2/tuned/M6,0.737746008600283,snapshot/outer_train,tuned
+all aligned,qlike,44.0,XGB/fixed/X7,0.7377646458034722,snapshot/outer_train,fixed
+all aligned,qlike,45.0,Ridge/E2 Absolute PE,0.7415230029699591,snapshot/outer_train,tuned
+all aligned,qlike,46.0,D2/tuned/M10,0.7417886450610629,snapshot/outer_train,tuned
+all aligned,qlike,47.0,XGB/fixed/X2,0.7419293423613049,snapshot/outer_train,fixed
+all aligned,qlike,48.0,XGB/tuned/X1,0.7492624838236732,snapshot/outer_train,tuned
+all aligned,qlike,49.0,D2/tuned/M4,0.7597265503655236,snapshot/outer_train,tuned
+all aligned,qlike,50.0,Ridge/E4 All Diffusion,0.7650512537676117,snapshot/outer_train,tuned
+all aligned,qlike,51.0,Ridge/E2 Signed PE,0.7717359812292376,snapshot/outer_train,tuned
+all aligned,qlike,52.0,XGB/fixed/X5,0.772003580879238,snapshot/outer_train,fixed
+all aligned,qlike,53.0,Ridge/E4 Centered Diffusion,0.7731450586412908,snapshot/outer_train,tuned
+all aligned,qlike,54.0,D2/tuned/M5,0.8044531543490528,snapshot/outer_train,tuned
+all aligned,qlike,55.0,XGB/tuned/X2,0.8099381921224318,snapshot/outer_train,tuned
+all aligned,qlike,56.0,D2/controlled/M4,0.8232606207155199,snapshot/outer_train,controlled
+all aligned,qlike,57.0,D2/tuned/M2,0.8331577218547903,snapshot/outer_train,tuned
+all aligned,qlike,58.0,D3/Flat,0.8336323588651178,sequence-D3/outer_train,controlled
+all aligned,qlike,59.0,Ridge/E0 Conventional,0.8399416984627139,snapshot/outer_train,tuned
+all aligned,qlike,60.0,D3/LSTM,0.8568213286103801,sequence-D3/outer_train,tuned
+all aligned,qlike,61.0,D2/controlled/M5,0.8907917422398411,snapshot/outer_train,controlled
+all aligned,qlike,62.0,D4/tuned/L1,1.0942479551351925,sequence-D4/outer_train,tuned
+all aligned,qlike,63.0,Ridge/E1 Signed Hurst,1.1075506733405502,snapshot/outer_train,tuned
+all aligned,qlike,64.0,D4/tuned/L5,1.18418777365182,sequence-D4/outer_train,tuned
+all aligned,qlike,65.0,D4/tuned/L4,1.2240175339291854,sequence-D4/outer_train,tuned
+all aligned,qlike,66.0,D4/tuned/L2,1.5236411209070582,sequence-D4/outer_train,tuned
+all aligned,qlike,67.0,D4/controlled/L2,1.8606414781333724,sequence-D4/outer_train,controlled
+all aligned,qlike,68.0,D4/controlled/L4,2.126798295636871,sequence-D4/outer_train,controlled
+all aligned,qlike,69.0,D4/tuned/L3,2.397788622737301,sequence-D4/outer_train,tuned
+all aligned,qlike,70.0,D4/controlled/L3,4.94203250031172,sequence-D4/outer_train,controlled
+all aligned,qlike,71.0,D4/controlled/L5,893101.9489648262,sequence-D4/outer_train,controlled
+representative,rmse,1.0,Ridge/E0 Conventional,0.014592748338163508,snapshot/outer_train,tuned
+representative,rmse,2.0,D5/P5,0.01486854080575422,snapshot/outer_train,tuned
+representative,rmse,3.0,D5/P2,0.01605500950853609,snapshot/outer_train,structural
+representative,rmse,4.0,D1/MLP,0.01634017896501108,snapshot/outer_train,tuned
+representative,rmse,5.0,XGB/tuned/X1,0.01643700166647518,snapshot/outer_train,tuned
+representative,rmse,6.0,D5/P4,0.016610379769739437,snapshot/outer_train,tuned
+representative,rmse,7.0,D3/Flat,0.016741393889961077,sequence-D3/outer_train,controlled
+representative,rmse,8.0,D3/LSTM,0.017407036733572447,sequence-D3/outer_train,tuned
+representative,rmse,9.0,D4/tuned/L1,0.018481440336704815,sequence-D4/outer_train,tuned
+representative,mae,1.0,Ridge/E0 Conventional,0.008341934373015615,snapshot/outer_train,tuned
+representative,mae,2.0,D5/P5,0.008390623029650402,snapshot/outer_train,tuned
+representative,mae,3.0,XGB/tuned/X1,0.008622310708436326,snapshot/outer_train,tuned
+representative,mae,4.0,D3/LSTM,0.008965088889178479,sequence-D3/outer_train,tuned
+representative,mae,5.0,D5/P4,0.009065056792788012,snapshot/outer_train,tuned
+representative,mae,6.0,D1/MLP,0.009126948042141411,snapshot/outer_train,tuned
+representative,mae,7.0,D4/tuned/L1,0.009339458816714847,sequence-D4/outer_train,tuned
+representative,mae,8.0,D3/Flat,0.009451889073142278,sequence-D3/outer_train,controlled
+representative,mae,9.0,D5/P2,0.00985642505413193,snapshot/outer_train,structural
+representative,qlike,1.0,D5/P2,0.5410604882510379,snapshot/outer_train,structural
+representative,qlike,2.0,D5/P5,0.6164309365328957,snapshot/outer_train,tuned
+representative,qlike,3.0,D5/P4,0.6447540781716596,snapshot/outer_train,tuned
+representative,qlike,4.0,D1/MLP,0.6535908951097051,snapshot/outer_train,tuned
+representative,qlike,5.0,XGB/tuned/X1,0.7492624838236732,snapshot/outer_train,tuned
+representative,qlike,6.0,D3/Flat,0.8336323588651178,sequence-D3/outer_train,controlled
+representative,qlike,7.0,Ridge/E0 Conventional,0.8399416984627139,snapshot/outer_train,tuned
+representative,qlike,8.0,D3/LSTM,0.8568213286103801,sequence-D3/outer_train,tuned
+representative,qlike,9.0,D4/tuned/L1,1.0942479551351925,sequence-D4/outer_train,tuned
+D5,rmse,1.0,D5/P5,0.01486854080575422,snapshot/outer_train,tuned
+D5,rmse,2.0,D5/P1,0.014872205003365918,snapshot/outer_train,fixed
+D5,rmse,3.0,D5/P2,0.01605500950853609,snapshot/outer_train,structural
+D5,rmse,4.0,D1/MLP,0.01634017896501108,snapshot/outer_train,tuned
+D5,rmse,5.0,D5/P3,0.016477022136892474,snapshot/outer_train,fixed
+D5,rmse,6.0,D5/P4,0.016610379769739437,snapshot/outer_train,tuned
+D5,mae,1.0,D5/P5,0.008390623029650402,snapshot/outer_train,tuned
+D5,mae,2.0,D5/P1,0.008395425509542444,snapshot/outer_train,fixed
+D5,mae,3.0,D5/P4,0.009065056792788012,snapshot/outer_train,tuned
+D5,mae,4.0,D1/MLP,0.009126948042141411,snapshot/outer_train,tuned
+D5,mae,5.0,D5/P3,0.00913289952983527,snapshot/outer_train,fixed
+D5,mae,6.0,D5/P2,0.00985642505413193,snapshot/outer_train,structural
+D5,qlike,1.0,D5/P2,0.5410604882510379,snapshot/outer_train,structural
+D5,qlike,2.0,D5/P5,0.6164309365328957,snapshot/outer_train,tuned
+D5,qlike,3.0,D5/P1,0.6169491152110543,snapshot/outer_train,fixed
+D5,qlike,4.0,D5/P4,0.6447540781716596,snapshot/outer_train,tuned
+D5,qlike,5.0,D1/MLP,0.6535908951097051,snapshot/outer_train,tuned
+D5,qlike,6.0,D5/P3,0.6647795915036131,snapshot/outer_train,fixed
+conventional,rmse,1.0,Ridge/E0 Conventional,0.014592748338163508,snapshot/outer_train,tuned
+conventional,rmse,2.0,D5/P5,0.01486854080575422,snapshot/outer_train,tuned
+conventional,rmse,3.0,D5/P1,0.014872205003365918,snapshot/outer_train,fixed
+conventional,rmse,4.0,D1/MLP,0.01634017896501108,snapshot/outer_train,tuned
+conventional,rmse,5.0,XGB/fixed/X1,0.016413406551379378,snapshot/outer_train,fixed
+conventional,rmse,6.0,XGB/tuned/X1,0.01643700166647518,snapshot/outer_train,tuned
+conventional,rmse,7.0,D3/Flat,0.016741393889961077,sequence-D3/outer_train,controlled
+conventional,rmse,8.0,D3/LSTM,0.017407036733572447,sequence-D3/outer_train,tuned
+conventional,rmse,9.0,D4/tuned/L1,0.018481440336704815,sequence-D4/outer_train,tuned
+conventional,mae,1.0,Ridge/E0 Conventional,0.008341934373015615,snapshot/outer_train,tuned
+conventional,mae,2.0,D5/P5,0.008390623029650402,snapshot/outer_train,tuned
+conventional,mae,3.0,D5/P1,0.008395425509542444,snapshot/outer_train,fixed
+conventional,mae,4.0,XGB/tuned/X1,0.008622310708436326,snapshot/outer_train,tuned
+conventional,mae,5.0,XGB/fixed/X1,0.00863182293778069,snapshot/outer_train,fixed
+conventional,mae,6.0,D3/LSTM,0.008965088889178479,sequence-D3/outer_train,tuned
+conventional,mae,7.0,D1/MLP,0.009126948042141411,snapshot/outer_train,tuned
+conventional,mae,8.0,D4/tuned/L1,0.009339458816714847,sequence-D4/outer_train,tuned
+conventional,mae,9.0,D3/Flat,0.009451889073142278,sequence-D3/outer_train,controlled
+conventional,qlike,1.0,D5/P5,0.6164309365328957,snapshot/outer_train,tuned
+conventional,qlike,2.0,D5/P1,0.6169491152110543,snapshot/outer_train,fixed
+conventional,qlike,3.0,D1/MLP,0.6535908951097051,snapshot/outer_train,tuned
+conventional,qlike,4.0,XGB/fixed/X1,0.7075586900885992,snapshot/outer_train,fixed
+conventional,qlike,5.0,XGB/tuned/X1,0.7492624838236732,snapshot/outer_train,tuned
+conventional,qlike,6.0,D3/Flat,0.8336323588651178,sequence-D3/outer_train,controlled
+conventional,qlike,7.0,Ridge/E0 Conventional,0.8399416984627139,snapshot/outer_train,tuned
+conventional,qlike,8.0,D3/LSTM,0.8568213286103801,sequence-D3/outer_train,tuned
+conventional,qlike,9.0,D4/tuned/L1,1.0942479551351925,sequence-D4/outer_train,tuned
+physics augmented,rmse,1.0,Ridge/E3 Absolute Physics,0.014383742849175565,snapshot/outer_train,tuned
+physics augmented,rmse,2.0,Ridge/E5 Absolute + Raw,0.014437226213889322,snapshot/outer_train,tuned
+physics augmented,rmse,3.0,Ridge/E5 Absolute + Centered,0.014463564603142036,snapshot/outer_train,tuned
+physics augmented,rmse,4.0,Ridge/E1 Absolute Hurst,0.014529267941943029,snapshot/outer_train,tuned
+physics augmented,rmse,5.0,Ridge/E4 Raw Diffusion,0.01454059587314637,snapshot/outer_train,tuned
+physics augmented,rmse,6.0,Ridge/E4 Centered Diffusion,0.014619612134940466,snapshot/outer_train,tuned
+physics augmented,rmse,7.0,Ridge/E2 Absolute PE,0.014621580796611125,snapshot/outer_train,tuned
+physics augmented,rmse,8.0,Ridge/E5 Absolute + Diffusion,0.01477543451488532,snapshot/outer_train,tuned
+physics augmented,rmse,9.0,Ridge/E4 All Diffusion,0.014785817670446727,snapshot/outer_train,tuned
+physics augmented,rmse,10.0,Ridge/E1 All Hurst,0.014934483681398596,snapshot/outer_train,tuned
+physics augmented,rmse,11.0,Ridge/E2 Signed PE,0.015135874177927647,snapshot/outer_train,tuned
+physics augmented,rmse,12.0,Ridge/E1 Signed Hurst,0.015197102532023657,snapshot/outer_train,tuned
+physics augmented,rmse,13.0,Ridge/E2 All PE,0.015274922116102171,snapshot/outer_train,tuned
+physics augmented,rmse,14.0,Ridge/E3 All Physics,0.015354646973399104,snapshot/outer_train,tuned
+physics augmented,rmse,15.0,D2/controlled/M6,0.015493229146178024,snapshot/outer_train,controlled
+physics augmented,rmse,16.0,Ridge/E5 All Physics,0.01566558509395672,snapshot/outer_train,tuned
+physics augmented,rmse,17.0,XGB/tuned/X3,0.01585192747963727,snapshot/outer_train,tuned
+physics augmented,rmse,18.0,XGB/fixed/X3,0.015980895058300748,snapshot/outer_train,fixed
+physics augmented,rmse,19.0,XGB/fixed/X4,0.016478314503477132,snapshot/outer_train,fixed
+physics augmented,rmse,20.0,D2/tuned/M6,0.016535117990883093,snapshot/outer_train,tuned
+physics augmented,rmse,21.0,D2/controlled/M2,0.016638246447755516,snapshot/outer_train,controlled
+physics augmented,rmse,22.0,XGB/tuned/X7,0.016639969837032354,snapshot/outer_train,tuned
+physics augmented,rmse,23.0,XGB/tuned/X6,0.016685202522704317,snapshot/outer_train,tuned
+physics augmented,rmse,24.0,XGB/fixed/X8,0.016690972658048017,snapshot/outer_train,fixed
+physics augmented,rmse,25.0,XGB/fixed/X2,0.01672980432601257,snapshot/outer_train,fixed
+physics augmented,rmse,26.0,XGB/tuned/X5,0.01673211262678363,snapshot/outer_train,tuned
+physics augmented,rmse,27.0,XGB/tuned/X9,0.016738479331582318,snapshot/outer_train,tuned
+physics augmented,rmse,28.0,XGB/tuned/X2,0.016740422163483218,snapshot/outer_train,tuned
+physics augmented,rmse,29.0,XGB/fixed/X7,0.016850346395632727,snapshot/outer_train,fixed
+physics augmented,rmse,30.0,XGB/fixed/X10,0.016910679723076943,snapshot/outer_train,fixed
+physics augmented,rmse,31.0,XGB/tuned/X10,0.016927239013805405,snapshot/outer_train,tuned
+physics augmented,rmse,32.0,D2/controlled/M7,0.01701564640065204,snapshot/outer_train,controlled
+physics augmented,rmse,33.0,XGB/fixed/X9,0.01706647651303602,snapshot/outer_train,fixed
+physics augmented,rmse,34.0,XGB/tuned/X8,0.017078992089771684,snapshot/outer_train,tuned
+physics augmented,rmse,35.0,XGB/fixed/X6,0.017116755678429157,snapshot/outer_train,fixed
+physics augmented,rmse,36.0,D2/tuned/M7,0.01721907606937464,snapshot/outer_train,tuned
+physics augmented,rmse,37.0,XGB/tuned/X4,0.017228917717554453,snapshot/outer_train,tuned
+physics augmented,rmse,38.0,XGB/fixed/X5,0.017427807473586646,snapshot/outer_train,fixed
+physics augmented,rmse,39.0,D4/tuned/L4,0.018459853307583648,sequence-D4/outer_train,tuned
+physics augmented,rmse,40.0,D2/tuned/M5,0.01853192782558035,snapshot/outer_train,tuned
+physics augmented,rmse,41.0,D4/tuned/L5,0.018905007924547006,sequence-D4/outer_train,tuned
+physics augmented,rmse,42.0,D4/tuned/L3,0.01905966288878704,sequence-D4/outer_train,tuned
+physics augmented,rmse,43.0,D2/tuned/M4,0.019428015414868004,snapshot/outer_train,tuned
+physics augmented,rmse,44.0,D4/tuned/L2,0.01943836673593677,sequence-D4/outer_train,tuned
+physics augmented,rmse,45.0,D2/tuned/M2,0.019509719833778295,snapshot/outer_train,tuned
+physics augmented,rmse,46.0,D2/tuned/M8,0.019581077916742046,snapshot/outer_train,tuned
+physics augmented,rmse,47.0,D4/controlled/L3,0.01964274565441915,sequence-D4/outer_train,controlled
+physics augmented,rmse,48.0,D2/controlled/M3,0.01997103906114278,snapshot/outer_train,controlled
+physics augmented,rmse,49.0,D4/controlled/L2,0.0200845683525197,sequence-D4/outer_train,controlled
+physics augmented,rmse,50.0,D2/tuned/M9,0.020111192728733976,snapshot/outer_train,tuned
+physics augmented,rmse,51.0,D4/controlled/L4,0.020111724311378292,sequence-D4/outer_train,controlled
+physics augmented,rmse,52.0,D2/tuned/M3,0.020625130865093457,snapshot/outer_train,tuned
+physics augmented,rmse,53.0,D2/controlled/M9,0.020848126488983876,snapshot/outer_train,controlled
+physics augmented,rmse,54.0,D4/controlled/L5,0.021875881330913907,sequence-D4/outer_train,controlled
+physics augmented,rmse,55.0,D2/controlled/M5,0.021940963311771512,snapshot/outer_train,controlled
+physics augmented,rmse,56.0,D2/controlled/M10,0.02368603747505614,snapshot/outer_train,controlled
+physics augmented,rmse,57.0,D2/controlled/M4,0.023871420925180523,snapshot/outer_train,controlled
+physics augmented,rmse,58.0,D2/controlled/M8,0.0244022385648046,snapshot/outer_train,controlled
+physics augmented,rmse,59.0,D2/tuned/M10,0.026758062126642532,snapshot/outer_train,tuned
+physics augmented,mae,1.0,Ridge/E4 Centered Diffusion,0.008347193657644678,snapshot/outer_train,tuned
+physics augmented,mae,2.0,Ridge/E4 Raw Diffusion,0.008373544027514399,snapshot/outer_train,tuned
+physics augmented,mae,3.0,Ridge/E4 All Diffusion,0.008375426798110477,snapshot/outer_train,tuned
+physics augmented,mae,4.0,Ridge/E2 Absolute PE,0.008408500566102416,snapshot/outer_train,tuned
+physics augmented,mae,5.0,Ridge/E5 Absolute + Centered,0.008446194722220215,snapshot/outer_train,tuned
+physics augmented,mae,6.0,Ridge/E1 All Hurst,0.008454920806821043,snapshot/outer_train,tuned
+physics augmented,mae,7.0,Ridge/E3 Absolute Physics,0.008489580712643684,snapshot/outer_train,tuned
+physics augmented,mae,8.0,Ridge/E1 Signed Hurst,0.008528499090754503,snapshot/outer_train,tuned
+physics augmented,mae,9.0,Ridge/E1 Absolute Hurst,0.008591178671493699,snapshot/outer_train,tuned
+physics augmented,mae,10.0,Ridge/E2 Signed PE,0.00860380917956651,snapshot/outer_train,tuned
+physics augmented,mae,11.0,Ridge/E5 Absolute + Raw,0.008609708658216513,snapshot/outer_train,tuned
+physics augmented,mae,12.0,XGB/tuned/X5,0.008659802694475274,snapshot/outer_train,tuned
+physics augmented,mae,13.0,XGB/tuned/X3,0.008659876351813617,snapshot/outer_train,tuned
+physics augmented,mae,14.0,XGB/tuned/X7,0.008800234435640791,snapshot/outer_train,tuned
+physics augmented,mae,15.0,XGB/tuned/X6,0.00885494027798438,snapshot/outer_train,tuned
+physics augmented,mae,16.0,XGB/fixed/X4,0.008871209873902308,snapshot/outer_train,fixed
+physics augmented,mae,17.0,XGB/fixed/X2,0.00890153106198223,snapshot/outer_train,fixed
+physics augmented,mae,18.0,Ridge/E5 Absolute + Diffusion,0.00893663109270371,snapshot/outer_train,tuned
+physics augmented,mae,19.0,XGB/tuned/X10,0.008937731476677696,snapshot/outer_train,tuned
+physics augmented,mae,20.0,XGB/fixed/X7,0.008938164777806066,snapshot/outer_train,fixed
+physics augmented,mae,21.0,XGB/fixed/X10,0.008939630511742336,snapshot/outer_train,fixed
+physics augmented,mae,22.0,Ridge/E3 All Physics,0.008955558156818162,snapshot/outer_train,tuned
+physics augmented,mae,23.0,XGB/tuned/X2,0.009008285415855365,snapshot/outer_train,tuned
+physics augmented,mae,24.0,XGB/fixed/X3,0.009008618368180333,snapshot/outer_train,fixed
+physics augmented,mae,25.0,D2/controlled/M6,0.00904378449349268,snapshot/outer_train,controlled
+physics augmented,mae,26.0,Ridge/E2 All PE,0.009107055349504397,snapshot/outer_train,tuned
+physics augmented,mae,27.0,XGB/fixed/X6,0.009176480389866994,snapshot/outer_train,fixed
+physics augmented,mae,28.0,XGB/fixed/X8,0.009316482404700961,snapshot/outer_train,fixed
+physics augmented,mae,29.0,XGB/tuned/X9,0.009421539261872572,snapshot/outer_train,tuned
+physics augmented,mae,30.0,XGB/tuned/X8,0.009457530294721028,snapshot/outer_train,tuned
+physics augmented,mae,31.0,Ridge/E5 All Physics,0.009461100563345412,snapshot/outer_train,tuned
+physics augmented,mae,32.0,D2/tuned/M6,0.009488831657366699,snapshot/outer_train,tuned
+physics augmented,mae,33.0,XGB/fixed/X5,0.009530799618434529,snapshot/outer_train,fixed
+physics augmented,mae,34.0,XGB/fixed/X9,0.009573154025736148,snapshot/outer_train,fixed
+physics augmented,mae,35.0,D2/controlled/M7,0.009667268265957442,snapshot/outer_train,controlled
+physics augmented,mae,36.0,XGB/tuned/X4,0.009685110373846801,snapshot/outer_train,tuned
+physics augmented,mae,37.0,D4/tuned/L4,0.009687947229584368,sequence-D4/outer_train,tuned
+physics augmented,mae,38.0,D2/tuned/M7,0.009795697051109973,snapshot/outer_train,tuned
+physics augmented,mae,39.0,D4/tuned/L2,0.010005532156963846,sequence-D4/outer_train,tuned
+physics augmented,mae,40.0,D4/tuned/L3,0.010167579004771351,sequence-D4/outer_train,tuned
+physics augmented,mae,41.0,D4/tuned/L5,0.010495571685523484,sequence-D4/outer_train,tuned
+physics augmented,mae,42.0,D4/controlled/L2,0.010571192909885264,sequence-D4/outer_train,controlled
+physics augmented,mae,43.0,D4/controlled/L4,0.01071140637158766,sequence-D4/outer_train,controlled
+physics augmented,mae,44.0,D4/controlled/L3,0.010727013708062158,sequence-D4/outer_train,controlled
+physics augmented,mae,45.0,D2/controlled/M2,0.010901454842076,snapshot/outer_train,controlled
+physics augmented,mae,46.0,D2/tuned/M5,0.012101634366973452,snapshot/outer_train,tuned
+physics augmented,mae,47.0,D4/controlled/L5,0.0121972568969605,sequence-D4/outer_train,controlled
+physics augmented,mae,48.0,D2/tuned/M2,0.012778346190367898,snapshot/outer_train,tuned
+physics augmented,mae,49.0,D2/tuned/M4,0.013038195089476663,snapshot/outer_train,tuned
+physics augmented,mae,50.0,D2/controlled/M3,0.013149673271366806,snapshot/outer_train,controlled
+physics augmented,mae,51.0,D2/tuned/M3,0.01378578051634835,snapshot/outer_train,tuned
+physics augmented,mae,52.0,D2/tuned/M8,0.013820040994462386,snapshot/outer_train,tuned
+physics augmented,mae,53.0,D2/tuned/M9,0.014101179886724852,snapshot/outer_train,tuned
+physics augmented,mae,54.0,D2/controlled/M5,0.014633922563913644,snapshot/outer_train,controlled
+physics augmented,mae,55.0,D2/controlled/M9,0.01503015647086513,snapshot/outer_train,controlled
+physics augmented,mae,56.0,D2/controlled/M10,0.015490259590682641,snapshot/outer_train,controlled
+physics augmented,mae,57.0,D2/controlled/M4,0.016047677970026812,snapshot/outer_train,controlled
+physics augmented,mae,58.0,D2/controlled/M8,0.016853224442830318,snapshot/outer_train,controlled
+physics augmented,mae,59.0,D2/tuned/M10,0.018473887356575167,snapshot/outer_train,tuned
+physics augmented,qlike,1.0,Ridge/E5 All Physics,0.4913984291497605,snapshot/outer_train,tuned
+physics augmented,qlike,2.0,Ridge/E5 Absolute + Diffusion,0.5137635252033669,snapshot/outer_train,tuned
+physics augmented,qlike,3.0,Ridge/E5 Absolute + Centered,0.5359351319961637,snapshot/outer_train,tuned
+physics augmented,qlike,4.0,Ridge/E3 All Physics,0.5369023347027077,snapshot/outer_train,tuned
+physics augmented,qlike,5.0,Ridge/E5 Absolute + Raw,0.5461189373342238,snapshot/outer_train,tuned
+physics augmented,qlike,6.0,Ridge/E2 All PE,0.5528367780711265,snapshot/outer_train,tuned
+physics augmented,qlike,7.0,Ridge/E3 Absolute Physics,0.5671839953476616,snapshot/outer_train,tuned
+physics augmented,qlike,8.0,Ridge/E1 Absolute Hurst,0.577841087537685,snapshot/outer_train,tuned
+physics augmented,qlike,9.0,XGB/fixed/X3,0.5829526690367968,snapshot/outer_train,fixed
+physics augmented,qlike,10.0,XGB/tuned/X3,0.5869164344346179,snapshot/outer_train,tuned
+physics augmented,qlike,11.0,D2/controlled/M10,0.595751791917564,snapshot/outer_train,controlled
+physics augmented,qlike,12.0,XGB/fixed/X9,0.6002393176998914,snapshot/outer_train,fixed
+physics augmented,qlike,13.0,XGB/fixed/X8,0.6031022184012997,snapshot/outer_train,fixed
+physics augmented,qlike,14.0,D2/controlled/M7,0.6032385083528378,snapshot/outer_train,controlled
+physics augmented,qlike,15.0,D2/controlled/M3,0.6107898875123114,snapshot/outer_train,controlled
+physics augmented,qlike,16.0,D2/controlled/M9,0.6164101136177828,snapshot/outer_train,controlled
+physics augmented,qlike,17.0,D2/tuned/M9,0.6324408611377124,snapshot/outer_train,tuned
+physics augmented,qlike,18.0,XGB/fixed/X4,0.6448840581079666,snapshot/outer_train,fixed
+physics augmented,qlike,19.0,XGB/tuned/X9,0.6584415240460894,snapshot/outer_train,tuned
+physics augmented,qlike,20.0,XGB/tuned/X8,0.6590962651069466,snapshot/outer_train,tuned
+physics augmented,qlike,21.0,Ridge/E1 All Hurst,0.6603897420091017,snapshot/outer_train,tuned
+physics augmented,qlike,22.0,D2/controlled/M2,0.673859435288652,snapshot/outer_train,controlled
+physics augmented,qlike,23.0,D2/tuned/M7,0.6757794457343288,snapshot/outer_train,tuned
+physics augmented,qlike,24.0,D2/controlled/M8,0.6879713954023663,snapshot/outer_train,controlled
+physics augmented,qlike,25.0,D2/tuned/M8,0.6917204395552545,snapshot/outer_train,tuned
+physics augmented,qlike,26.0,XGB/fixed/X10,0.6963241239772904,snapshot/outer_train,fixed
+physics augmented,qlike,27.0,XGB/tuned/X7,0.7068101693988509,snapshot/outer_train,tuned
+physics augmented,qlike,28.0,D2/tuned/M3,0.7093448051431823,snapshot/outer_train,tuned
+physics augmented,qlike,29.0,XGB/tuned/X4,0.7110870285811826,snapshot/outer_train,tuned
+physics augmented,qlike,30.0,Ridge/E4 Raw Diffusion,0.7163465948993357,snapshot/outer_train,tuned
+physics augmented,qlike,31.0,XGB/fixed/X6,0.7164963205987033,snapshot/outer_train,fixed
+physics augmented,qlike,32.0,XGB/tuned/X6,0.7214408099114025,snapshot/outer_train,tuned
+physics augmented,qlike,33.0,XGB/tuned/X10,0.7269941526303176,snapshot/outer_train,tuned
+physics augmented,qlike,34.0,XGB/tuned/X5,0.7306047560898826,snapshot/outer_train,tuned
+physics augmented,qlike,35.0,D2/controlled/M6,0.734519037244678,snapshot/outer_train,controlled
+physics augmented,qlike,36.0,D2/tuned/M6,0.737746008600283,snapshot/outer_train,tuned
+physics augmented,qlike,37.0,XGB/fixed/X7,0.7377646458034722,snapshot/outer_train,fixed
+physics augmented,qlike,38.0,Ridge/E2 Absolute PE,0.7415230029699591,snapshot/outer_train,tuned
+physics augmented,qlike,39.0,D2/tuned/M10,0.7417886450610629,snapshot/outer_train,tuned
+physics augmented,qlike,40.0,XGB/fixed/X2,0.7419293423613049,snapshot/outer_train,fixed
+physics augmented,qlike,41.0,D2/tuned/M4,0.7597265503655236,snapshot/outer_train,tuned
+physics augmented,qlike,42.0,Ridge/E4 All Diffusion,0.7650512537676117,snapshot/outer_train,tuned
+physics augmented,qlike,43.0,Ridge/E2 Signed PE,0.7717359812292376,snapshot/outer_train,tuned
+physics augmented,qlike,44.0,XGB/fixed/X5,0.772003580879238,snapshot/outer_train,fixed
+physics augmented,qlike,45.0,Ridge/E4 Centered Diffusion,0.7731450586412908,snapshot/outer_train,tuned
+physics augmented,qlike,46.0,D2/tuned/M5,0.8044531543490528,snapshot/outer_train,tuned
+physics augmented,qlike,47.0,XGB/tuned/X2,0.8099381921224318,snapshot/outer_train,tuned
+physics augmented,qlike,48.0,D2/controlled/M4,0.8232606207155199,snapshot/outer_train,controlled
+physics augmented,qlike,49.0,D2/tuned/M2,0.8331577218547903,snapshot/outer_train,tuned
+physics augmented,qlike,50.0,D2/controlled/M5,0.8907917422398411,snapshot/outer_train,controlled
+physics augmented,qlike,51.0,Ridge/E1 Signed Hurst,1.1075506733405502,snapshot/outer_train,tuned
+physics augmented,qlike,52.0,D4/tuned/L5,1.18418777365182,sequence-D4/outer_train,tuned
+physics augmented,qlike,53.0,D4/tuned/L4,1.2240175339291854,sequence-D4/outer_train,tuned
+physics augmented,qlike,54.0,D4/tuned/L2,1.5236411209070582,sequence-D4/outer_train,tuned
+physics augmented,qlike,55.0,D4/controlled/L2,1.8606414781333724,sequence-D4/outer_train,controlled
+physics augmented,qlike,56.0,D4/controlled/L4,2.126798295636871,sequence-D4/outer_train,controlled
+physics augmented,qlike,57.0,D4/tuned/L3,2.397788622737301,sequence-D4/outer_train,tuned
+physics augmented,qlike,58.0,D4/controlled/L3,4.94203250031172,sequence-D4/outer_train,controlled
+physics augmented,qlike,59.0,D4/controlled/L5,893101.9489648262,sequence-D4/outer_train,controlled
+deep learning,rmse,1.0,D5/P5,0.01486854080575422,snapshot/outer_train,tuned
+deep learning,rmse,2.0,D5/P1,0.014872205003365918,snapshot/outer_train,fixed
+deep learning,rmse,3.0,D2/controlled/M6,0.015493229146178024,snapshot/outer_train,controlled
+deep learning,rmse,4.0,D1/MLP,0.01634017896501108,snapshot/outer_train,tuned
+deep learning,rmse,5.0,D5/P3,0.016477022136892474,snapshot/outer_train,fixed
+deep learning,rmse,6.0,D2/tuned/M6,0.016535117990883093,snapshot/outer_train,tuned
+deep learning,rmse,7.0,D5/P4,0.016610379769739437,snapshot/outer_train,tuned
+deep learning,rmse,8.0,D2/controlled/M2,0.016638246447755516,snapshot/outer_train,controlled
+deep learning,rmse,9.0,D3/Flat,0.016741393889961077,sequence-D3/outer_train,controlled
+deep learning,rmse,10.0,D2/controlled/M7,0.01701564640065204,snapshot/outer_train,controlled
+deep learning,rmse,11.0,D2/tuned/M7,0.01721907606937464,snapshot/outer_train,tuned
+deep learning,rmse,12.0,D3/LSTM,0.017407036733572447,sequence-D3/outer_train,tuned
+deep learning,rmse,13.0,D4/tuned/L4,0.018459853307583648,sequence-D4/outer_train,tuned
+deep learning,rmse,14.0,D4/tuned/L1,0.018481440336704815,sequence-D4/outer_train,tuned
+deep learning,rmse,15.0,D2/tuned/M5,0.01853192782558035,snapshot/outer_train,tuned
+deep learning,rmse,16.0,D4/tuned/L5,0.018905007924547006,sequence-D4/outer_train,tuned
+deep learning,rmse,17.0,D4/tuned/L3,0.01905966288878704,sequence-D4/outer_train,tuned
+deep learning,rmse,18.0,D2/tuned/M4,0.019428015414868004,snapshot/outer_train,tuned
+deep learning,rmse,19.0,D4/tuned/L2,0.01943836673593677,sequence-D4/outer_train,tuned
+deep learning,rmse,20.0,D2/tuned/M2,0.019509719833778295,snapshot/outer_train,tuned
+deep learning,rmse,21.0,D2/tuned/M8,0.019581077916742046,snapshot/outer_train,tuned
+deep learning,rmse,22.0,D4/controlled/L3,0.01964274565441915,sequence-D4/outer_train,controlled
+deep learning,rmse,23.0,D2/controlled/M3,0.01997103906114278,snapshot/outer_train,controlled
+deep learning,rmse,24.0,D4/controlled/L2,0.0200845683525197,sequence-D4/outer_train,controlled
+deep learning,rmse,25.0,D2/tuned/M9,0.020111192728733976,snapshot/outer_train,tuned
+deep learning,rmse,26.0,D4/controlled/L4,0.020111724311378292,sequence-D4/outer_train,controlled
+deep learning,rmse,27.0,D2/tuned/M3,0.020625130865093457,snapshot/outer_train,tuned
+deep learning,rmse,28.0,D2/controlled/M9,0.020848126488983876,snapshot/outer_train,controlled
+deep learning,rmse,29.0,D4/controlled/L5,0.021875881330913907,sequence-D4/outer_train,controlled
+deep learning,rmse,30.0,D2/controlled/M5,0.021940963311771512,snapshot/outer_train,controlled
+deep learning,rmse,31.0,D2/controlled/M10,0.02368603747505614,snapshot/outer_train,controlled
+deep learning,rmse,32.0,D2/controlled/M4,0.023871420925180523,snapshot/outer_train,controlled
+deep learning,rmse,33.0,D2/controlled/M8,0.0244022385648046,snapshot/outer_train,controlled
+deep learning,rmse,34.0,D2/tuned/M10,0.026758062126642532,snapshot/outer_train,tuned
+deep learning,mae,1.0,D5/P5,0.008390623029650402,snapshot/outer_train,tuned
+deep learning,mae,2.0,D5/P1,0.008395425509542444,snapshot/outer_train,fixed
+deep learning,mae,3.0,D3/LSTM,0.008965088889178479,sequence-D3/outer_train,tuned
+deep learning,mae,4.0,D2/controlled/M6,0.00904378449349268,snapshot/outer_train,controlled
+deep learning,mae,5.0,D5/P4,0.009065056792788012,snapshot/outer_train,tuned
+deep learning,mae,6.0,D1/MLP,0.009126948042141411,snapshot/outer_train,tuned
+deep learning,mae,7.0,D5/P3,0.00913289952983527,snapshot/outer_train,fixed
+deep learning,mae,8.0,D4/tuned/L1,0.009339458816714847,sequence-D4/outer_train,tuned
+deep learning,mae,9.0,D3/Flat,0.009451889073142278,sequence-D3/outer_train,controlled
+deep learning,mae,10.0,D2/tuned/M6,0.009488831657366699,snapshot/outer_train,tuned
+deep learning,mae,11.0,D2/controlled/M7,0.009667268265957442,snapshot/outer_train,controlled
+deep learning,mae,12.0,D4/tuned/L4,0.009687947229584368,sequence-D4/outer_train,tuned
+deep learning,mae,13.0,D2/tuned/M7,0.009795697051109973,snapshot/outer_train,tuned
+deep learning,mae,14.0,D4/tuned/L2,0.010005532156963846,sequence-D4/outer_train,tuned
+deep learning,mae,15.0,D4/tuned/L3,0.010167579004771351,sequence-D4/outer_train,tuned
+deep learning,mae,16.0,D4/tuned/L5,0.010495571685523484,sequence-D4/outer_train,tuned
+deep learning,mae,17.0,D4/controlled/L2,0.010571192909885264,sequence-D4/outer_train,controlled
+deep learning,mae,18.0,D4/controlled/L4,0.01071140637158766,sequence-D4/outer_train,controlled
+deep learning,mae,19.0,D4/controlled/L3,0.010727013708062158,sequence-D4/outer_train,controlled
+deep learning,mae,20.0,D2/controlled/M2,0.010901454842076,snapshot/outer_train,controlled
+deep learning,mae,21.0,D2/tuned/M5,0.012101634366973452,snapshot/outer_train,tuned
+deep learning,mae,22.0,D4/controlled/L5,0.0121972568969605,sequence-D4/outer_train,controlled
+deep learning,mae,23.0,D2/tuned/M2,0.012778346190367898,snapshot/outer_train,tuned
+deep learning,mae,24.0,D2/tuned/M4,0.013038195089476663,snapshot/outer_train,tuned
+deep learning,mae,25.0,D2/controlled/M3,0.013149673271366806,snapshot/outer_train,controlled
+deep learning,mae,26.0,D2/tuned/M3,0.01378578051634835,snapshot/outer_train,tuned
+deep learning,mae,27.0,D2/tuned/M8,0.013820040994462386,snapshot/outer_train,tuned
+deep learning,mae,28.0,D2/tuned/M9,0.014101179886724852,snapshot/outer_train,tuned
+deep learning,mae,29.0,D2/controlled/M5,0.014633922563913644,snapshot/outer_train,controlled
+deep learning,mae,30.0,D2/controlled/M9,0.01503015647086513,snapshot/outer_train,controlled
+deep learning,mae,31.0,D2/controlled/M10,0.015490259590682641,snapshot/outer_train,controlled
+deep learning,mae,32.0,D2/controlled/M4,0.016047677970026812,snapshot/outer_train,controlled
+deep learning,mae,33.0,D2/controlled/M8,0.016853224442830318,snapshot/outer_train,controlled
+deep learning,mae,34.0,D2/tuned/M10,0.018473887356575167,snapshot/outer_train,tuned
+deep learning,qlike,1.0,D2/controlled/M10,0.595751791917564,snapshot/outer_train,controlled
+deep learning,qlike,2.0,D2/controlled/M7,0.6032385083528378,snapshot/outer_train,controlled
+deep learning,qlike,3.0,D2/controlled/M3,0.6107898875123114,snapshot/outer_train,controlled
+deep learning,qlike,4.0,D2/controlled/M9,0.6164101136177828,snapshot/outer_train,controlled
+deep learning,qlike,5.0,D5/P5,0.6164309365328957,snapshot/outer_train,tuned
+deep learning,qlike,6.0,D5/P1,0.6169491152110543,snapshot/outer_train,fixed
+deep learning,qlike,7.0,D2/tuned/M9,0.6324408611377124,snapshot/outer_train,tuned
+deep learning,qlike,8.0,D5/P4,0.6447540781716596,snapshot/outer_train,tuned
+deep learning,qlike,9.0,D1/MLP,0.6535908951097051,snapshot/outer_train,tuned
+deep learning,qlike,10.0,D5/P3,0.6647795915036131,snapshot/outer_train,fixed
+deep learning,qlike,11.0,D2/controlled/M2,0.673859435288652,snapshot/outer_train,controlled
+deep learning,qlike,12.0,D2/tuned/M7,0.6757794457343288,snapshot/outer_train,tuned
+deep learning,qlike,13.0,D2/controlled/M8,0.6879713954023663,snapshot/outer_train,controlled
+deep learning,qlike,14.0,D2/tuned/M8,0.6917204395552545,snapshot/outer_train,tuned
+deep learning,qlike,15.0,D2/tuned/M3,0.7093448051431823,snapshot/outer_train,tuned
+deep learning,qlike,16.0,D2/controlled/M6,0.734519037244678,snapshot/outer_train,controlled
+deep learning,qlike,17.0,D2/tuned/M6,0.737746008600283,snapshot/outer_train,tuned
+deep learning,qlike,18.0,D2/tuned/M10,0.7417886450610629,snapshot/outer_train,tuned
+deep learning,qlike,19.0,D2/tuned/M4,0.7597265503655236,snapshot/outer_train,tuned
+deep learning,qlike,20.0,D2/tuned/M5,0.8044531543490528,snapshot/outer_train,tuned
+deep learning,qlike,21.0,D2/controlled/M4,0.8232606207155199,snapshot/outer_train,controlled
+deep learning,qlike,22.0,D2/tuned/M2,0.8331577218547903,snapshot/outer_train,tuned
+deep learning,qlike,23.0,D3/Flat,0.8336323588651178,sequence-D3/outer_train,controlled
+deep learning,qlike,24.0,D3/LSTM,0.8568213286103801,sequence-D3/outer_train,tuned
+deep learning,qlike,25.0,D2/controlled/M5,0.8907917422398411,snapshot/outer_train,controlled
+deep learning,qlike,26.0,D4/tuned/L1,1.0942479551351925,sequence-D4/outer_train,tuned
+deep learning,qlike,27.0,D4/tuned/L5,1.18418777365182,sequence-D4/outer_train,tuned
+deep learning,qlike,28.0,D4/tuned/L4,1.2240175339291854,sequence-D4/outer_train,tuned
+deep learning,qlike,29.0,D4/tuned/L2,1.5236411209070582,sequence-D4/outer_train,tuned
+deep learning,qlike,30.0,D4/controlled/L2,1.8606414781333724,sequence-D4/outer_train,controlled
+deep learning,qlike,31.0,D4/controlled/L4,2.126798295636871,sequence-D4/outer_train,controlled
+deep learning,qlike,32.0,D4/tuned/L3,2.397788622737301,sequence-D4/outer_train,tuned
+deep learning,qlike,33.0,D4/controlled/L3,4.94203250031172,sequence-D4/outer_train,controlled
+deep learning,qlike,34.0,D4/controlled/L5,893101.9489648262,sequence-D4/outer_train,controlled

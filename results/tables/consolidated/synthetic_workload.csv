@@ -1,0 +1,6 @@
+phase,recorded_units,unit,source
+D0,2.0,fresh process smoke receipts,d0_manifest.json
+D1/D2,,adversarial synthetic suites; historical fit-level count unavailable,d1_audit.md; d2_audit.md
+D3,16.0,timed synthetic benchmark cells; warm-up and three measured epochs per cell,d3_synthetic_benchmark.csv
+D4,24.0,timed synthetic benchmark cells; warm-up and three measured epochs per cell,d4_synthetic_benchmark.csv
+D5,8.0,reported synthetic regression cells; additional leakage/replay checks excluded,d5_synthetic.json

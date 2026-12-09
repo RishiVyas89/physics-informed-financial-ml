@@ -1,0 +1,91 @@
+model,source_phase,count,bitwise_target_match,max_target_difference,archive_session_positions
+Ridge/E0 Conventional,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E1 Absolute Hurst,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E1 All Hurst,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E1 Signed Hurst,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 Absolute PE,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 All PE,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 Signed PE,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E3 Absolute Physics,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E3 All Physics,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E0 Conventional,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 All PE,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E3 Absolute Physics,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E4 All Diffusion,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E4 Centered Diffusion,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E4 Raw Diffusion,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E5 Absolute + Centered,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E5 Absolute + Diffusion,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E5 Absolute + Raw,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E5 All Physics,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E0 Conventional,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 Absolute PE,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 All PE,Ridge,1008,True,0.0,resolved by exact date join
+Ridge/E2 Signed PE,Ridge,1008,True,0.0,resolved by exact date join
+XGB/fixed/X1,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X10,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X2,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X3,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X4,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X5,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X6,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X7,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X8,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X9,XGB,1008,True,0.0,resolved by exact date join
+XGB/fixed/X1,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X1,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X10,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X2,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X3,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X4,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X5,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X6,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X7,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X8,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X9,XGB,1008,True,0.0,resolved by exact date join
+XGB/tuned/X1,XGB,1008,True,0.0,resolved by exact date join
+Ridge/E0 Conventional,D1,1008,True,0.0,verified
+XGB/fixed/X1,D1,1008,True,0.0,verified
+XGB/tuned/X1,D1,1008,True,0.0,verified
+D1/MLP,D1,1008,True,0.0,verified
+D1/MLP,D2,1008,True,0.0,verified
+D1/MLP,D2,1008,True,0.0,verified
+D2/tuned/M2,D2,1008,True,0.0,verified
+D2/controlled/M2,D2,1008,True,0.0,verified
+D2/tuned/M3,D2,1008,True,0.0,verified
+D2/controlled/M3,D2,1008,True,0.0,verified
+D2/tuned/M4,D2,1008,True,0.0,verified
+D2/controlled/M4,D2,1008,True,0.0,verified
+D2/tuned/M5,D2,1008,True,0.0,verified
+D2/controlled/M5,D2,1008,True,0.0,verified
+D2/tuned/M6,D2,1008,True,0.0,verified
+D2/controlled/M6,D2,1008,True,0.0,verified
+D2/tuned/M7,D2,1008,True,0.0,verified
+D2/controlled/M7,D2,1008,True,0.0,verified
+D2/tuned/M8,D2,1008,True,0.0,verified
+D2/controlled/M8,D2,1008,True,0.0,verified
+D2/tuned/M9,D2,1008,True,0.0,verified
+D2/controlled/M9,D2,1008,True,0.0,verified
+D2/tuned/M10,D2,1008,True,0.0,verified
+D2/controlled/M10,D2,1008,True,0.0,verified
+Ridge/E0 Conventional,D3,1008,True,0.0,verified
+XGB/fixed/X1,D3,1008,True,0.0,verified
+XGB/tuned/X1,D3,1008,True,0.0,verified
+D1/MLP,D3,1008,True,0.0,verified
+D3/LSTM,D3,1008,True,0.0,verified
+D3/Flat,D3,1008,True,0.0,verified
+D4/tuned/L1,D4,1008,True,0.0,verified
+D4/tuned/L2,D4,1008,True,0.0,verified
+D4/controlled/L2,D4,1008,True,0.0,verified
+D4/tuned/L3,D4,1008,True,0.0,verified
+D4/controlled/L3,D4,1008,True,0.0,verified
+D4/tuned/L4,D4,1008,True,0.0,verified
+D4/controlled/L4,D4,1008,True,0.0,verified
+D4/tuned/L5,D4,1008,True,0.0,verified
+D4/controlled/L5,D4,1008,True,0.0,verified
+D1/MLP,D5,1008,True,0.0,verified
+D5/P1,D5,1008,True,0.0,verified
+D5/P2,D5,1008,True,0.0,verified
+D5/P3,D5,1008,True,0.0,verified
+D5/P4,D5,1008,True,0.0,verified
+D5/P5,D5,1008,True,0.0,verified

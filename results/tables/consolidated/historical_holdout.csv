@@ -1,0 +1,10 @@
+model_id,population,n,rmse,mae,qlike,source
+historical/Linear_all,original-holdout,750,0.008968056026782769,0.0055888098409121005,0.3958518004932257,results/metrics/test_metrics.csv
+historical/Ridge,original-holdout,750,0.009026510896396542,0.0056184251292333565,0.3780264719764126,results/metrics/test_metrics.csv
+historical/XGBoost,original-holdout,750,0.009275344819257724,0.005605203102145521,0.3781132017280162,results/metrics/test_metrics.csv
+historical/RandomForest,original-holdout,750,0.009553285979062123,0.005781698086826459,0.37928071630145266,results/metrics/test_metrics.csv
+historical/HAR_OLS,original-holdout,750,0.010105979787285797,0.0063411416110451535,0.4528962902665653,results/metrics/test_metrics.csv
+historical/train_mean,original-holdout,750,0.011405226050697203,0.007318413699997748,0.5890448736341255,results/metrics/test_metrics.csv
+historical/naive,original-holdout,750,0.011629453643850162,0.0072621246567873814,0.8856825735149468,results/metrics/test_metrics.csv
+Hurst-holdout/conventional,original-holdout,750,0.009039,0.005607,0.38257,docs/hurst_results.md
+Hurst-holdout/absolute-Hurst,original-holdout,750,0.009005,0.005533,0.398405,docs/hurst_results.md

@@ -1,0 +1,1303 @@
+model,unit,reference,fold,dimension,first,second,rho
+D1/MLP,forecast,mean,1.0,seed,123,2026,0.7142857142857144
+D1/MLP,forecast,mean,1.0,seed,123,27182,0.880952380952381
+D1/MLP,forecast,mean,1.0,seed,123,31415,0.7619047619047621
+D1/MLP,forecast,mean,1.0,seed,123,42,0.6904761904761906
+D1/MLP,forecast,mean,1.0,seed,2026,27182,0.9047619047619048
+D1/MLP,forecast,mean,1.0,seed,2026,31415,0.3571428571428572
+D1/MLP,forecast,mean,1.0,seed,2026,42,0.14285714285714288
+D1/MLP,forecast,mean,1.0,seed,27182,31415,0.5476190476190477
+D1/MLP,forecast,mean,1.0,seed,27182,42,0.38095238095238104
+D1/MLP,forecast,mean,1.0,seed,31415,42,0.7619047619047621
+D1/MLP,forecast,training pair,1.0,seed,123,2026,0.7857142857142858
+D1/MLP,forecast,training pair,1.0,seed,123,27182,1.0
+D1/MLP,forecast,training pair,1.0,seed,123,31415,0.6190476190476191
+D1/MLP,forecast,training pair,1.0,seed,123,42,0.7142857142857144
+D1/MLP,forecast,training pair,1.0,seed,2026,27182,0.7857142857142858
+D1/MLP,forecast,training pair,1.0,seed,2026,31415,0.3571428571428572
+D1/MLP,forecast,training pair,1.0,seed,2026,42,0.6428571428571429
+D1/MLP,forecast,training pair,1.0,seed,27182,31415,0.6190476190476191
+D1/MLP,forecast,training pair,1.0,seed,27182,42,0.7142857142857144
+D1/MLP,forecast,training pair,1.0,seed,31415,42,0.5714285714285715
+D1/MLP,forecast,,1.0,reference,mean,training pair,0.7380952380952381
+D1/MLP,forecast,mean,2.0,seed,123,2026,0.8095238095238096
+D1/MLP,forecast,mean,2.0,seed,123,27182,0.7142857142857144
+D1/MLP,forecast,mean,2.0,seed,123,31415,0.07142857142857144
+D1/MLP,forecast,mean,2.0,seed,123,42,0.523809523809524
+D1/MLP,forecast,mean,2.0,seed,2026,27182,0.7142857142857144
+D1/MLP,forecast,mean,2.0,seed,2026,31415,0.5000000000000001
+D1/MLP,forecast,mean,2.0,seed,2026,42,0.7619047619047621
+D1/MLP,forecast,mean,2.0,seed,27182,31415,0.11904761904761905
+D1/MLP,forecast,mean,2.0,seed,27182,42,0.7619047619047621
+D1/MLP,forecast,mean,2.0,seed,31415,42,0.4047619047619048
+D1/MLP,forecast,training pair,2.0,seed,123,2026,0.6904761904761906
+D1/MLP,forecast,training pair,2.0,seed,123,27182,0.8095238095238096
+D1/MLP,forecast,training pair,2.0,seed,123,31415,0.07142857142857144
+D1/MLP,forecast,training pair,2.0,seed,123,42,0.5476190476190477
+D1/MLP,forecast,training pair,2.0,seed,2026,27182,0.8095238095238096
+D1/MLP,forecast,training pair,2.0,seed,2026,31415,0.5476190476190477
+D1/MLP,forecast,training pair,2.0,seed,2026,42,0.8095238095238096
+D1/MLP,forecast,training pair,2.0,seed,27182,31415,0.4761904761904762
+D1/MLP,forecast,training pair,2.0,seed,27182,42,0.8333333333333335
+D1/MLP,forecast,training pair,2.0,seed,31415,42,0.5952380952380953
+D1/MLP,forecast,,2.0,reference,mean,training pair,1.0
+D1/MLP,forecast,mean,3.0,seed,123,2026,0.7857142857142858
+D1/MLP,forecast,mean,3.0,seed,123,27182,0.6190476190476191
+D1/MLP,forecast,mean,3.0,seed,123,31415,0.8095238095238096
+D1/MLP,forecast,mean,3.0,seed,123,42,0.5952380952380953
+D1/MLP,forecast,mean,3.0,seed,2026,27182,0.7857142857142858
+D1/MLP,forecast,mean,3.0,seed,2026,31415,0.9047619047619048
+D1/MLP,forecast,mean,3.0,seed,2026,42,0.7857142857142858
+D1/MLP,forecast,mean,3.0,seed,27182,31415,0.880952380952381
+D1/MLP,forecast,mean,3.0,seed,27182,42,0.6904761904761906
+D1/MLP,forecast,mean,3.0,seed,31415,42,0.6904761904761906
+D1/MLP,forecast,training pair,3.0,seed,123,2026,0.5714285714285715
+D1/MLP,forecast,training pair,3.0,seed,123,27182,0.6190476190476191
+D1/MLP,forecast,training pair,3.0,seed,123,31415,0.7380952380952381
+D1/MLP,forecast,training pair,3.0,seed,123,42,0.5952380952380953
+D1/MLP,forecast,training pair,3.0,seed,2026,27182,0.4523809523809524
+D1/MLP,forecast,training pair,3.0,seed,2026,31415,0.6190476190476191
+D1/MLP,forecast,training pair,3.0,seed,2026,42,0.7142857142857144
+D1/MLP,forecast,training pair,3.0,seed,27182,31415,0.880952380952381
+D1/MLP,forecast,training pair,3.0,seed,27182,42,0.6428571428571429
+D1/MLP,forecast,training pair,3.0,seed,31415,42,0.7142857142857144
+D1/MLP,forecast,,3.0,reference,mean,training pair,0.8571428571428572
+D1/MLP,forecast,mean,4.0,seed,123,2026,0.7142857142857144
+D1/MLP,forecast,mean,4.0,seed,123,27182,0.523809523809524
+D1/MLP,forecast,mean,4.0,seed,123,31415,0.6428571428571429
+D1/MLP,forecast,mean,4.0,seed,123,42,0.2142857142857143
+D1/MLP,forecast,mean,4.0,seed,2026,27182,0.28571428571428575
+D1/MLP,forecast,mean,4.0,seed,2026,31415,0.9285714285714287
+D1/MLP,forecast,mean,4.0,seed,2026,42,0.261904761904762
+D1/MLP,forecast,mean,4.0,seed,27182,31415,0.4285714285714286
+D1/MLP,forecast,mean,4.0,seed,27182,42,0.14285714285714288
+D1/MLP,forecast,mean,4.0,seed,31415,42,0.28571428571428575
+D1/MLP,forecast,training pair,4.0,seed,123,2026,0.7619047619047621
+D1/MLP,forecast,training pair,4.0,seed,123,27182,0.4761904761904762
+D1/MLP,forecast,training pair,4.0,seed,123,31415,0.8333333333333335
+D1/MLP,forecast,training pair,4.0,seed,123,42,0.38095238095238104
+D1/MLP,forecast,training pair,4.0,seed,2026,27182,0.2142857142857143
+D1/MLP,forecast,training pair,4.0,seed,2026,31415,0.5952380952380953
+D1/MLP,forecast,training pair,4.0,seed,2026,42,0.38095238095238104
+D1/MLP,forecast,training pair,4.0,seed,27182,31415,0.7619047619047621
+D1/MLP,forecast,training pair,4.0,seed,27182,42,-0.14285714285714288
+D1/MLP,forecast,training pair,4.0,seed,31415,42,0.11904761904761905
+D1/MLP,forecast,,4.0,reference,mean,training pair,0.9523809523809524
+D1/MLP,forecast,mean,,fold,1,2,0.5952380952380953
+D1/MLP,forecast,mean,,fold,1,3,0.28571428571428575
+D1/MLP,forecast,mean,,fold,1,4,0.5000000000000001
+D1/MLP,forecast,mean,,fold,2,3,0.0
+D1/MLP,forecast,mean,,fold,2,4,0.4047619047619048
+D1/MLP,forecast,mean,,fold,3,4,0.5714285714285715
+D1/MLP,forecast,training pair,,fold,1,2,0.2380952380952381
+D1/MLP,forecast,training pair,,fold,1,3,0.4761904761904762
+D1/MLP,forecast,training pair,,fold,1,4,0.5714285714285715
+D1/MLP,forecast,training pair,,fold,2,3,-0.3333333333333334
+D1/MLP,forecast,training pair,,fold,2,4,0.28571428571428575
+D1/MLP,forecast,training pair,,fold,3,4,0.3333333333333334
+D2/M10,forecast,mean,1.0,seed,123,2026,0.7034782608695651
+D2/M10,forecast,mean,1.0,seed,123,27182,0.6286956521739131
+D2/M10,forecast,mean,1.0,seed,123,31415,0.6104347826086955
+D2/M10,forecast,mean,1.0,seed,123,42,0.48869565217391303
+D2/M10,forecast,mean,1.0,seed,2026,27182,0.5756521739130435
+D2/M10,forecast,mean,1.0,seed,2026,31415,0.5730434782608694
+D2/M10,forecast,mean,1.0,seed,2026,42,0.6182608695652172
+D2/M10,forecast,mean,1.0,seed,27182,31415,0.7252173913043477
+D2/M10,forecast,mean,1.0,seed,27182,42,0.7365217391304346
+D2/M10,forecast,mean,1.0,seed,31415,42,0.5973913043478261
+D2/M10,forecast,training pair,1.0,seed,123,2026,0.5921739130434782
+D2/M10,forecast,training pair,1.0,seed,123,27182,0.5199999999999999
+D2/M10,forecast,training pair,1.0,seed,123,31415,0.40869565217391296
+D2/M10,forecast,training pair,1.0,seed,123,42,0.5643478260869564
+D2/M10,forecast,training pair,1.0,seed,2026,27182,0.4843478260869564
+D2/M10,forecast,training pair,1.0,seed,2026,31415,0.3060869565217391
+D2/M10,forecast,training pair,1.0,seed,2026,42,0.4721739130434783
+D2/M10,forecast,training pair,1.0,seed,27182,31415,0.6591304347826087
+D2/M10,forecast,training pair,1.0,seed,27182,42,0.7521739130434782
+D2/M10,forecast,training pair,1.0,seed,31415,42,0.46347826086956523
+D2/M10,forecast,,1.0,reference,mean,training pair,0.7530434782608695
+D2/M10,forecast,mean,2.0,seed,123,2026,0.84
+D2/M10,forecast,mean,2.0,seed,123,27182,0.8252173913043478
+D2/M10,forecast,mean,2.0,seed,123,31415,0.6947826086956521
+D2/M10,forecast,mean,2.0,seed,123,42,0.7730434782608695
+D2/M10,forecast,mean,2.0,seed,2026,27182,0.8391304347826085
+D2/M10,forecast,mean,2.0,seed,2026,31415,0.5878260869565216
+D2/M10,forecast,mean,2.0,seed,2026,42,0.6565217391304347
+D2/M10,forecast,mean,2.0,seed,27182,31415,0.5408695652173913
+D2/M10,forecast,mean,2.0,seed,27182,42,0.6
+D2/M10,forecast,mean,2.0,seed,31415,42,0.8052173913043478
+D2/M10,forecast,training pair,2.0,seed,123,2026,0.82
+D2/M10,forecast,training pair,2.0,seed,123,27182,0.7869565217391304
+D2/M10,forecast,training pair,2.0,seed,123,31415,0.5582608695652173
+D2/M10,forecast,training pair,2.0,seed,123,42,0.6521739130434783
+D2/M10,forecast,training pair,2.0,seed,2026,27182,0.8426086956521738
+D2/M10,forecast,training pair,2.0,seed,2026,31415,0.46956521739130425
+D2/M10,forecast,training pair,2.0,seed,2026,42,0.5834782608695652
+D2/M10,forecast,training pair,2.0,seed,27182,31415,0.4243478260869564
+D2/M10,forecast,training pair,2.0,seed,27182,42,0.5347826086956522
+D2/M10,forecast,training pair,2.0,seed,31415,42,0.84
+D2/M10,forecast,,2.0,reference,mean,training pair,0.8991304347826086
+D2/M10,forecast,mean,3.0,seed,123,2026,0.4391304347826086
+D2/M10,forecast,mean,3.0,seed,123,27182,0.4495652173913043
+D2/M10,forecast,mean,3.0,seed,123,31415,0.6504347826086957
+D2/M10,forecast,mean,3.0,seed,123,42,0.5304347826086956
+D2/M10,forecast,mean,3.0,seed,2026,27182,0.3504347826086956
+D2/M10,forecast,mean,3.0,seed,2026,31415,0.39652173913043476
+D2/M10,forecast,mean,3.0,seed,2026,42,0.2478260869565217
+D2/M10,forecast,mean,3.0,seed,27182,31415,0.3408695652173913
+D2/M10,forecast,mean,3.0,seed,27182,42,0.44260869565217387
+D2/M10,forecast,mean,3.0,seed,31415,42,0.5121739130434783
+D2/M10,forecast,training pair,3.0,seed,123,2026,0.44260869565217387
+D2/M10,forecast,training pair,3.0,seed,123,27182,0.5460869565217391
+D2/M10,forecast,training pair,3.0,seed,123,31415,0.43043478260869555
+D2/M10,forecast,training pair,3.0,seed,123,42,0.5765217391304347
+D2/M10,forecast,training pair,3.0,seed,2026,27182,0.4513043478260869
+D2/M10,forecast,training pair,3.0,seed,2026,31415,0.5599999999999999
+D2/M10,forecast,training pair,3.0,seed,2026,42,0.42869565217391303
+D2/M10,forecast,training pair,3.0,seed,27182,31415,0.3321739130434782
+D2/M10,forecast,training pair,3.0,seed,27182,42,0.5260869565217391
+D2/M10,forecast,training pair,3.0,seed,31415,42,0.43478260869565216
+D2/M10,forecast,,3.0,reference,mean,training pair,0.8191304347826085
+D2/M10,forecast,mean,4.0,seed,123,2026,0.7730434782608695
+D2/M10,forecast,mean,4.0,seed,123,27182,0.7034782608695651
+D2/M10,forecast,mean,4.0,seed,123,31415,0.40086956521739125
+D2/M10,forecast,mean,4.0,seed,123,42,0.6165217391304347
+D2/M10,forecast,mean,4.0,seed,2026,27182,0.7339130434782607
+D2/M10,forecast,mean,4.0,seed,2026,31415,0.6260869565217391
+D2/M10,forecast,mean,4.0,seed,2026,42,0.5539130434782608
+D2/M10,forecast,mean,4.0,seed,27182,31415,0.5182608695652173
+D2/M10,forecast,mean,4.0,seed,27182,42,0.6295652173913043
+D2/M10,forecast,mean,4.0,seed,31415,42,0.36260869565217385
+D2/M10,forecast,training pair,4.0,seed,123,2026,0.8573913043478261
+D2/M10,forecast,training pair,4.0,seed,123,27182,0.7852173913043478
+D2/M10,forecast,training pair,4.0,seed,123,31415,0.677391304347826
+D2/M10,forecast,training pair,4.0,seed,123,42,0.6547826086956522
+D2/M10,forecast,training pair,4.0,seed,2026,27182,0.7799999999999999
+D2/M10,forecast,training pair,4.0,seed,2026,31415,0.8104347826086956
+D2/M10,forecast,training pair,4.0,seed,2026,42,0.5834782608695652
+D2/M10,forecast,training pair,4.0,seed,27182,31415,0.6365217391304347
+D2/M10,forecast,training pair,4.0,seed,27182,42,0.5913043478260869
+D2/M10,forecast,training pair,4.0,seed,31415,42,0.4991304347826086
+D2/M10,forecast,,4.0,reference,mean,training pair,0.9260869565217391
+D2/M10,forecast,mean,,fold,1,2,0.33304347826086955
+D2/M10,forecast,mean,,fold,1,3,-0.03652173913043478
+D2/M10,forecast,mean,,fold,1,4,-0.3930434782608695
+D2/M10,forecast,mean,,fold,2,3,0.31913043478260866
+D2/M10,forecast,mean,,fold,2,4,0.03217391304347826
+D2/M10,forecast,mean,,fold,3,4,0.2478260869565217
+D2/M10,forecast,training pair,,fold,1,2,0.14782608695652172
+D2/M10,forecast,training pair,,fold,1,3,-0.13217391304347825
+D2/M10,forecast,training pair,,fold,1,4,-0.11391304347826085
+D2/M10,forecast,training pair,,fold,2,3,-0.02434782608695652
+D2/M10,forecast,training pair,,fold,2,4,-0.09826086956521737
+D2/M10,forecast,training pair,,fold,3,4,0.15826086956521737
+D2/M3,forecast,mean,1.0,seed,123,2026,0.9393939393939393
+D2/M3,forecast,mean,1.0,seed,123,27182,0.9151515151515152
+D2/M3,forecast,mean,1.0,seed,123,31415,0.8787878787878788
+D2/M3,forecast,mean,1.0,seed,123,42,0.8303030303030302
+D2/M3,forecast,mean,1.0,seed,2026,27182,0.9515151515151514
+D2/M3,forecast,mean,1.0,seed,2026,31415,0.8666666666666665
+D2/M3,forecast,mean,1.0,seed,2026,42,0.8787878787878788
+D2/M3,forecast,mean,1.0,seed,27182,31415,0.9030303030303028
+D2/M3,forecast,mean,1.0,seed,27182,42,0.9030303030303028
+D2/M3,forecast,mean,1.0,seed,31415,42,0.9757575757575757
+D2/M3,forecast,training pair,1.0,seed,123,2026,0.5515151515151515
+D2/M3,forecast,training pair,1.0,seed,123,27182,0.6727272727272726
+D2/M3,forecast,training pair,1.0,seed,123,31415,0.8545454545454544
+D2/M3,forecast,training pair,1.0,seed,123,42,0.6484848484848483
+D2/M3,forecast,training pair,1.0,seed,2026,27182,0.9393939393939393
+D2/M3,forecast,training pair,1.0,seed,2026,31415,0.8424242424242423
+D2/M3,forecast,training pair,1.0,seed,2026,42,0.9151515151515152
+D2/M3,forecast,training pair,1.0,seed,27182,31415,0.8424242424242423
+D2/M3,forecast,training pair,1.0,seed,27182,42,0.8545454545454544
+D2/M3,forecast,training pair,1.0,seed,31415,42,0.8787878787878788
+D2/M3,forecast,,1.0,reference,mean,training pair,0.9515151515151514
+D2/M3,forecast,mean,2.0,seed,123,2026,0.8060606060606059
+D2/M3,forecast,mean,2.0,seed,123,27182,0.7818181818181817
+D2/M3,forecast,mean,2.0,seed,123,31415,0.6363636363636362
+D2/M3,forecast,mean,2.0,seed,123,42,0.709090909090909
+D2/M3,forecast,mean,2.0,seed,2026,27182,0.8787878787878788
+D2/M3,forecast,mean,2.0,seed,2026,31415,0.8181818181818182
+D2/M3,forecast,mean,2.0,seed,2026,42,0.9393939393939393
+D2/M3,forecast,mean,2.0,seed,27182,31415,0.5030303030303029
+D2/M3,forecast,mean,2.0,seed,27182,42,0.7939393939393938
+D2/M3,forecast,mean,2.0,seed,31415,42,0.7575757575757575
+D2/M3,forecast,training pair,2.0,seed,123,2026,0.8424242424242423
+D2/M3,forecast,training pair,2.0,seed,123,27182,0.7939393939393938
+D2/M3,forecast,training pair,2.0,seed,123,31415,0.6727272727272726
+D2/M3,forecast,training pair,2.0,seed,123,42,0.7575757575757575
+D2/M3,forecast,training pair,2.0,seed,2026,27182,0.8787878787878788
+D2/M3,forecast,training pair,2.0,seed,2026,31415,0.8181818181818182
+D2/M3,forecast,training pair,2.0,seed,2026,42,0.9151515151515152
+D2/M3,forecast,training pair,2.0,seed,27182,31415,0.4787878787878787
+D2/M3,forecast,training pair,2.0,seed,27182,42,0.7333333333333332
+D2/M3,forecast,training pair,2.0,seed,31415,42,0.7333333333333332
+D2/M3,forecast,,2.0,reference,mean,training pair,0.9878787878787878
+D2/M3,forecast,mean,3.0,seed,123,2026,0.2606060606060606
+D2/M3,forecast,mean,3.0,seed,123,27182,0.5393939393939393
+D2/M3,forecast,mean,3.0,seed,123,31415,0.11515151515151514
+D2/M3,forecast,mean,3.0,seed,123,42,0.5393939393939393
+D2/M3,forecast,mean,3.0,seed,2026,27182,0.5757575757575757
+D2/M3,forecast,mean,3.0,seed,2026,31415,0.406060606060606
+D2/M3,forecast,mean,3.0,seed,2026,42,0.2727272727272727
+D2/M3,forecast,mean,3.0,seed,27182,31415,0.43030303030303024
+D2/M3,forecast,mean,3.0,seed,27182,42,0.4787878787878787
+D2/M3,forecast,mean,3.0,seed,31415,42,0.23636363636363633
+D2/M3,forecast,training pair,3.0,seed,123,2026,0.11515151515151514
+D2/M3,forecast,training pair,3.0,seed,123,27182,0.6242424242424242
+D2/M3,forecast,training pair,3.0,seed,123,31415,0.06666666666666665
+D2/M3,forecast,training pair,3.0,seed,123,42,0.6121212121212121
+D2/M3,forecast,training pair,3.0,seed,2026,27182,0.5636363636363636
+D2/M3,forecast,training pair,3.0,seed,2026,31415,0.6727272727272726
+D2/M3,forecast,training pair,3.0,seed,2026,42,0.28484848484848485
+D2/M3,forecast,training pair,3.0,seed,27182,31415,0.5636363636363636
+D2/M3,forecast,training pair,3.0,seed,27182,42,0.6969696969696969
+D2/M3,forecast,training pair,3.0,seed,31415,42,0.35757575757575755
+D2/M3,forecast,,3.0,reference,mean,training pair,0.8909090909090909
+D2/M3,forecast,mean,4.0,seed,123,2026,0.2727272727272727
+D2/M3,forecast,mean,4.0,seed,123,27182,0.1515151515151515
+D2/M3,forecast,mean,4.0,seed,123,31415,0.07878787878787878
+D2/M3,forecast,mean,4.0,seed,123,42,0.43030303030303024
+D2/M3,forecast,mean,4.0,seed,2026,27182,0.8787878787878788
+D2/M3,forecast,mean,4.0,seed,2026,31415,0.7939393939393938
+D2/M3,forecast,mean,4.0,seed,2026,42,0.6363636363636362
+D2/M3,forecast,mean,4.0,seed,27182,31415,0.8060606060606059
+D2/M3,forecast,mean,4.0,seed,27182,42,0.6727272727272726
+D2/M3,forecast,mean,4.0,seed,31415,42,0.28484848484848485
+D2/M3,forecast,training pair,4.0,seed,123,2026,-0.19999999999999998
+D2/M3,forecast,training pair,4.0,seed,123,27182,-0.28484848484848485
+D2/M3,forecast,training pair,4.0,seed,123,31415,-0.17575757575757575
+D2/M3,forecast,training pair,4.0,seed,123,42,-0.2727272727272727
+D2/M3,forecast,training pair,4.0,seed,2026,27182,0.8545454545454544
+D2/M3,forecast,training pair,4.0,seed,2026,31415,0.8909090909090909
+D2/M3,forecast,training pair,4.0,seed,2026,42,0.5030303030303029
+D2/M3,forecast,training pair,4.0,seed,27182,31415,0.9151515151515152
+D2/M3,forecast,training pair,4.0,seed,27182,42,0.4424242424242424
+D2/M3,forecast,training pair,4.0,seed,31415,42,0.33333333333333326
+D2/M3,forecast,,4.0,reference,mean,training pair,0.8545454545454544
+D2/M3,forecast,mean,,fold,1,2,0.7333333333333332
+D2/M3,forecast,mean,,fold,1,3,0.406060606060606
+D2/M3,forecast,mean,,fold,1,4,-0.01818181818181818
+D2/M3,forecast,mean,,fold,2,3,0.01818181818181818
+D2/M3,forecast,mean,,fold,2,4,-0.4545454545454545
+D2/M3,forecast,mean,,fold,3,4,0.11515151515151514
+D2/M3,forecast,training pair,,fold,1,2,0.7575757575757575
+D2/M3,forecast,training pair,,fold,1,3,0.13939393939393938
+D2/M3,forecast,training pair,,fold,1,4,0.09090909090909088
+D2/M3,forecast,training pair,,fold,2,3,-0.05454545454545454
+D2/M3,forecast,training pair,,fold,2,4,-0.12727272727272726
+D2/M3,forecast,training pair,,fold,3,4,0.28484848484848485
+D3/LSTM,forecast,mean,1.0,seed,123,2026,0.4285714285714286
+D3/LSTM,forecast,mean,1.0,seed,123,27182,0.6904761904761906
+D3/LSTM,forecast,mean,1.0,seed,123,31415,0.09523809523809526
+D3/LSTM,forecast,mean,1.0,seed,123,42,0.6190476190476191
+D3/LSTM,forecast,mean,1.0,seed,2026,27182,0.5476190476190477
+D3/LSTM,forecast,mean,1.0,seed,2026,31415,0.6190476190476191
+D3/LSTM,forecast,mean,1.0,seed,2026,42,0.28571428571428575
+D3/LSTM,forecast,mean,1.0,seed,27182,31415,0.261904761904762
+D3/LSTM,forecast,mean,1.0,seed,27182,42,0.5952380952380953
+D3/LSTM,forecast,mean,1.0,seed,31415,42,0.4761904761904762
+D3/LSTM,forecast,training pair,1.0,seed,123,2026,0.7619047619047621
+D3/LSTM,forecast,training pair,1.0,seed,123,27182,0.9047619047619048
+D3/LSTM,forecast,training pair,1.0,seed,123,31415,0.523809523809524
+D3/LSTM,forecast,training pair,1.0,seed,123,42,0.7619047619047621
+D3/LSTM,forecast,training pair,1.0,seed,2026,27182,0.8095238095238096
+D3/LSTM,forecast,training pair,1.0,seed,2026,31415,0.8095238095238096
+D3/LSTM,forecast,training pair,1.0,seed,2026,42,0.5952380952380953
+D3/LSTM,forecast,training pair,1.0,seed,27182,31415,0.4761904761904762
+D3/LSTM,forecast,training pair,1.0,seed,27182,42,0.6666666666666669
+D3/LSTM,forecast,training pair,1.0,seed,31415,42,0.6904761904761906
+D3/LSTM,forecast,,1.0,reference,mean,training pair,0.9285714285714287
+D3/LSTM,forecast,mean,2.0,seed,123,2026,0.8571428571428572
+D3/LSTM,forecast,mean,2.0,seed,123,27182,0.8333333333333335
+D3/LSTM,forecast,mean,2.0,seed,123,31415,0.8095238095238096
+D3/LSTM,forecast,mean,2.0,seed,123,42,0.4047619047619048
+D3/LSTM,forecast,mean,2.0,seed,2026,27182,0.6904761904761906
+D3/LSTM,forecast,mean,2.0,seed,2026,31415,0.9047619047619048
+D3/LSTM,forecast,mean,2.0,seed,2026,42,0.04761904761904763
+D3/LSTM,forecast,mean,2.0,seed,27182,31415,0.7380952380952381
+D3/LSTM,forecast,mean,2.0,seed,27182,42,0.38095238095238104
+D3/LSTM,forecast,mean,2.0,seed,31415,42,0.023809523809523815
+D3/LSTM,forecast,training pair,2.0,seed,123,2026,0.8333333333333335
+D3/LSTM,forecast,training pair,2.0,seed,123,27182,0.9285714285714287
+D3/LSTM,forecast,training pair,2.0,seed,123,31415,0.9523809523809524
+D3/LSTM,forecast,training pair,2.0,seed,123,42,0.6904761904761906
+D3/LSTM,forecast,training pair,2.0,seed,2026,27182,0.7142857142857144
+D3/LSTM,forecast,training pair,2.0,seed,2026,31415,0.8333333333333335
+D3/LSTM,forecast,training pair,2.0,seed,2026,42,0.38095238095238104
+D3/LSTM,forecast,training pair,2.0,seed,27182,31415,0.8571428571428572
+D3/LSTM,forecast,training pair,2.0,seed,27182,42,0.523809523809524
+D3/LSTM,forecast,training pair,2.0,seed,31415,42,0.5714285714285715
+D3/LSTM,forecast,,2.0,reference,mean,training pair,0.9523809523809524
+D3/LSTM,forecast,mean,3.0,seed,123,2026,0.8333333333333335
+D3/LSTM,forecast,mean,3.0,seed,123,27182,0.9047619047619048
+D3/LSTM,forecast,mean,3.0,seed,123,31415,0.9047619047619048
+D3/LSTM,forecast,mean,3.0,seed,123,42,0.6904761904761906
+D3/LSTM,forecast,mean,3.0,seed,2026,27182,0.7380952380952381
+D3/LSTM,forecast,mean,3.0,seed,2026,31415,0.8095238095238096
+D3/LSTM,forecast,mean,3.0,seed,2026,42,0.6428571428571429
+D3/LSTM,forecast,mean,3.0,seed,27182,31415,0.6666666666666669
+D3/LSTM,forecast,mean,3.0,seed,27182,42,0.7380952380952381
+D3/LSTM,forecast,mean,3.0,seed,31415,42,0.5714285714285715
+D3/LSTM,forecast,training pair,3.0,seed,123,2026,0.7380952380952381
+D3/LSTM,forecast,training pair,3.0,seed,123,27182,0.8571428571428572
+D3/LSTM,forecast,training pair,3.0,seed,123,31415,0.7380952380952381
+D3/LSTM,forecast,training pair,3.0,seed,123,42,0.6190476190476191
+D3/LSTM,forecast,training pair,3.0,seed,2026,27182,0.6904761904761906
+D3/LSTM,forecast,training pair,3.0,seed,2026,31415,0.8333333333333335
+D3/LSTM,forecast,training pair,3.0,seed,2026,42,0.6904761904761906
+D3/LSTM,forecast,training pair,3.0,seed,27182,31415,0.5714285714285715
+D3/LSTM,forecast,training pair,3.0,seed,27182,42,0.6904761904761906
+D3/LSTM,forecast,training pair,3.0,seed,31415,42,0.5714285714285715
+D3/LSTM,forecast,,3.0,reference,mean,training pair,0.7619047619047621
+D3/LSTM,forecast,mean,4.0,seed,123,2026,0.3333333333333334
+D3/LSTM,forecast,mean,4.0,seed,123,27182,0.7857142857142858
+D3/LSTM,forecast,mean,4.0,seed,123,31415,0.4761904761904762
+D3/LSTM,forecast,mean,4.0,seed,123,42,0.5476190476190477
+D3/LSTM,forecast,mean,4.0,seed,2026,27182,0.2380952380952381
+D3/LSTM,forecast,mean,4.0,seed,2026,31415,0.6904761904761906
+D3/LSTM,forecast,mean,4.0,seed,2026,42,0.5952380952380953
+D3/LSTM,forecast,mean,4.0,seed,27182,31415,0.7619047619047621
+D3/LSTM,forecast,mean,4.0,seed,27182,42,0.8095238095238096
+D3/LSTM,forecast,mean,4.0,seed,31415,42,0.880952380952381
+D3/LSTM,forecast,training pair,4.0,seed,123,2026,0.11904761904761905
+D3/LSTM,forecast,training pair,4.0,seed,123,27182,0.7857142857142858
+D3/LSTM,forecast,training pair,4.0,seed,123,31415,0.4761904761904762
+D3/LSTM,forecast,training pair,4.0,seed,123,42,0.6666666666666669
+D3/LSTM,forecast,training pair,4.0,seed,2026,27182,0.09523809523809526
+D3/LSTM,forecast,training pair,4.0,seed,2026,31415,0.38095238095238104
+D3/LSTM,forecast,training pair,4.0,seed,2026,42,0.261904761904762
+D3/LSTM,forecast,training pair,4.0,seed,27182,31415,0.8095238095238096
+D3/LSTM,forecast,training pair,4.0,seed,27182,42,0.7857142857142858
+D3/LSTM,forecast,training pair,4.0,seed,31415,42,0.8333333333333335
+D3/LSTM,forecast,,4.0,reference,mean,training pair,0.9285714285714287
+D3/LSTM,forecast,mean,,fold,1,2,-0.09523809523809526
+D3/LSTM,forecast,mean,,fold,1,3,0.4285714285714286
+D3/LSTM,forecast,mean,,fold,1,4,0.28571428571428575
+D3/LSTM,forecast,mean,,fold,2,3,0.1666666666666667
+D3/LSTM,forecast,mean,,fold,2,4,0.261904761904762
+D3/LSTM,forecast,mean,,fold,3,4,0.7142857142857144
+D3/LSTM,forecast,training pair,,fold,1,2,-0.19047619047619052
+D3/LSTM,forecast,training pair,,fold,1,3,0.28571428571428575
+D3/LSTM,forecast,training pair,,fold,1,4,0.11904761904761905
+D3/LSTM,forecast,training pair,,fold,2,3,0.1666666666666667
+D3/LSTM,forecast,training pair,,fold,2,4,0.30952380952380953
+D3/LSTM,forecast,training pair,,fold,3,4,0.7380952380952381
+D4/L1,forecast,mean,1.0,seed,123,2026,0.4285714285714286
+D4/L1,forecast,mean,1.0,seed,123,27182,0.261904761904762
+D4/L1,forecast,mean,1.0,seed,123,31415,0.38095238095238104
+D4/L1,forecast,mean,1.0,seed,123,42,0.38095238095238104
+D4/L1,forecast,mean,1.0,seed,2026,27182,0.3571428571428572
+D4/L1,forecast,mean,1.0,seed,2026,31415,0.5714285714285715
+D4/L1,forecast,mean,1.0,seed,2026,42,-0.023809523809523815
+D4/L1,forecast,mean,1.0,seed,27182,31415,0.6904761904761906
+D4/L1,forecast,mean,1.0,seed,27182,42,0.19047619047619052
+D4/L1,forecast,mean,1.0,seed,31415,42,0.4285714285714286
+D4/L1,forecast,training pair,1.0,seed,123,2026,0.5000000000000001
+D4/L1,forecast,training pair,1.0,seed,123,27182,0.6904761904761906
+D4/L1,forecast,training pair,1.0,seed,123,31415,0.261904761904762
+D4/L1,forecast,training pair,1.0,seed,123,42,0.3333333333333334
+D4/L1,forecast,training pair,1.0,seed,2026,27182,0.4761904761904762
+D4/L1,forecast,training pair,1.0,seed,2026,31415,0.38095238095238104
+D4/L1,forecast,training pair,1.0,seed,2026,42,0.09523809523809526
+D4/L1,forecast,training pair,1.0,seed,27182,31415,0.5476190476190477
+D4/L1,forecast,training pair,1.0,seed,27182,42,0.261904761904762
+D4/L1,forecast,training pair,1.0,seed,31415,42,0.7619047619047621
+D4/L1,forecast,,1.0,reference,mean,training pair,0.8333333333333335
+D4/L1,forecast,mean,2.0,seed,123,2026,0.11904761904761905
+D4/L1,forecast,mean,2.0,seed,123,27182,0.04761904761904763
+D4/L1,forecast,mean,2.0,seed,123,31415,0.261904761904762
+D4/L1,forecast,mean,2.0,seed,123,42,-0.30952380952380953
+D4/L1,forecast,mean,2.0,seed,2026,27182,0.9047619047619048
+D4/L1,forecast,mean,2.0,seed,2026,31415,0.9047619047619048
+D4/L1,forecast,mean,2.0,seed,2026,42,0.30952380952380953
+D4/L1,forecast,mean,2.0,seed,27182,31415,0.9285714285714287
+D4/L1,forecast,mean,2.0,seed,27182,42,0.28571428571428575
+D4/L1,forecast,mean,2.0,seed,31415,42,0.30952380952380953
+D4/L1,forecast,training pair,2.0,seed,123,2026,0.09523809523809526
+D4/L1,forecast,training pair,2.0,seed,123,27182,0.14285714285714288
+D4/L1,forecast,training pair,2.0,seed,123,31415,0.4285714285714286
+D4/L1,forecast,training pair,2.0,seed,123,42,-0.14285714285714288
+D4/L1,forecast,training pair,2.0,seed,2026,27182,0.6428571428571429
+D4/L1,forecast,training pair,2.0,seed,2026,31415,0.4047619047619048
+D4/L1,forecast,training pair,2.0,seed,2026,42,0.2142857142857143
+D4/L1,forecast,training pair,2.0,seed,27182,31415,0.8095238095238096
+D4/L1,forecast,training pair,2.0,seed,27182,42,0.14285714285714288
+D4/L1,forecast,training pair,2.0,seed,31415,42,-0.2380952380952381
+D4/L1,forecast,,2.0,reference,mean,training pair,0.8571428571428572
+D4/L1,forecast,mean,3.0,seed,123,2026,0.8333333333333335
+D4/L1,forecast,mean,3.0,seed,123,27182,0.7619047619047621
+D4/L1,forecast,mean,3.0,seed,123,31415,0.9047619047619048
+D4/L1,forecast,mean,3.0,seed,123,42,0.5952380952380953
+D4/L1,forecast,mean,3.0,seed,2026,27182,0.7142857142857144
+D4/L1,forecast,mean,3.0,seed,2026,31415,0.8571428571428572
+D4/L1,forecast,mean,3.0,seed,2026,42,0.5476190476190477
+D4/L1,forecast,mean,3.0,seed,27182,31415,0.6190476190476191
+D4/L1,forecast,mean,3.0,seed,27182,42,0.7619047619047621
+D4/L1,forecast,mean,3.0,seed,31415,42,0.4523809523809524
+D4/L1,forecast,training pair,3.0,seed,123,2026,0.9047619047619048
+D4/L1,forecast,training pair,3.0,seed,123,27182,0.8333333333333335
+D4/L1,forecast,training pair,3.0,seed,123,31415,0.8333333333333335
+D4/L1,forecast,training pair,3.0,seed,123,42,0.5714285714285715
+D4/L1,forecast,training pair,3.0,seed,2026,27182,0.7857142857142858
+D4/L1,forecast,training pair,3.0,seed,2026,31415,0.7380952380952381
+D4/L1,forecast,training pair,3.0,seed,2026,42,0.4761904761904762
+D4/L1,forecast,training pair,3.0,seed,27182,31415,0.5000000000000001
+D4/L1,forecast,training pair,3.0,seed,27182,42,0.6904761904761906
+D4/L1,forecast,training pair,3.0,seed,31415,42,0.4761904761904762
+D4/L1,forecast,,3.0,reference,mean,training pair,0.8333333333333335
+D4/L1,forecast,mean,4.0,seed,123,2026,-0.5714285714285715
+D4/L1,forecast,mean,4.0,seed,123,27182,-0.28571428571428575
+D4/L1,forecast,mean,4.0,seed,123,31415,-0.19047619047619052
+D4/L1,forecast,mean,4.0,seed,123,42,-0.4523809523809524
+D4/L1,forecast,mean,4.0,seed,2026,27182,0.5476190476190477
+D4/L1,forecast,mean,4.0,seed,2026,31415,0.6428571428571429
+D4/L1,forecast,mean,4.0,seed,2026,42,0.6666666666666669
+D4/L1,forecast,mean,4.0,seed,27182,31415,0.7619047619047621
+D4/L1,forecast,mean,4.0,seed,27182,42,0.8333333333333335
+D4/L1,forecast,mean,4.0,seed,31415,42,0.523809523809524
+D4/L1,forecast,training pair,4.0,seed,123,2026,-0.14285714285714288
+D4/L1,forecast,training pair,4.0,seed,123,27182,0.0
+D4/L1,forecast,training pair,4.0,seed,123,31415,-0.14285714285714288
+D4/L1,forecast,training pair,4.0,seed,123,42,-0.2142857142857143
+D4/L1,forecast,training pair,4.0,seed,2026,27182,0.4523809523809524
+D4/L1,forecast,training pair,4.0,seed,2026,31415,0.7619047619047621
+D4/L1,forecast,training pair,4.0,seed,2026,42,0.7619047619047621
+D4/L1,forecast,training pair,4.0,seed,27182,31415,0.7142857142857144
+D4/L1,forecast,training pair,4.0,seed,27182,42,0.8571428571428572
+D4/L1,forecast,training pair,4.0,seed,31415,42,0.7857142857142858
+D4/L1,forecast,,4.0,reference,mean,training pair,0.880952380952381
+D4/L1,forecast,mean,,fold,1,2,0.3571428571428572
+D4/L1,forecast,mean,,fold,1,3,0.523809523809524
+D4/L1,forecast,mean,,fold,1,4,0.4285714285714286
+D4/L1,forecast,mean,,fold,2,3,-0.2380952380952381
+D4/L1,forecast,mean,,fold,2,4,-0.07142857142857144
+D4/L1,forecast,mean,,fold,3,4,0.6190476190476191
+D4/L1,forecast,training pair,,fold,1,2,0.38095238095238104
+D4/L1,forecast,training pair,,fold,1,3,0.523809523809524
+D4/L1,forecast,training pair,,fold,1,4,0.11904761904761905
+D4/L1,forecast,training pair,,fold,2,3,-0.11904761904761905
+D4/L1,forecast,training pair,,fold,2,4,0.11904761904761905
+D4/L1,forecast,training pair,,fold,3,4,0.6190476190476191
+D4/L4,forecast,mean,1.0,seed,123,2026,0.9580419580419581
+D4/L4,forecast,mean,1.0,seed,123,27182,0.7622377622377624
+D4/L4,forecast,mean,1.0,seed,123,31415,0.6503496503496504
+D4/L4,forecast,mean,1.0,seed,123,42,0.7062937062937064
+D4/L4,forecast,mean,1.0,seed,2026,27182,0.8461538461538463
+D4/L4,forecast,mean,1.0,seed,2026,31415,0.7132867132867133
+D4/L4,forecast,mean,1.0,seed,2026,42,0.7202797202797203
+D4/L4,forecast,mean,1.0,seed,27182,31415,0.6293706293706295
+D4/L4,forecast,mean,1.0,seed,27182,42,0.6993006993006995
+D4/L4,forecast,mean,1.0,seed,31415,42,0.7552447552447553
+D4/L4,forecast,training pair,1.0,seed,123,2026,0.8741258741258742
+D4/L4,forecast,training pair,1.0,seed,123,27182,0.6783216783216784
+D4/L4,forecast,training pair,1.0,seed,123,31415,0.8041958041958043
+D4/L4,forecast,training pair,1.0,seed,123,42,0.3636363636363637
+D4/L4,forecast,training pair,1.0,seed,2026,27182,0.6293706293706295
+D4/L4,forecast,training pair,1.0,seed,2026,31415,0.6503496503496504
+D4/L4,forecast,training pair,1.0,seed,2026,42,0.34965034965034975
+D4/L4,forecast,training pair,1.0,seed,27182,31415,0.8181818181818183
+D4/L4,forecast,training pair,1.0,seed,27182,42,0.5664335664335665
+D4/L4,forecast,training pair,1.0,seed,31415,42,0.5944055944055945
+D4/L4,forecast,,1.0,reference,mean,training pair,0.8111888111888113
+D4/L4,forecast,mean,2.0,seed,123,2026,0.6923076923076924
+D4/L4,forecast,mean,2.0,seed,123,27182,0.7272727272727274
+D4/L4,forecast,mean,2.0,seed,123,31415,0.6713286713286714
+D4/L4,forecast,mean,2.0,seed,123,42,0.6993006993006995
+D4/L4,forecast,mean,2.0,seed,2026,27182,0.5944055944055945
+D4/L4,forecast,mean,2.0,seed,2026,31415,0.5244755244755246
+D4/L4,forecast,mean,2.0,seed,2026,42,0.6713286713286714
+D4/L4,forecast,mean,2.0,seed,27182,31415,0.8251748251748254
+D4/L4,forecast,mean,2.0,seed,27182,42,0.5594405594405596
+D4/L4,forecast,mean,2.0,seed,31415,42,0.7692307692307694
+D4/L4,forecast,training pair,2.0,seed,123,2026,0.8041958041958043
+D4/L4,forecast,training pair,2.0,seed,123,27182,0.7342657342657343
+D4/L4,forecast,training pair,2.0,seed,123,31415,0.7482517482517484
+D4/L4,forecast,training pair,2.0,seed,123,42,0.8881118881118882
+D4/L4,forecast,training pair,2.0,seed,2026,27182,0.6363636363636365
+D4/L4,forecast,training pair,2.0,seed,2026,31415,0.6293706293706295
+D4/L4,forecast,training pair,2.0,seed,2026,42,0.7692307692307694
+D4/L4,forecast,training pair,2.0,seed,27182,31415,0.8881118881118882
+D4/L4,forecast,training pair,2.0,seed,27182,42,0.8041958041958043
+D4/L4,forecast,training pair,2.0,seed,31415,42,0.8811188811188813
+D4/L4,forecast,,2.0,reference,mean,training pair,0.9090909090909092
+D4/L4,forecast,mean,3.0,seed,123,2026,0.4895104895104896
+D4/L4,forecast,mean,3.0,seed,123,27182,0.41958041958041964
+D4/L4,forecast,mean,3.0,seed,123,31415,0.5174825174825175
+D4/L4,forecast,mean,3.0,seed,123,42,0.39860139860139865
+D4/L4,forecast,mean,3.0,seed,2026,27182,0.5314685314685316
+D4/L4,forecast,mean,3.0,seed,2026,31415,0.7902097902097903
+D4/L4,forecast,mean,3.0,seed,2026,42,0.7692307692307694
+D4/L4,forecast,mean,3.0,seed,27182,31415,0.5664335664335665
+D4/L4,forecast,mean,3.0,seed,27182,42,0.4125874125874127
+D4/L4,forecast,mean,3.0,seed,31415,42,0.8601398601398602
+D4/L4,forecast,training pair,3.0,seed,123,2026,0.5034965034965035
+D4/L4,forecast,training pair,3.0,seed,123,27182,0.15384615384615385
+D4/L4,forecast,training pair,3.0,seed,123,31415,0.5524475524475525
+D4/L4,forecast,training pair,3.0,seed,123,42,0.5384615384615385
+D4/L4,forecast,training pair,3.0,seed,2026,27182,0.5664335664335665
+D4/L4,forecast,training pair,3.0,seed,2026,31415,0.2937062937062937
+D4/L4,forecast,training pair,3.0,seed,2026,42,0.5734265734265735
+D4/L4,forecast,training pair,3.0,seed,27182,31415,0.6293706293706295
+D4/L4,forecast,training pair,3.0,seed,27182,42,0.6083916083916086
+D4/L4,forecast,training pair,3.0,seed,31415,42,0.5944055944055945
+D4/L4,forecast,,3.0,reference,mean,training pair,0.8881118881118882
+D4/L4,forecast,mean,4.0,seed,123,2026,0.8041958041958043
+D4/L4,forecast,mean,4.0,seed,123,27182,0.6153846153846154
+D4/L4,forecast,mean,4.0,seed,123,31415,0.8391608391608393
+D4/L4,forecast,mean,4.0,seed,123,42,0.8321678321678322
+D4/L4,forecast,mean,4.0,seed,2026,27182,0.6293706293706295
+D4/L4,forecast,mean,4.0,seed,2026,31415,0.8951048951048951
+D4/L4,forecast,mean,4.0,seed,2026,42,0.8041958041958043
+D4/L4,forecast,mean,4.0,seed,27182,31415,0.8811188811188813
+D4/L4,forecast,mean,4.0,seed,27182,42,0.6013986013986015
+D4/L4,forecast,mean,4.0,seed,31415,42,0.8111888111888113
+D4/L4,forecast,training pair,4.0,seed,123,2026,0.8881118881118882
+D4/L4,forecast,training pair,4.0,seed,123,27182,0.6573426573426573
+D4/L4,forecast,training pair,4.0,seed,123,31415,0.8811188811188813
+D4/L4,forecast,training pair,4.0,seed,123,42,0.8391608391608393
+D4/L4,forecast,training pair,4.0,seed,2026,27182,0.6783216783216784
+D4/L4,forecast,training pair,4.0,seed,2026,31415,0.8321678321678322
+D4/L4,forecast,training pair,4.0,seed,2026,42,0.7972027972027973
+D4/L4,forecast,training pair,4.0,seed,27182,31415,0.8531468531468532
+D4/L4,forecast,training pair,4.0,seed,27182,42,0.7342657342657343
+D4/L4,forecast,training pair,4.0,seed,31415,42,0.8601398601398602
+D4/L4,forecast,,4.0,reference,mean,training pair,0.965034965034965
+D4/L4,forecast,mean,,fold,1,2,0.4265734265734266
+D4/L4,forecast,mean,,fold,1,3,0.4895104895104896
+D4/L4,forecast,mean,,fold,1,4,0.04895104895104895
+D4/L4,forecast,mean,,fold,2,3,0.6083916083916086
+D4/L4,forecast,mean,,fold,2,4,0.7342657342657343
+D4/L4,forecast,mean,,fold,3,4,0.3846153846153847
+D4/L4,forecast,training pair,,fold,1,2,0.16783216783216784
+D4/L4,forecast,training pair,,fold,1,3,0.4055944055944056
+D4/L4,forecast,training pair,,fold,1,4,-0.02097902097902098
+D4/L4,forecast,training pair,,fold,2,3,0.6363636363636365
+D4/L4,forecast,training pair,,fold,2,4,0.8251748251748254
+D4/L4,forecast,training pair,,fold,3,4,0.6293706293706295
+D4/L5,forecast,mean,1.0,seed,123,2026,0.617391304347826
+D4/L5,forecast,mean,1.0,seed,123,27182,0.6634782608695651
+D4/L5,forecast,mean,1.0,seed,123,31415,0.686086956521739
+D4/L5,forecast,mean,1.0,seed,123,42,0.3904347826086956
+D4/L5,forecast,mean,1.0,seed,2026,27182,0.6530434782608695
+D4/L5,forecast,mean,1.0,seed,2026,31415,0.6939130434782607
+D4/L5,forecast,mean,1.0,seed,2026,42,0.45739130434782604
+D4/L5,forecast,mean,1.0,seed,27182,31415,0.6373913043478261
+D4/L5,forecast,mean,1.0,seed,27182,42,0.54
+D4/L5,forecast,mean,1.0,seed,31415,42,0.5843478260869565
+D4/L5,forecast,training pair,1.0,seed,123,2026,0.5565217391304348
+D4/L5,forecast,training pair,1.0,seed,123,27182,0.37217391304347824
+D4/L5,forecast,training pair,1.0,seed,123,31415,0.49478260869565216
+D4/L5,forecast,training pair,1.0,seed,123,42,0.2643478260869565
+D4/L5,forecast,training pair,1.0,seed,2026,27182,0.5147826086956522
+D4/L5,forecast,training pair,1.0,seed,2026,31415,0.6156521739130434
+D4/L5,forecast,training pair,1.0,seed,2026,42,0.12347826086956522
+D4/L5,forecast,training pair,1.0,seed,27182,31415,0.6147826086956522
+D4/L5,forecast,training pair,1.0,seed,27182,42,0.5695652173913043
+D4/L5,forecast,training pair,1.0,seed,31415,42,0.3565217391304348
+D4/L5,forecast,,1.0,reference,mean,training pair,0.8313043478260868
+D4/L5,forecast,mean,2.0,seed,123,2026,0.7634782608695652
+D4/L5,forecast,mean,2.0,seed,123,27182,0.8730434782608695
+D4/L5,forecast,mean,2.0,seed,123,31415,0.7895652173913044
+D4/L5,forecast,mean,2.0,seed,123,42,0.6617391304347826
+D4/L5,forecast,mean,2.0,seed,2026,27182,0.7565217391304346
+D4/L5,forecast,mean,2.0,seed,2026,31415,0.6921739130434782
+D4/L5,forecast,mean,2.0,seed,2026,42,0.7669565217391304
+D4/L5,forecast,mean,2.0,seed,27182,31415,0.877391304347826
+D4/L5,forecast,mean,2.0,seed,27182,42,0.7086956521739128
+D4/L5,forecast,mean,2.0,seed,31415,42,0.6243478260869564
+D4/L5,forecast,training pair,2.0,seed,123,2026,0.8452173913043477
+D4/L5,forecast,training pair,2.0,seed,123,27182,0.8147826086956521
+D4/L5,forecast,training pair,2.0,seed,123,31415,0.8104347826086956
+D4/L5,forecast,training pair,2.0,seed,123,42,0.6913043478260869
+D4/L5,forecast,training pair,2.0,seed,2026,27182,0.7191304347826086
+D4/L5,forecast,training pair,2.0,seed,2026,31415,0.8147826086956521
+D4/L5,forecast,training pair,2.0,seed,2026,42,0.7617391304347826
+D4/L5,forecast,training pair,2.0,seed,27182,31415,0.797391304347826
+D4/L5,forecast,training pair,2.0,seed,27182,42,0.7278260869565217
+D4/L5,forecast,training pair,2.0,seed,31415,42,0.8034782608695652
+D4/L5,forecast,,2.0,reference,mean,training pair,0.9452173913043478
+D4/L5,forecast,mean,3.0,seed,123,2026,0.7608695652173912
+D4/L5,forecast,mean,3.0,seed,123,27182,0.7052173913043478
+D4/L5,forecast,mean,3.0,seed,123,31415,0.6747826086956521
+D4/L5,forecast,mean,3.0,seed,123,42,0.6556521739130434
+D4/L5,forecast,mean,3.0,seed,2026,27182,0.7991304347826085
+D4/L5,forecast,mean,3.0,seed,2026,31415,0.7269565217391305
+D4/L5,forecast,mean,3.0,seed,2026,42,0.6965217391304346
+D4/L5,forecast,mean,3.0,seed,27182,31415,0.7417391304347827
+D4/L5,forecast,mean,3.0,seed,27182,42,0.8278260869565216
+D4/L5,forecast,mean,3.0,seed,31415,42,0.6373913043478261
+D4/L5,forecast,training pair,3.0,seed,123,2026,0.6913043478260869
+D4/L5,forecast,training pair,3.0,seed,123,27182,0.8043478260869565
+D4/L5,forecast,training pair,3.0,seed,123,31415,0.8130434782608694
+D4/L5,forecast,training pair,3.0,seed,123,42,0.5426086956521738
+D4/L5,forecast,training pair,3.0,seed,2026,27182,0.7991304347826085
+D4/L5,forecast,training pair,3.0,seed,2026,31415,0.8791304347826084
+D4/L5,forecast,training pair,3.0,seed,2026,42,0.5843478260869565
+D4/L5,forecast,training pair,3.0,seed,27182,31415,0.786086956521739
+D4/L5,forecast,training pair,3.0,seed,27182,42,0.7156521739130434
+D4/L5,forecast,training pair,3.0,seed,31415,42,0.6052173913043478
+D4/L5,forecast,,3.0,reference,mean,training pair,0.9617391304347825
+D4/L5,forecast,mean,4.0,seed,123,2026,0.6965217391304346
+D4/L5,forecast,mean,4.0,seed,123,27182,0.8034782608695652
+D4/L5,forecast,mean,4.0,seed,123,31415,0.7556521739130433
+D4/L5,forecast,mean,4.0,seed,123,42,0.6147826086956522
+D4/L5,forecast,mean,4.0,seed,2026,27182,0.7817391304347826
+D4/L5,forecast,mean,4.0,seed,2026,31415,0.8321739130434782
+D4/L5,forecast,mean,4.0,seed,2026,42,0.7539130434782607
+D4/L5,forecast,mean,4.0,seed,27182,31415,0.8130434782608694
+D4/L5,forecast,mean,4.0,seed,27182,42,0.7339130434782607
+D4/L5,forecast,mean,4.0,seed,31415,42,0.7304347826086957
+D4/L5,forecast,training pair,4.0,seed,123,2026,0.8339130434782607
+D4/L5,forecast,training pair,4.0,seed,123,27182,0.7791304347826087
+D4/L5,forecast,training pair,4.0,seed,123,31415,0.7121739130434783
+D4/L5,forecast,training pair,4.0,seed,123,42,0.5991304347826086
+D4/L5,forecast,training pair,4.0,seed,2026,27182,0.7852173913043478
+D4/L5,forecast,training pair,4.0,seed,2026,31415,0.7965217391304347
+D4/L5,forecast,training pair,4.0,seed,2026,42,0.7165217391304347
+D4/L5,forecast,training pair,4.0,seed,27182,31415,0.8617391304347826
+D4/L5,forecast,training pair,4.0,seed,27182,42,0.7721739130434783
+D4/L5,forecast,training pair,4.0,seed,31415,42,0.7208695652173912
+D4/L5,forecast,,4.0,reference,mean,training pair,0.8034782608695652
+D4/L5,forecast,mean,,fold,1,2,0.2869565217391304
+D4/L5,forecast,mean,,fold,1,3,0.34695652173913033
+D4/L5,forecast,mean,,fold,1,4,-0.1443478260869565
+D4/L5,forecast,mean,,fold,2,3,0.4243478260869564
+D4/L5,forecast,mean,,fold,2,4,0.21739130434782608
+D4/L5,forecast,mean,,fold,3,4,0.10869565217391304
+D4/L5,forecast,training pair,,fold,1,2,0.10434782608695652
+D4/L5,forecast,training pair,,fold,1,3,0.4339130434782608
+D4/L5,forecast,training pair,,fold,1,4,-0.1243478260869565
+D4/L5,forecast,training pair,,fold,2,3,0.3391304347826086
+D4/L5,forecast,training pair,,fold,2,4,0.05217391304347826
+D4/L5,forecast,training pair,,fold,3,4,-0.02260869565217391
+D5/P1,forecast,mean,1.0,seed,123,2026,0.8095238095238096
+D5/P1,forecast,mean,1.0,seed,123,27182,0.6190476190476191
+D5/P1,forecast,mean,1.0,seed,123,31415,0.8571428571428572
+D5/P1,forecast,mean,1.0,seed,123,42,0.6904761904761906
+D5/P1,forecast,mean,1.0,seed,2026,27182,0.9047619047619048
+D5/P1,forecast,mean,1.0,seed,2026,31415,0.6428571428571429
+D5/P1,forecast,mean,1.0,seed,2026,42,0.9285714285714287
+D5/P1,forecast,mean,1.0,seed,27182,31415,0.5714285714285715
+D5/P1,forecast,mean,1.0,seed,27182,42,0.9761904761904763
+D5/P1,forecast,mean,1.0,seed,31415,42,0.6190476190476191
+D5/P1,forecast,training pair,1.0,seed,123,2026,0.7380952380952381
+D5/P1,forecast,training pair,1.0,seed,123,27182,0.5952380952380953
+D5/P1,forecast,training pair,1.0,seed,123,31415,0.9761904761904763
+D5/P1,forecast,training pair,1.0,seed,123,42,0.5952380952380953
+D5/P1,forecast,training pair,1.0,seed,2026,27182,0.7857142857142858
+D5/P1,forecast,training pair,1.0,seed,2026,31415,0.8095238095238096
+D5/P1,forecast,training pair,1.0,seed,2026,42,0.8571428571428572
+D5/P1,forecast,training pair,1.0,seed,27182,31415,0.6666666666666669
+D5/P1,forecast,training pair,1.0,seed,27182,42,0.9285714285714287
+D5/P1,forecast,training pair,1.0,seed,31415,42,0.6428571428571429
+D5/P1,forecast,,1.0,reference,mean,training pair,0.6428571428571429
+D5/P1,forecast,mean,2.0,seed,123,2026,0.3333333333333334
+D5/P1,forecast,mean,2.0,seed,123,27182,0.30952380952380953
+D5/P1,forecast,mean,2.0,seed,123,31415,0.1666666666666667
+D5/P1,forecast,mean,2.0,seed,123,42,0.30952380952380953
+D5/P1,forecast,mean,2.0,seed,2026,27182,0.7142857142857144
+D5/P1,forecast,mean,2.0,seed,2026,31415,0.8095238095238096
+D5/P1,forecast,mean,2.0,seed,2026,42,0.7619047619047621
+D5/P1,forecast,mean,2.0,seed,27182,31415,0.4761904761904762
+D5/P1,forecast,mean,2.0,seed,27182,42,0.8571428571428572
+D5/P1,forecast,mean,2.0,seed,31415,42,0.6190476190476191
+D5/P1,forecast,training pair,2.0,seed,123,2026,0.4761904761904762
+D5/P1,forecast,training pair,2.0,seed,123,27182,0.523809523809524
+D5/P1,forecast,training pair,2.0,seed,123,31415,0.4523809523809524
+D5/P1,forecast,training pair,2.0,seed,123,42,0.38095238095238104
+D5/P1,forecast,training pair,2.0,seed,2026,27182,0.7857142857142858
+D5/P1,forecast,training pair,2.0,seed,2026,31415,0.8095238095238096
+D5/P1,forecast,training pair,2.0,seed,2026,42,0.880952380952381
+D5/P1,forecast,training pair,2.0,seed,27182,31415,0.7857142857142858
+D5/P1,forecast,training pair,2.0,seed,27182,42,0.9047619047619048
+D5/P1,forecast,training pair,2.0,seed,31415,42,0.7380952380952381
+D5/P1,forecast,,2.0,reference,mean,training pair,0.9761904761904763
+D5/P1,forecast,mean,3.0,seed,123,2026,0.7142857142857144
+D5/P1,forecast,mean,3.0,seed,123,27182,0.5000000000000001
+D5/P1,forecast,mean,3.0,seed,123,31415,0.6666666666666669
+D5/P1,forecast,mean,3.0,seed,123,42,0.7857142857142858
+D5/P1,forecast,mean,3.0,seed,2026,27182,0.5476190476190477
+D5/P1,forecast,mean,3.0,seed,2026,31415,0.6666666666666669
+D5/P1,forecast,mean,3.0,seed,2026,42,0.7857142857142858
+D5/P1,forecast,mean,3.0,seed,27182,31415,0.3571428571428572
+D5/P1,forecast,mean,3.0,seed,27182,42,0.523809523809524
+D5/P1,forecast,mean,3.0,seed,31415,42,0.7142857142857144
+D5/P1,forecast,training pair,3.0,seed,123,2026,0.7380952380952381
+D5/P1,forecast,training pair,3.0,seed,123,27182,0.6904761904761906
+D5/P1,forecast,training pair,3.0,seed,123,31415,0.6428571428571429
+D5/P1,forecast,training pair,3.0,seed,123,42,0.523809523809524
+D5/P1,forecast,training pair,3.0,seed,2026,27182,0.7142857142857144
+D5/P1,forecast,training pair,3.0,seed,2026,31415,0.6190476190476191
+D5/P1,forecast,training pair,3.0,seed,2026,42,0.5952380952380953
+D5/P1,forecast,training pair,3.0,seed,27182,31415,0.2380952380952381
+D5/P1,forecast,training pair,3.0,seed,27182,42,0.5476190476190477
+D5/P1,forecast,training pair,3.0,seed,31415,42,0.6904761904761906
+D5/P1,forecast,,3.0,reference,mean,training pair,0.8095238095238096
+D5/P1,forecast,mean,4.0,seed,123,2026,0.6666666666666669
+D5/P1,forecast,mean,4.0,seed,123,27182,0.7619047619047621
+D5/P1,forecast,mean,4.0,seed,123,31415,0.5714285714285715
+D5/P1,forecast,mean,4.0,seed,123,42,0.7380952380952381
+D5/P1,forecast,mean,4.0,seed,2026,27182,0.7142857142857144
+D5/P1,forecast,mean,4.0,seed,2026,31415,0.9523809523809524
+D5/P1,forecast,mean,4.0,seed,2026,42,0.7857142857142858
+D5/P1,forecast,mean,4.0,seed,27182,31415,0.7142857142857144
+D5/P1,forecast,mean,4.0,seed,27182,42,0.9047619047619048
+D5/P1,forecast,mean,4.0,seed,31415,42,0.8095238095238096
+D5/P1,forecast,training pair,4.0,seed,123,2026,0.5714285714285715
+D5/P1,forecast,training pair,4.0,seed,123,27182,0.7380952380952381
+D5/P1,forecast,training pair,4.0,seed,123,31415,0.5952380952380953
+D5/P1,forecast,training pair,4.0,seed,123,42,0.6190476190476191
+D5/P1,forecast,training pair,4.0,seed,2026,27182,0.8095238095238096
+D5/P1,forecast,training pair,4.0,seed,2026,31415,0.9523809523809524
+D5/P1,forecast,training pair,4.0,seed,2026,42,0.880952380952381
+D5/P1,forecast,training pair,4.0,seed,27182,31415,0.6666666666666669
+D5/P1,forecast,training pair,4.0,seed,27182,42,0.9285714285714287
+D5/P1,forecast,training pair,4.0,seed,31415,42,0.7857142857142858
+D5/P1,forecast,,4.0,reference,mean,training pair,0.9047619047619048
+D5/P1,forecast,mean,,fold,1,2,0.3333333333333334
+D5/P1,forecast,mean,,fold,1,3,0.19047619047619052
+D5/P1,forecast,mean,,fold,1,4,0.5952380952380953
+D5/P1,forecast,mean,,fold,2,3,0.261904761904762
+D5/P1,forecast,mean,,fold,2,4,0.8333333333333335
+D5/P1,forecast,mean,,fold,3,4,0.5476190476190477
+D5/P1,forecast,training pair,,fold,1,2,0.14285714285714288
+D5/P1,forecast,training pair,,fold,1,3,0.07142857142857144
+D5/P1,forecast,training pair,,fold,1,4,0.5476190476190477
+D5/P1,forecast,training pair,,fold,2,3,0.07142857142857144
+D5/P1,forecast,training pair,,fold,2,4,0.7619047619047621
+D5/P1,forecast,training pair,,fold,3,4,0.2142857142857143
+D5/P3,forecast,mean,1.0,seed,123,2026,0.9285714285714287
+D5/P3,forecast,mean,1.0,seed,123,27182,0.880952380952381
+D5/P3,forecast,mean,1.0,seed,123,31415,0.7857142857142858
+D5/P3,forecast,mean,1.0,seed,123,42,0.880952380952381
+D5/P3,forecast,mean,1.0,seed,2026,27182,0.9523809523809524
+D5/P3,forecast,mean,1.0,seed,2026,31415,0.8095238095238096
+D5/P3,forecast,mean,1.0,seed,2026,42,0.9523809523809524
+D5/P3,forecast,mean,1.0,seed,27182,31415,0.6428571428571429
+D5/P3,forecast,mean,1.0,seed,27182,42,1.0
+D5/P3,forecast,mean,1.0,seed,31415,42,0.6428571428571429
+D5/P3,forecast,training pair,1.0,seed,123,2026,0.9761904761904763
+D5/P3,forecast,training pair,1.0,seed,123,27182,0.8333333333333335
+D5/P3,forecast,training pair,1.0,seed,123,31415,0.8571428571428572
+D5/P3,forecast,training pair,1.0,seed,123,42,0.880952380952381
+D5/P3,forecast,training pair,1.0,seed,2026,27182,0.880952380952381
+D5/P3,forecast,training pair,1.0,seed,2026,31415,0.7857142857142858
+D5/P3,forecast,training pair,1.0,seed,2026,42,0.9047619047619048
+D5/P3,forecast,training pair,1.0,seed,27182,31415,0.5476190476190477
+D5/P3,forecast,training pair,1.0,seed,27182,42,0.9761904761904763
+D5/P3,forecast,training pair,1.0,seed,31415,42,0.5952380952380953
+D5/P3,forecast,,1.0,reference,mean,training pair,0.8333333333333335
+D5/P3,log_correction,mean,1.0,seed,123,2026,0.9285714285714287
+D5/P3,log_correction,mean,1.0,seed,123,27182,0.8333333333333335
+D5/P3,log_correction,mean,1.0,seed,123,31415,0.8095238095238096
+D5/P3,log_correction,mean,1.0,seed,123,42,0.8333333333333335
+D5/P3,log_correction,mean,1.0,seed,2026,27182,0.9285714285714287
+D5/P3,log_correction,mean,1.0,seed,2026,31415,0.6904761904761906
+D5/P3,log_correction,mean,1.0,seed,2026,42,0.9285714285714287
+D5/P3,log_correction,mean,1.0,seed,27182,31415,0.5952380952380953
+D5/P3,log_correction,mean,1.0,seed,27182,42,1.0
+D5/P3,log_correction,mean,1.0,seed,31415,42,0.5952380952380953
+D5/P3,log_correction,training pair,1.0,seed,123,2026,0.880952380952381
+D5/P3,log_correction,training pair,1.0,seed,123,27182,0.7142857142857144
+D5/P3,log_correction,training pair,1.0,seed,123,31415,1.0
+D5/P3,log_correction,training pair,1.0,seed,123,42,0.9047619047619048
+D5/P3,log_correction,training pair,1.0,seed,2026,27182,0.9285714285714287
+D5/P3,log_correction,training pair,1.0,seed,2026,31415,0.880952380952381
+D5/P3,log_correction,training pair,1.0,seed,2026,42,0.9761904761904763
+D5/P3,log_correction,training pair,1.0,seed,27182,31415,0.7142857142857144
+D5/P3,log_correction,training pair,1.0,seed,27182,42,0.9047619047619048
+D5/P3,log_correction,training pair,1.0,seed,31415,42,0.9047619047619048
+D5/P3,log_correction,,1.0,reference,mean,training pair,0.7142857142857144
+D5/P3,forecast,mean,2.0,seed,123,2026,0.9047619047619048
+D5/P3,forecast,mean,2.0,seed,123,27182,0.6904761904761906
+D5/P3,forecast,mean,2.0,seed,123,31415,0.4047619047619048
+D5/P3,forecast,mean,2.0,seed,123,42,0.7857142857142858
+D5/P3,forecast,mean,2.0,seed,2026,27182,0.7619047619047621
+D5/P3,forecast,mean,2.0,seed,2026,31415,0.19047619047619052
+D5/P3,forecast,mean,2.0,seed,2026,42,0.8571428571428572
+D5/P3,forecast,mean,2.0,seed,27182,31415,0.4761904761904762
+D5/P3,forecast,mean,2.0,seed,27182,42,0.8333333333333335
+D5/P3,forecast,mean,2.0,seed,31415,42,0.38095238095238104
+D5/P3,forecast,training pair,2.0,seed,123,2026,0.9047619047619048
+D5/P3,forecast,training pair,2.0,seed,123,27182,0.7619047619047621
+D5/P3,forecast,training pair,2.0,seed,123,31415,0.2380952380952381
+D5/P3,forecast,training pair,2.0,seed,123,42,0.7857142857142858
+D5/P3,forecast,training pair,2.0,seed,2026,27182,0.8095238095238096
+D5/P3,forecast,training pair,2.0,seed,2026,31415,0.1666666666666667
+D5/P3,forecast,training pair,2.0,seed,2026,42,0.8333333333333335
+D5/P3,forecast,training pair,2.0,seed,27182,31415,0.4523809523809524
+D5/P3,forecast,training pair,2.0,seed,27182,42,0.9761904761904763
+D5/P3,forecast,training pair,2.0,seed,31415,42,0.3333333333333334
+D5/P3,forecast,,2.0,reference,mean,training pair,0.9761904761904763
+D5/P3,log_correction,mean,2.0,seed,123,2026,0.880952380952381
+D5/P3,log_correction,mean,2.0,seed,123,27182,0.8571428571428572
+D5/P3,log_correction,mean,2.0,seed,123,31415,-0.3571428571428572
+D5/P3,log_correction,mean,2.0,seed,123,42,0.6428571428571429
+D5/P3,log_correction,mean,2.0,seed,2026,27182,0.7619047619047621
+D5/P3,log_correction,mean,2.0,seed,2026,31415,-0.6190476190476191
+D5/P3,log_correction,mean,2.0,seed,2026,42,0.5714285714285715
+D5/P3,log_correction,mean,2.0,seed,27182,31415,0.0
+D5/P3,log_correction,mean,2.0,seed,27182,42,0.6190476190476191
+D5/P3,log_correction,mean,2.0,seed,31415,42,0.023809523809523815
+D5/P3,log_correction,training pair,2.0,seed,123,2026,0.9761904761904763
+D5/P3,log_correction,training pair,2.0,seed,123,27182,0.7619047619047621
+D5/P3,log_correction,training pair,2.0,seed,123,31415,-0.2380952380952381
+D5/P3,log_correction,training pair,2.0,seed,123,42,0.6190476190476191
+D5/P3,log_correction,training pair,2.0,seed,2026,27182,0.7380952380952381
+D5/P3,log_correction,training pair,2.0,seed,2026,31415,-0.4047619047619048
+D5/P3,log_correction,training pair,2.0,seed,2026,42,0.6428571428571429
+D5/P3,log_correction,training pair,2.0,seed,27182,31415,-0.04761904761904763
+D5/P3,log_correction,training pair,2.0,seed,27182,42,0.8095238095238096
+D5/P3,log_correction,training pair,2.0,seed,31415,42,-0.09523809523809526
+D5/P3,log_correction,,2.0,reference,mean,training pair,0.9047619047619048
+D5/P3,forecast,mean,3.0,seed,123,2026,0.7857142857142858
+D5/P3,forecast,mean,3.0,seed,123,27182,0.7142857142857144
+D5/P3,forecast,mean,3.0,seed,123,31415,0.7380952380952381
+D5/P3,forecast,mean,3.0,seed,123,42,0.880952380952381
+D5/P3,forecast,mean,3.0,seed,2026,27182,0.38095238095238104
+D5/P3,forecast,mean,3.0,seed,2026,31415,0.9523809523809524
+D5/P3,forecast,mean,3.0,seed,2026,42,0.9523809523809524
+D5/P3,forecast,mean,3.0,seed,27182,31415,0.4047619047619048
+D5/P3,forecast,mean,3.0,seed,27182,42,0.5000000000000001
+D5/P3,forecast,mean,3.0,seed,31415,42,0.9285714285714287
+D5/P3,forecast,training pair,3.0,seed,123,2026,0.7857142857142858
+D5/P3,forecast,training pair,3.0,seed,123,27182,0.4761904761904762
+D5/P3,forecast,training pair,3.0,seed,123,31415,0.5714285714285715
+D5/P3,forecast,training pair,3.0,seed,123,42,0.7380952380952381
+D5/P3,forecast,training pair,3.0,seed,2026,27182,0.3571428571428572
+D5/P3,forecast,training pair,3.0,seed,2026,31415,0.880952380952381
+D5/P3,forecast,training pair,3.0,seed,2026,42,0.9523809523809524
+D5/P3,forecast,training pair,3.0,seed,27182,31415,0.4047619047619048
+D5/P3,forecast,training pair,3.0,seed,27182,42,0.5000000000000001
+D5/P3,forecast,training pair,3.0,seed,31415,42,0.9047619047619048
+D5/P3,forecast,,3.0,reference,mean,training pair,0.8333333333333335
+D5/P3,log_correction,mean,3.0,seed,123,2026,0.38095238095238104
+D5/P3,log_correction,mean,3.0,seed,123,27182,0.8095238095238096
+D5/P3,log_correction,mean,3.0,seed,123,31415,0.11904761904761905
+D5/P3,log_correction,mean,3.0,seed,123,42,0.6428571428571429
+D5/P3,log_correction,mean,3.0,seed,2026,27182,-0.07142857142857144
+D5/P3,log_correction,mean,3.0,seed,2026,31415,0.7142857142857144
+D5/P3,log_correction,mean,3.0,seed,2026,42,0.7380952380952381
+D5/P3,log_correction,mean,3.0,seed,27182,31415,-0.2380952380952381
+D5/P3,log_correction,mean,3.0,seed,27182,42,0.2142857142857143
+D5/P3,log_correction,mean,3.0,seed,31415,42,0.5714285714285715
+D5/P3,log_correction,training pair,3.0,seed,123,2026,0.3571428571428572
+D5/P3,log_correction,training pair,3.0,seed,123,27182,0.3571428571428572
+D5/P3,log_correction,training pair,3.0,seed,123,31415,-0.5952380952380953
+D5/P3,log_correction,training pair,3.0,seed,123,42,0.4047619047619048
+D5/P3,log_correction,training pair,3.0,seed,2026,27182,-0.261904761904762
+D5/P3,log_correction,training pair,3.0,seed,2026,31415,0.261904761904762
+D5/P3,log_correction,training pair,3.0,seed,2026,42,0.8095238095238096
+D5/P3,log_correction,training pair,3.0,seed,27182,31415,-0.3571428571428572
+D5/P3,log_correction,training pair,3.0,seed,27182,42,0.1666666666666667
+D5/P3,log_correction,training pair,3.0,seed,31415,42,0.3333333333333334
+D5/P3,log_correction,,3.0,reference,mean,training pair,0.6666666666666669
+D5/P3,forecast,mean,4.0,seed,123,2026,0.880952380952381
+D5/P3,forecast,mean,4.0,seed,123,27182,0.8095238095238096
+D5/P3,forecast,mean,4.0,seed,123,31415,0.7142857142857144
+D5/P3,forecast,mean,4.0,seed,123,42,0.9761904761904763
+D5/P3,forecast,mean,4.0,seed,2026,27182,0.7142857142857144
+D5/P3,forecast,mean,4.0,seed,2026,31415,0.8333333333333335
+D5/P3,forecast,mean,4.0,seed,2026,42,0.9285714285714287
+D5/P3,forecast,mean,4.0,seed,27182,31415,0.38095238095238104
+D5/P3,forecast,mean,4.0,seed,27182,42,0.7619047619047621
+D5/P3,forecast,mean,4.0,seed,31415,42,0.7380952380952381
+D5/P3,forecast,training pair,4.0,seed,123,2026,0.9047619047619048
+D5/P3,forecast,training pair,4.0,seed,123,27182,0.4761904761904762
+D5/P3,forecast,training pair,4.0,seed,123,31415,0.9285714285714287
+D5/P3,forecast,training pair,4.0,seed,123,42,0.8571428571428572
+D5/P3,forecast,training pair,4.0,seed,2026,27182,0.7380952380952381
+D5/P3,forecast,training pair,4.0,seed,2026,31415,0.8095238095238096
+D5/P3,forecast,training pair,4.0,seed,2026,42,0.9761904761904763
+D5/P3,forecast,training pair,4.0,seed,27182,31415,0.3333333333333334
+D5/P3,forecast,training pair,4.0,seed,27182,42,0.7857142857142858
+D5/P3,forecast,training pair,4.0,seed,31415,42,0.7619047619047621
+D5/P3,forecast,,4.0,reference,mean,training pair,0.8333333333333335
+D5/P3,log_correction,mean,4.0,seed,123,2026,0.5714285714285715
+D5/P3,log_correction,mean,4.0,seed,123,27182,0.3571428571428572
+D5/P3,log_correction,mean,4.0,seed,123,31415,0.7619047619047621
+D5/P3,log_correction,mean,4.0,seed,123,42,0.5476190476190477
+D5/P3,log_correction,mean,4.0,seed,2026,27182,0.6904761904761906
+D5/P3,log_correction,mean,4.0,seed,2026,31415,0.6190476190476191
+D5/P3,log_correction,mean,4.0,seed,2026,42,0.8333333333333335
+D5/P3,log_correction,mean,4.0,seed,27182,31415,0.07142857142857144
+D5/P3,log_correction,mean,4.0,seed,27182,42,0.8571428571428572
+D5/P3,log_correction,mean,4.0,seed,31415,42,0.261904761904762
+D5/P3,log_correction,training pair,4.0,seed,123,2026,0.8571428571428572
+D5/P3,log_correction,training pair,4.0,seed,123,27182,0.4047619047619048
+D5/P3,log_correction,training pair,4.0,seed,123,31415,0.6190476190476191
+D5/P3,log_correction,training pair,4.0,seed,123,42,0.7857142857142858
+D5/P3,log_correction,training pair,4.0,seed,2026,27182,0.5714285714285715
+D5/P3,log_correction,training pair,4.0,seed,2026,31415,0.6666666666666669
+D5/P3,log_correction,training pair,4.0,seed,2026,42,0.9047619047619048
+D5/P3,log_correction,training pair,4.0,seed,27182,31415,-0.09523809523809526
+D5/P3,log_correction,training pair,4.0,seed,27182,42,0.8095238095238096
+D5/P3,log_correction,training pair,4.0,seed,31415,42,0.3571428571428572
+D5/P3,log_correction,,4.0,reference,mean,training pair,0.8571428571428572
+D5/P3,forecast,mean,,fold,1,2,0.2380952380952381
+D5/P3,forecast,mean,,fold,1,3,0.6666666666666669
+D5/P3,forecast,mean,,fold,1,4,0.7857142857142858
+D5/P3,forecast,mean,,fold,2,3,0.261904761904762
+D5/P3,forecast,mean,,fold,2,4,0.7142857142857144
+D5/P3,forecast,mean,,fold,3,4,0.7857142857142858
+D5/P3,forecast,training pair,,fold,1,2,-0.04761904761904763
+D5/P3,forecast,training pair,,fold,1,3,0.09523809523809526
+D5/P3,forecast,training pair,,fold,1,4,0.3333333333333334
+D5/P3,forecast,training pair,,fold,2,3,0.5476190476190477
+D5/P3,forecast,training pair,,fold,2,4,0.4523809523809524
+D5/P3,forecast,training pair,,fold,3,4,0.7619047619047621
+D5/P3,log_correction,mean,,fold,1,2,0.19047619047619052
+D5/P3,log_correction,mean,,fold,1,3,0.5476190476190477
+D5/P3,log_correction,mean,,fold,1,4,0.7380952380952381
+D5/P3,log_correction,mean,,fold,2,3,0.3333333333333334
+D5/P3,log_correction,mean,,fold,2,4,0.4047619047619048
+D5/P3,log_correction,mean,,fold,3,4,0.6666666666666669
+D5/P3,log_correction,training pair,,fold,1,2,0.023809523809523815
+D5/P3,log_correction,training pair,,fold,1,3,0.11904761904761905
+D5/P3,log_correction,training pair,,fold,1,4,0.3571428571428572
+D5/P3,log_correction,training pair,,fold,2,3,0.2142857142857143
+D5/P3,log_correction,training pair,,fold,2,4,-0.09523809523809526
+D5/P3,log_correction,training pair,,fold,3,4,0.3571428571428572
+D5/P4,forecast,mean,1.0,seed,123,2026,0.9285714285714287
+D5/P4,forecast,mean,1.0,seed,123,27182,0.880952380952381
+D5/P4,forecast,mean,1.0,seed,123,31415,0.7857142857142858
+D5/P4,forecast,mean,1.0,seed,123,42,0.880952380952381
+D5/P4,forecast,mean,1.0,seed,2026,27182,0.9523809523809524
+D5/P4,forecast,mean,1.0,seed,2026,31415,0.8095238095238096
+D5/P4,forecast,mean,1.0,seed,2026,42,0.9523809523809524
+D5/P4,forecast,mean,1.0,seed,27182,31415,0.6428571428571429
+D5/P4,forecast,mean,1.0,seed,27182,42,1.0
+D5/P4,forecast,mean,1.0,seed,31415,42,0.6428571428571429
+D5/P4,forecast,training pair,1.0,seed,123,2026,0.9761904761904763
+D5/P4,forecast,training pair,1.0,seed,123,27182,0.8333333333333335
+D5/P4,forecast,training pair,1.0,seed,123,31415,0.8571428571428572
+D5/P4,forecast,training pair,1.0,seed,123,42,0.880952380952381
+D5/P4,forecast,training pair,1.0,seed,2026,27182,0.880952380952381
+D5/P4,forecast,training pair,1.0,seed,2026,31415,0.7857142857142858
+D5/P4,forecast,training pair,1.0,seed,2026,42,0.9047619047619048
+D5/P4,forecast,training pair,1.0,seed,27182,31415,0.5476190476190477
+D5/P4,forecast,training pair,1.0,seed,27182,42,0.9761904761904763
+D5/P4,forecast,training pair,1.0,seed,31415,42,0.5952380952380953
+D5/P4,forecast,,1.0,reference,mean,training pair,0.8333333333333335
+D5/P4,log_correction,mean,1.0,seed,123,2026,0.9285714285714287
+D5/P4,log_correction,mean,1.0,seed,123,27182,0.8333333333333335
+D5/P4,log_correction,mean,1.0,seed,123,31415,0.8095238095238096
+D5/P4,log_correction,mean,1.0,seed,123,42,0.8333333333333335
+D5/P4,log_correction,mean,1.0,seed,2026,27182,0.9285714285714287
+D5/P4,log_correction,mean,1.0,seed,2026,31415,0.6904761904761906
+D5/P4,log_correction,mean,1.0,seed,2026,42,0.9285714285714287
+D5/P4,log_correction,mean,1.0,seed,27182,31415,0.5952380952380953
+D5/P4,log_correction,mean,1.0,seed,27182,42,1.0
+D5/P4,log_correction,mean,1.0,seed,31415,42,0.5952380952380953
+D5/P4,log_correction,training pair,1.0,seed,123,2026,0.880952380952381
+D5/P4,log_correction,training pair,1.0,seed,123,27182,0.7142857142857144
+D5/P4,log_correction,training pair,1.0,seed,123,31415,1.0
+D5/P4,log_correction,training pair,1.0,seed,123,42,0.9047619047619048
+D5/P4,log_correction,training pair,1.0,seed,2026,27182,0.9285714285714287
+D5/P4,log_correction,training pair,1.0,seed,2026,31415,0.880952380952381
+D5/P4,log_correction,training pair,1.0,seed,2026,42,0.9761904761904763
+D5/P4,log_correction,training pair,1.0,seed,27182,31415,0.7142857142857144
+D5/P4,log_correction,training pair,1.0,seed,27182,42,0.9047619047619048
+D5/P4,log_correction,training pair,1.0,seed,31415,42,0.9047619047619048
+D5/P4,log_correction,,1.0,reference,mean,training pair,0.7142857142857144
+D5/P4,forecast,mean,2.0,seed,123,2026,0.8571428571428572
+D5/P4,forecast,mean,2.0,seed,123,27182,0.4285714285714286
+D5/P4,forecast,mean,2.0,seed,123,31415,0.6190476190476191
+D5/P4,forecast,mean,2.0,seed,123,42,0.8333333333333335
+D5/P4,forecast,mean,2.0,seed,2026,27182,0.5714285714285715
+D5/P4,forecast,mean,2.0,seed,2026,31415,0.30952380952380953
+D5/P4,forecast,mean,2.0,seed,2026,42,0.9285714285714287
+D5/P4,forecast,mean,2.0,seed,27182,31415,0.14285714285714288
+D5/P4,forecast,mean,2.0,seed,27182,42,0.28571428571428575
+D5/P4,forecast,mean,2.0,seed,31415,42,0.38095238095238104
+D5/P4,forecast,training pair,2.0,seed,123,2026,0.8571428571428572
+D5/P4,forecast,training pair,2.0,seed,123,27182,0.9285714285714287
+D5/P4,forecast,training pair,2.0,seed,123,31415,0.3571428571428572
+D5/P4,forecast,training pair,2.0,seed,123,42,0.7619047619047621
+D5/P4,forecast,training pair,2.0,seed,2026,27182,0.9285714285714287
+D5/P4,forecast,training pair,2.0,seed,2026,31415,0.1666666666666667
+D5/P4,forecast,training pair,2.0,seed,2026,42,0.8333333333333335
+D5/P4,forecast,training pair,2.0,seed,27182,31415,0.19047619047619052
+D5/P4,forecast,training pair,2.0,seed,27182,42,0.7619047619047621
+D5/P4,forecast,training pair,2.0,seed,31415,42,0.3333333333333334
+D5/P4,forecast,,2.0,reference,mean,training pair,0.9523809523809524
+D5/P4,log_correction,mean,2.0,seed,123,2026,0.8571428571428572
+D5/P4,log_correction,mean,2.0,seed,123,27182,0.523809523809524
+D5/P4,log_correction,mean,2.0,seed,123,31415,-0.11904761904761905
+D5/P4,log_correction,mean,2.0,seed,123,42,0.6666666666666669
+D5/P4,log_correction,mean,2.0,seed,2026,27182,0.6904761904761906
+D5/P4,log_correction,mean,2.0,seed,2026,31415,-0.4047619047619048
+D5/P4,log_correction,mean,2.0,seed,2026,42,0.6666666666666669
+D5/P4,log_correction,mean,2.0,seed,27182,31415,-0.3333333333333334
+D5/P4,log_correction,mean,2.0,seed,27182,42,0.11904761904761905
+D5/P4,log_correction,mean,2.0,seed,31415,42,0.11904761904761905
+D5/P4,log_correction,training pair,2.0,seed,123,2026,1.0
+D5/P4,log_correction,training pair,2.0,seed,123,27182,0.9047619047619048
+D5/P4,log_correction,training pair,2.0,seed,123,31415,-0.2380952380952381
+D5/P4,log_correction,training pair,2.0,seed,123,42,0.5952380952380953
+D5/P4,log_correction,training pair,2.0,seed,2026,27182,0.9047619047619048
+D5/P4,log_correction,training pair,2.0,seed,2026,31415,-0.2380952380952381
+D5/P4,log_correction,training pair,2.0,seed,2026,42,0.5952380952380953
+D5/P4,log_correction,training pair,2.0,seed,27182,31415,-0.023809523809523815
+D5/P4,log_correction,training pair,2.0,seed,27182,42,0.6190476190476191
+D5/P4,log_correction,training pair,2.0,seed,31415,42,-0.19047619047619052
+D5/P4,log_correction,,2.0,reference,mean,training pair,0.9047619047619048
+D5/P4,forecast,mean,3.0,seed,123,2026,0.7857142857142858
+D5/P4,forecast,mean,3.0,seed,123,27182,0.8333333333333335
+D5/P4,forecast,mean,3.0,seed,123,31415,0.7380952380952381
+D5/P4,forecast,mean,3.0,seed,123,42,0.880952380952381
+D5/P4,forecast,mean,3.0,seed,2026,27182,0.4761904761904762
+D5/P4,forecast,mean,3.0,seed,2026,31415,0.9523809523809524
+D5/P4,forecast,mean,3.0,seed,2026,42,0.9523809523809524
+D5/P4,forecast,mean,3.0,seed,27182,31415,0.4761904761904762
+D5/P4,forecast,mean,3.0,seed,27182,42,0.6190476190476191
+D5/P4,forecast,mean,3.0,seed,31415,42,0.9285714285714287
+D5/P4,forecast,training pair,3.0,seed,123,2026,0.7857142857142858
+D5/P4,forecast,training pair,3.0,seed,123,27182,0.4761904761904762
+D5/P4,forecast,training pair,3.0,seed,123,31415,0.5714285714285715
+D5/P4,forecast,training pair,3.0,seed,123,42,0.7380952380952381
+D5/P4,forecast,training pair,3.0,seed,2026,27182,0.3571428571428572
+D5/P4,forecast,training pair,3.0,seed,2026,31415,0.880952380952381
+D5/P4,forecast,training pair,3.0,seed,2026,42,0.9523809523809524
+D5/P4,forecast,training pair,3.0,seed,27182,31415,0.4047619047619048
+D5/P4,forecast,training pair,3.0,seed,27182,42,0.5000000000000001
+D5/P4,forecast,training pair,3.0,seed,31415,42,0.9047619047619048
+D5/P4,forecast,,3.0,reference,mean,training pair,0.880952380952381
+D5/P4,log_correction,mean,3.0,seed,123,2026,0.38095238095238104
+D5/P4,log_correction,mean,3.0,seed,123,27182,0.8095238095238096
+D5/P4,log_correction,mean,3.0,seed,123,31415,0.11904761904761905
+D5/P4,log_correction,mean,3.0,seed,123,42,0.6428571428571429
+D5/P4,log_correction,mean,3.0,seed,2026,27182,-0.07142857142857144
+D5/P4,log_correction,mean,3.0,seed,2026,31415,0.7142857142857144
+D5/P4,log_correction,mean,3.0,seed,2026,42,0.7380952380952381
+D5/P4,log_correction,mean,3.0,seed,27182,31415,-0.2380952380952381
+D5/P4,log_correction,mean,3.0,seed,27182,42,0.2142857142857143
+D5/P4,log_correction,mean,3.0,seed,31415,42,0.5714285714285715
+D5/P4,log_correction,training pair,3.0,seed,123,2026,0.3571428571428572
+D5/P4,log_correction,training pair,3.0,seed,123,27182,0.38095238095238104
+D5/P4,log_correction,training pair,3.0,seed,123,31415,-0.5952380952380953
+D5/P4,log_correction,training pair,3.0,seed,123,42,0.4047619047619048
+D5/P4,log_correction,training pair,3.0,seed,2026,27182,-0.11904761904761905
+D5/P4,log_correction,training pair,3.0,seed,2026,31415,0.261904761904762
+D5/P4,log_correction,training pair,3.0,seed,2026,42,0.8095238095238096
+D5/P4,log_correction,training pair,3.0,seed,27182,31415,-0.28571428571428575
+D5/P4,log_correction,training pair,3.0,seed,27182,42,0.3333333333333334
+D5/P4,log_correction,training pair,3.0,seed,31415,42,0.3333333333333334
+D5/P4,log_correction,,3.0,reference,mean,training pair,0.7142857142857144
+D5/P4,forecast,mean,4.0,seed,123,2026,0.9047619047619048
+D5/P4,forecast,mean,4.0,seed,123,27182,0.6190476190476191
+D5/P4,forecast,mean,4.0,seed,123,31415,0.7619047619047621
+D5/P4,forecast,mean,4.0,seed,123,42,0.8571428571428572
+D5/P4,forecast,mean,4.0,seed,2026,27182,0.4285714285714286
+D5/P4,forecast,mean,4.0,seed,2026,31415,0.9047619047619048
+D5/P4,forecast,mean,4.0,seed,2026,42,0.7619047619047621
+D5/P4,forecast,mean,4.0,seed,27182,31415,0.28571428571428575
+D5/P4,forecast,mean,4.0,seed,27182,42,0.5952380952380953
+D5/P4,forecast,mean,4.0,seed,31415,42,0.8095238095238096
+D5/P4,forecast,training pair,4.0,seed,123,2026,0.9523809523809524
+D5/P4,forecast,training pair,4.0,seed,123,27182,0.4047619047619048
+D5/P4,forecast,training pair,4.0,seed,123,31415,0.9285714285714287
+D5/P4,forecast,training pair,4.0,seed,123,42,0.880952380952381
+D5/P4,forecast,training pair,4.0,seed,2026,27182,0.5476190476190477
+D5/P4,forecast,training pair,4.0,seed,2026,31415,0.880952380952381
+D5/P4,forecast,training pair,4.0,seed,2026,42,0.9285714285714287
+D5/P4,forecast,training pair,4.0,seed,27182,31415,0.2380952380952381
+D5/P4,forecast,training pair,4.0,seed,27182,42,0.5714285714285715
+D5/P4,forecast,training pair,4.0,seed,31415,42,0.8571428571428572
+D5/P4,forecast,,4.0,reference,mean,training pair,0.8095238095238096
+D5/P4,log_correction,mean,4.0,seed,123,2026,0.5476190476190477
+D5/P4,log_correction,mean,4.0,seed,123,27182,0.14285714285714288
+D5/P4,log_correction,mean,4.0,seed,123,31415,0.7142857142857144
+D5/P4,log_correction,mean,4.0,seed,123,42,0.9047619047619048
+D5/P4,log_correction,mean,4.0,seed,2026,27182,0.5000000000000001
+D5/P4,log_correction,mean,4.0,seed,2026,31415,0.6904761904761906
+D5/P4,log_correction,mean,4.0,seed,2026,42,0.5952380952380953
+D5/P4,log_correction,mean,4.0,seed,27182,31415,-0.09523809523809526
+D5/P4,log_correction,mean,4.0,seed,27182,42,0.28571428571428575
+D5/P4,log_correction,mean,4.0,seed,31415,42,0.6666666666666669
+D5/P4,log_correction,training pair,4.0,seed,123,2026,0.8095238095238096
+D5/P4,log_correction,training pair,4.0,seed,123,27182,0.14285714285714288
+D5/P4,log_correction,training pair,4.0,seed,123,31415,0.8333333333333335
+D5/P4,log_correction,training pair,4.0,seed,123,42,0.6904761904761906
+D5/P4,log_correction,training pair,4.0,seed,2026,27182,0.6666666666666669
+D5/P4,log_correction,training pair,4.0,seed,2026,31415,0.4285714285714286
+D5/P4,log_correction,training pair,4.0,seed,2026,42,0.8095238095238096
+D5/P4,log_correction,training pair,4.0,seed,27182,31415,-0.261904761904762
+D5/P4,log_correction,training pair,4.0,seed,27182,42,0.5000000000000001
+D5/P4,log_correction,training pair,4.0,seed,31415,42,0.5714285714285715
+D5/P4,log_correction,,4.0,reference,mean,training pair,0.6904761904761906
+D5/P4,forecast,mean,,fold,1,2,0.4285714285714286
+D5/P4,forecast,mean,,fold,1,3,0.6666666666666669
+D5/P4,forecast,mean,,fold,1,4,0.7857142857142858
+D5/P4,forecast,mean,,fold,2,3,0.4047619047619048
+D5/P4,forecast,mean,,fold,2,4,0.8095238095238096
+D5/P4,forecast,mean,,fold,3,4,0.7857142857142858
+D5/P4,forecast,training pair,,fold,1,2,-0.023809523809523815
+D5/P4,forecast,training pair,,fold,1,3,0.261904761904762
+D5/P4,forecast,training pair,,fold,1,4,0.4285714285714286
+D5/P4,forecast,training pair,,fold,2,3,0.5952380952380953
+D5/P4,forecast,training pair,,fold,2,4,0.4761904761904762
+D5/P4,forecast,training pair,,fold,3,4,0.8333333333333335
+D5/P4,log_correction,mean,,fold,1,2,0.0
+D5/P4,log_correction,mean,,fold,1,3,0.5476190476190477
+D5/P4,log_correction,mean,,fold,1,4,0.7380952380952381
+D5/P4,log_correction,mean,,fold,2,3,0.14285714285714288
+D5/P4,log_correction,mean,,fold,2,4,0.2142857142857143
+D5/P4,log_correction,mean,,fold,3,4,0.6666666666666669
+D5/P4,log_correction,training pair,,fold,1,2,0.023809523809523815
+D5/P4,log_correction,training pair,,fold,1,3,0.28571428571428575
+D5/P4,log_correction,training pair,,fold,1,4,0.261904761904762
+D5/P4,log_correction,training pair,,fold,2,3,0.2380952380952381
+D5/P4,log_correction,training pair,,fold,2,4,0.09523809523809526
+D5/P4,log_correction,training pair,,fold,3,4,0.28571428571428575
+D5/P5,forecast,mean,1.0,seed,123,2026,0.8095238095238096
+D5/P5,forecast,mean,1.0,seed,123,27182,0.6190476190476191
+D5/P5,forecast,mean,1.0,seed,123,31415,0.8571428571428572
+D5/P5,forecast,mean,1.0,seed,123,42,0.6904761904761906
+D5/P5,forecast,mean,1.0,seed,2026,27182,0.9047619047619048
+D5/P5,forecast,mean,1.0,seed,2026,31415,0.6428571428571429
+D5/P5,forecast,mean,1.0,seed,2026,42,0.9285714285714287
+D5/P5,forecast,mean,1.0,seed,27182,31415,0.5714285714285715
+D5/P5,forecast,mean,1.0,seed,27182,42,0.9761904761904763
+D5/P5,forecast,mean,1.0,seed,31415,42,0.6190476190476191
+D5/P5,forecast,training pair,1.0,seed,123,2026,0.7380952380952381
+D5/P5,forecast,training pair,1.0,seed,123,27182,0.5952380952380953
+D5/P5,forecast,training pair,1.0,seed,123,31415,0.9761904761904763
+D5/P5,forecast,training pair,1.0,seed,123,42,0.5952380952380953
+D5/P5,forecast,training pair,1.0,seed,2026,27182,0.7857142857142858
+D5/P5,forecast,training pair,1.0,seed,2026,31415,0.8095238095238096
+D5/P5,forecast,training pair,1.0,seed,2026,42,0.8571428571428572
+D5/P5,forecast,training pair,1.0,seed,27182,31415,0.6666666666666669
+D5/P5,forecast,training pair,1.0,seed,27182,42,0.9285714285714287
+D5/P5,forecast,training pair,1.0,seed,31415,42,0.6428571428571429
+D5/P5,forecast,,1.0,reference,mean,training pair,0.6428571428571429
+D5/P5,forecast,mean,2.0,seed,123,2026,0.3333333333333334
+D5/P5,forecast,mean,2.0,seed,123,27182,0.30952380952380953
+D5/P5,forecast,mean,2.0,seed,123,31415,0.1666666666666667
+D5/P5,forecast,mean,2.0,seed,123,42,0.38095238095238104
+D5/P5,forecast,mean,2.0,seed,2026,27182,0.7142857142857144
+D5/P5,forecast,mean,2.0,seed,2026,31415,0.8095238095238096
+D5/P5,forecast,mean,2.0,seed,2026,42,0.8095238095238096
+D5/P5,forecast,mean,2.0,seed,27182,31415,0.4761904761904762
+D5/P5,forecast,mean,2.0,seed,27182,42,0.9285714285714287
+D5/P5,forecast,mean,2.0,seed,31415,42,0.5952380952380953
+D5/P5,forecast,training pair,2.0,seed,123,2026,0.4761904761904762
+D5/P5,forecast,training pair,2.0,seed,123,27182,0.523809523809524
+D5/P5,forecast,training pair,2.0,seed,123,31415,0.4523809523809524
+D5/P5,forecast,training pair,2.0,seed,123,42,0.38095238095238104
+D5/P5,forecast,training pair,2.0,seed,2026,27182,0.7857142857142858
+D5/P5,forecast,training pair,2.0,seed,2026,31415,0.8095238095238096
+D5/P5,forecast,training pair,2.0,seed,2026,42,0.880952380952381
+D5/P5,forecast,training pair,2.0,seed,27182,31415,0.7857142857142858
+D5/P5,forecast,training pair,2.0,seed,27182,42,0.9047619047619048
+D5/P5,forecast,training pair,2.0,seed,31415,42,0.7380952380952381
+D5/P5,forecast,,2.0,reference,mean,training pair,0.9761904761904763
+D5/P5,forecast,mean,3.0,seed,123,2026,0.7380952380952381
+D5/P5,forecast,mean,3.0,seed,123,27182,0.261904761904762
+D5/P5,forecast,mean,3.0,seed,123,31415,0.8571428571428572
+D5/P5,forecast,mean,3.0,seed,123,42,0.6190476190476191
+D5/P5,forecast,mean,3.0,seed,2026,27182,0.5476190476190477
+D5/P5,forecast,mean,3.0,seed,2026,31415,0.6666666666666669
+D5/P5,forecast,mean,3.0,seed,2026,42,0.7857142857142858
+D5/P5,forecast,mean,3.0,seed,27182,31415,0.3571428571428572
+D5/P5,forecast,mean,3.0,seed,27182,42,0.523809523809524
+D5/P5,forecast,mean,3.0,seed,31415,42,0.7142857142857144
+D5/P5,forecast,training pair,3.0,seed,123,2026,0.7142857142857144
+D5/P5,forecast,training pair,3.0,seed,123,27182,0.7142857142857144
+D5/P5,forecast,training pair,3.0,seed,123,31415,0.6190476190476191
+D5/P5,forecast,training pair,3.0,seed,123,42,0.5952380952380953
+D5/P5,forecast,training pair,3.0,seed,2026,27182,0.7142857142857144
+D5/P5,forecast,training pair,3.0,seed,2026,31415,0.6190476190476191
+D5/P5,forecast,training pair,3.0,seed,2026,42,0.5952380952380953
+D5/P5,forecast,training pair,3.0,seed,27182,31415,0.2380952380952381
+D5/P5,forecast,training pair,3.0,seed,27182,42,0.5476190476190477
+D5/P5,forecast,training pair,3.0,seed,31415,42,0.6904761904761906
+D5/P5,forecast,,3.0,reference,mean,training pair,0.7857142857142858
+D5/P5,forecast,mean,4.0,seed,123,2026,0.6666666666666669
+D5/P5,forecast,mean,4.0,seed,123,27182,0.7619047619047621
+D5/P5,forecast,mean,4.0,seed,123,31415,0.5714285714285715
+D5/P5,forecast,mean,4.0,seed,123,42,0.7380952380952381
+D5/P5,forecast,mean,4.0,seed,2026,27182,0.7142857142857144
+D5/P5,forecast,mean,4.0,seed,2026,31415,0.9523809523809524
+D5/P5,forecast,mean,4.0,seed,2026,42,0.7857142857142858
+D5/P5,forecast,mean,4.0,seed,27182,31415,0.7142857142857144
+D5/P5,forecast,mean,4.0,seed,27182,42,0.9047619047619048
+D5/P5,forecast,mean,4.0,seed,31415,42,0.8095238095238096
+D5/P5,forecast,training pair,4.0,seed,123,2026,0.5714285714285715
+D5/P5,forecast,training pair,4.0,seed,123,27182,0.7380952380952381
+D5/P5,forecast,training pair,4.0,seed,123,31415,0.5952380952380953
+D5/P5,forecast,training pair,4.0,seed,123,42,0.6190476190476191
+D5/P5,forecast,training pair,4.0,seed,2026,27182,0.8095238095238096
+D5/P5,forecast,training pair,4.0,seed,2026,31415,0.9523809523809524
+D5/P5,forecast,training pair,4.0,seed,2026,42,0.880952380952381
+D5/P5,forecast,training pair,4.0,seed,27182,31415,0.6666666666666669
+D5/P5,forecast,training pair,4.0,seed,27182,42,0.9285714285714287
+D5/P5,forecast,training pair,4.0,seed,31415,42,0.7857142857142858
+D5/P5,forecast,,4.0,reference,mean,training pair,0.880952380952381
+D5/P5,forecast,mean,,fold,1,2,0.3333333333333334
+D5/P5,forecast,mean,,fold,1,3,0.19047619047619052
+D5/P5,forecast,mean,,fold,1,4,0.5952380952380953
+D5/P5,forecast,mean,,fold,2,3,0.261904761904762
+D5/P5,forecast,mean,,fold,2,4,0.8333333333333335
+D5/P5,forecast,mean,,fold,3,4,0.5476190476190477
+D5/P5,forecast,training pair,,fold,1,2,0.14285714285714288
+D5/P5,forecast,training pair,,fold,1,3,0.19047619047619052
+D5/P5,forecast,training pair,,fold,1,4,0.4047619047619048
+D5/P5,forecast,training pair,,fold,2,3,-0.023809523809523815
+D5/P5,forecast,training pair,,fold,2,4,0.8095238095238096
+D5/P5,forecast,training pair,,fold,3,4,0.30952380952380953
+XGB/X10,forecast,native,,fold,1,2,0.47744440680827527
+XGB/X10,forecast,native,,fold,1,3,0.42735335845693445
+XGB/X10,forecast,native,,fold,1,4,0.58349302268724
+XGB/X10,forecast,native,,fold,2,3,0.6243478260869564
+XGB/X10,forecast,native,,fold,2,4,0.6252173913043478
+XGB/X10,forecast,native,,fold,3,4,0.477391304347826
+XGB/X2,forecast,native,,fold,1,2,0.8391608391608393
+XGB/X2,forecast,native,,fold,1,3,0.9580419580419581
+XGB/X2,forecast,native,,fold,1,4,0.43356643356643365
+XGB/X2,forecast,native,,fold,2,3,0.8881118881118882
+XGB/X2,forecast,native,,fold,2,4,0.6503496503496504
+XGB/X2,forecast,native,,fold,3,4,0.4825174825174825
+XGB/X3,forecast,native,,fold,1,2,0.8060606060606059
+XGB/X3,forecast,native,,fold,1,3,0.8909090909090909
+XGB/X3,forecast,native,,fold,1,4,0.7575757575757575
+XGB/X3,forecast,native,,fold,2,3,0.8787878787878788
+XGB/X3,forecast,native,,fold,2,4,0.9272727272727272
+XGB/X3,forecast,native,,fold,3,4,0.9151515151515152
+XGB/X4,forecast,native,,fold,1,2,0.6235294117647059
+XGB/X4,forecast,native,,fold,1,3,0.3323529411764706
+XGB/X4,forecast,native,,fold,1,4,0.7740988114824171
+XGB/X4,forecast,native,,fold,2,3,0.5411764705882353
+XGB/X4,forecast,native,,fold,2,4,0.5224431142134185
+XGB/X4,forecast,native,,fold,3,4,0.32818257597068257
+XGB/X5,forecast,native,,fold,1,2,0.8041958041958043
+XGB/X5,forecast,native,,fold,1,3,0.5594405594405596
+XGB/X5,forecast,native,,fold,1,4,0.8441343943477073
+XGB/X5,forecast,native,,fold,2,3,0.6013986013986015
+XGB/X5,forecast,native,,fold,2,4,0.6374790861878952
+XGB/X5,forecast,native,,fold,3,4,0.3817869252443988
+XGB/X6,forecast,native,,fold,1,2,0.7412587412587414
+XGB/X6,forecast,native,,fold,1,3,0.9020979020979022
+XGB/X6,forecast,native,,fold,1,4,0.2867132867132868
+XGB/X6,forecast,native,,fold,2,3,0.8321678321678322
+XGB/X6,forecast,native,,fold,2,4,0.6713286713286714
+XGB/X6,forecast,native,,fold,3,4,0.5244755244755246
+XGB/X7,forecast,native,,fold,1,2,0.7333333333333332
+XGB/X7,forecast,native,,fold,1,3,0.7333333333333332
+XGB/X7,forecast,native,,fold,1,4,0.7212121212121211
+XGB/X7,forecast,native,,fold,2,3,0.7818181818181817
+XGB/X7,forecast,native,,fold,2,4,0.8787878787878788
+XGB/X7,forecast,native,,fold,3,4,0.5757575757575757
+XGB/X8,forecast,native,,fold,1,2,0.7626373626373627
+XGB/X8,forecast,native,,fold,1,3,0.4813186813186813
+XGB/X8,forecast,native,,fold,1,4,0.7054945054945055
+XGB/X8,forecast,native,,fold,2,3,0.44175824175824174
+XGB/X8,forecast,native,,fold,2,4,0.5076923076923077
+XGB/X8,forecast,native,,fold,3,4,0.46373626373626364
+XGB/X9,forecast,native,,fold,1,2,0.611764705882353
+XGB/X9,forecast,native,,fold,1,3,0.6147058823529412
+XGB/X9,forecast,native,,fold,1,4,0.7235294117647059
+XGB/X9,forecast,native,,fold,2,3,0.5323529411764706
+XGB/X9,forecast,native,,fold,2,4,0.5294117647058824
+XGB/X9,forecast,native,,fold,3,4,0.42352941176470593

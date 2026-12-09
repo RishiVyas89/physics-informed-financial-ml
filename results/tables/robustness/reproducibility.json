@@ -1,0 +1,111 @@
+{
+  "phase": "D6-C descriptive robustness",
+  "parent_and_verified_live_main": "fb1c48188e0e8d1056f93f70d9317404921ab114",
+  "protocol_sha256": "5f75b2832cb16d285702f08ea2b63b8532823c4b604c8a2fdc810f11389320ed",
+  "approved_development_sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+  "dataset_dimensions": [
+    2990,
+    28
+  ],
+  "latest_eligible_development_scoring_origin": "2023-03-21",
+  "reconstructable_targets": 2985,
+  "final_targets_requiring_returns_outside_snapshot": 5,
+  "scored_archived_models": 71,
+  "scoring_origins": 1008,
+  "origins_per_fold": [
+    252,
+    252,
+    252,
+    252
+  ],
+  "retrospective_extreme_origins": 140,
+  "target_matches": "Bitwise on all 90 archive/alias checks",
+  "d6a_manifest_sha256": "d489ad31cc38023dcec00ab13c3b7b9d1cbeb30515a6dcc9fa5498abc6cddec1",
+  "d6b_inventory_sha256": "d0672a91502fa36bc457c36819fe61cc071b069d74338d581cd21ca9e05ea40f",
+  "d5_inventory_sha256": "9ac3efeeea2bc9687ed3b7c4010243681b9b9c92cbeee0fcc54bd9ab4824efce",
+  "dependency_lock_sha256": "d78c448072393246ef6558d2709f00838743cb713870083993f175e971811efa",
+  "verified_environment_receipt_sha256": {
+    "results/tables/deep_learning/d0_manifest.json": "7d737f90dc53d8492d62f582ca03ab1ebdf63221e5ee900401605e7e3ecf619a",
+    "results/tables/deep_learning/original_environment.json": "5a399f01240406d6fd78d52a9456b2ee405f4395f07f6d9d42baddee87bff245"
+  },
+  "python": "3.14.6",
+  "core_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "torch": "2.15.0+cpu",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2"
+  },
+  "execution_order": [
+    "python/deep_learning/robustness_d6c.py",
+    "python/deep_learning/review_d6c.py",
+    "python/deep_learning/report_d6c.py",
+    "python/deep_learning/verify_d6c.py"
+  ],
+  "new_randomness": "None. The bounded IG review reused serialized fitted seeds and references.",
+  "bounded_ig_review": [
+    "13 flagged cases",
+    "4096 finest midpoint steps",
+    "no fresh financial fits"
+  ],
+  "resource_measurement_first_successful_runs": {
+    "robustness_wall_s": 12.249,
+    "robustness_process_cpu_s": 8.344,
+    "robustness_peak_process_MiB": 337.37,
+    "targeted_review_wall_s": 17.252,
+    "targeted_review_process_cpu_s": 15.703,
+    "targeted_review_peak_process_MiB": 428.27
+  },
+  "operational_allowance_s": 3600,
+  "privacy": "Keep the 15 forecast archive receipts, dated failure records, development snapshot, fitted artifacts, environment directories and local inventories private.",
+  "untouched_local_preservation_count": 9,
+  "sha256": {
+    "docs/d6c_methodology.md": "228a870c99ef2edbe6cb90217884d3d54bbb860f44da2e4fdf7eab4b1e043506",
+    "python/deep_learning/d6c_protocol.json": "5f75b2832cb16d285702f08ea2b63b8532823c4b604c8a2fdc810f11389320ed",
+    "python/deep_learning/report_d6c.py": "bf1cc1c475d7b13006164d86fc245d6fa261294a794366e5364c7a8bbe3de728",
+    "python/deep_learning/review_d6c.py": "22fe98117be006126d827f44cb3790558c0c82adb16a4f0c1bc962aa4c2b5ee1",
+    "python/deep_learning/robustness_d6c.py": "506bc53370f5a0a9bcb01f383dfb6013067467137b65bba94b3b1b568d0b960c",
+    "python/deep_learning/verify_d6c.py": "09a4380ca88106103e145e7dc426f754358f99a55431128c88048acfab0fbdc4",
+    "results/figures/robustness/attribution_and_forecasting.pdf": "ee71876e2f7ec1d7769e7e16a81ddbf9f5dba030616a95eb2b10868ac18a728f",
+    "results/figures/robustness/bias_and_calibration.pdf": "daf7eb08af57bf0b3d78ad912dd3e401cbb562ae59e2486ea3eead3fbad0efaa",
+    "results/figures/robustness/complexity_and_workload.pdf": "c9f406a977b242ef59f9b7ee1a128d21c54d7e2bbdf98f21d3e6324796df2ddf",
+    "results/figures/robustness/d4_floor_failure.pdf": "e958a77fad62a7cd853f73637a786c6319ba4930a528e37d43a309b68fc61e0f",
+    "results/figures/robustness/error_concentration.pdf": "0b0ef974e6adfc1f83782804d7d2f555d436197b4e25fa910a49d01983367433",
+    "results/figures/robustness/fold_stability.pdf": "a89365ea01a758e9ab46614d74132b6df9a3cb33d7110226d7df18582327c367",
+    "results/figures/robustness/loss_tradeoffs.pdf": "c022d772243687184e0c1f40f9cb47f0dda3e696390f4d13c6e6181419f58b40",
+    "results/figures/robustness/regime_and_extreme.pdf": "99867b50fe6ba055694addca3f52fd041e6c37641345885d32495e824ec0e7d9",
+    "results/tables/robustness/alignment.csv": "1a70e3fea5517d0e7e2ec729276b9f7996c2ebf6d2364d74415bcc2f188654ae",
+    "results/tables/robustness/attribution_fold_context.csv": "bbcce09d62bc2ee1922655e94948e43af30c0f8156e34eff804375aa037f3ab6",
+    "results/tables/robustness/attribution_stability.csv": "a50f3bb272b238f499157f7b9b54a57ee3bf4644bce5f8e05fea0b4ffe9f4560",
+    "results/tables/robustness/bias.csv": "3384d59fab3c7f9872fa4aff36210f32d2878469d96c738b871fcb75e188543e",
+    "results/tables/robustness/calibration.csv": "3fac47a385e4335958e2e84b4a9fca049ea866cb25f0a455d35d395caf0d3cfe",
+    "results/tables/robustness/complexity.csv": "904572fab9e6629ec1c9ccde0f18216610568e6b541c8ba748d2852c76e537b5",
+    "results/tables/robustness/d6c_results.md": "9ec66eec1e677af7dbaae785f44cf8e8da15cd9c2e7e4c5facaa333d39406ffb",
+    "results/tables/robustness/error_concentration.csv": "06d3d15ced24be147b5fc0b24749e8ee698345e3f075567dabc5e426b6f4cadf",
+    "results/tables/robustness/failure_direction.csv": "76777dba23fa2451260b2c66eeb32cd1768f4c52e457320189fca1184e63c4b5",
+    "results/tables/robustness/floor_failure.csv": "f24edb2b77045de41d13e30e02d1f55f2c04a0ace27cd5e21f9b6f9549a20c38",
+    "results/tables/robustness/fold_stability.csv": "88f24bff73d8d74c5563ed5392d80b3a0f7c1cbbfba33a3a71d295ed1978a999",
+    "results/tables/robustness/folds.csv": "b8dff326ec46a33e3b341c87f7c72b701220652d78b319c061350cc6696aab0b",
+    "results/tables/robustness/ig_feature_impact.csv": "f3bed7667050868a3429d41b9e57337450d33d389fefcda97264c81812d32fe9",
+    "results/tables/robustness/ig_rank_impact.csv": "649e8887050e5206222b03b5e9cf6d6ab03fa7588065b549715b74a94e03156b",
+    "results/tables/robustness/ig_resolution.csv": "9797752ed85a7a8f95a0fc84c6d0ca86ec81c0d493751f156f642e960b64d657",
+    "results/tables/robustness/m10_resolution.csv": "2c511bae9e671feeeb3d42ff0ad773d65e17d98cac1b0aae222cd15caab846fc",
+    "results/tables/robustness/mapping.csv": "d5f400197b9260a3ef4307fcfbd0672f50d068743068c3464bff555fdb24d8d6",
+    "results/tables/robustness/protocol.sha256": "43d970e79a3b07b693992cb02ac754dfaa600b6acc6e984e904f8d14234fb85d",
+    "results/tables/robustness/regime_thresholds.csv": "7049cd552916e16478f7d446564d9afc70ef513bb40e305cccf642797c4cebdd",
+    "results/tables/robustness/regimes.csv": "17a41eef7af2de9b74d936c6e127dd42366e96fb4387d4d4f342c6dd8e0dbef3",
+    "results/tables/robustness/tradeoffs.csv": "fd086c9e4cb02d3672d5c3ebe1c2aaec221c638df9e7aa32b0fdb30d3074d06b",
+    "results/tables/robustness/workload.csv": "774f517189dd7c0d8557381435da838c1710a258ea26f6159eb4378225ea3ad9"
+  },
+  "isolated_regeneration": {
+    "csvs_byte_identical": 20,
+    "pdfs_byte_identical": 8,
+    "validation_wall_seconds": 85.636,
+    "validation_peak_parent_MiB": 361.93,
+    "child_runtime_receipts": [
+      "Analysis wall 11.490 s; CPU 7.625 s; peak 337.81 MiB",
+      "Targeted review wall 19.137 s; CPU 16.703 s; peak 429.62 MiB"
+    ],
+    "visual_review": "Rendered every PDF with Poppler and inspected revised figures again."
+  }
+}

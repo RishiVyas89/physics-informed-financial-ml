@@ -1,0 +1,35 @@
+{
+  "parent": "fb1c48188e0e8d1056f93f70d9317404921ab114",
+  "snapshot_sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+  "metric_tolerance": {
+    "rtol": 1e-10,
+    "atol": 2e-14
+  },
+  "target_alignment_atol": 5e-16,
+  "alias_forecast_atol": 2e-14,
+  "generator_sha256": "82da2fbffa95e3b356486dd7a55b6a8db3197e7fe6b4c2db3f410d7a97fff64b",
+  "aggregate_sha256": {
+    "tables/consolidated/bootstrap_evidence.csv": "8041ede4bcd172f2f56e50fe1225f534c0d6a4916f8bf49af477e92b54ffe5eb",
+    "tables/consolidated/computational_workload.csv": "774f517189dd7c0d8557381435da838c1710a258ea26f6159eb4378225ea3ad9",
+    "tables/consolidated/explainability_asset_inventory.csv": "7f0d495f38225835ef67e7480e2f2a95e9af26c6653b497018f1bb4fd54e7932",
+    "tables/consolidated/feature_dictionary.csv": "a9de0f65f747868bfc0dfc3d8a9c6b39136344e2de62cb890a6bbdb276486161",
+    "tables/consolidated/historical_holdout.csv": "4fd337b0f01a13975950aa5b53dde181f3293565870ded385714e00ae58495c9",
+    "tables/consolidated/master_scores.csv": "db4b2a5717d8b142314a4535dbcc390c70beb838b82fd78d304891c8ca605221",
+    "tables/consolidated/model_aliases.csv": "e23fea47f30d2461c36bbbf26f1d01dcd259052d5ea34842885946efe3b42730",
+    "tables/consolidated/model_leaderboards.csv": "bb2d829ef3cc43e75461af328682c865620bf7242cef5b1c50689adeb2f0d939",
+    "tables/consolidated/model_registry.csv": "ea6d9359f5be4ca450a0a063e835dffa64a4476ec237c325db82df428621d074",
+    "tables/consolidated/physics_augmentation_matrix.csv": "53bb7fb07aab39b6f63aa401f2d1ffd76ca7869863427e54055a6088776400a7",
+    "tables/consolidated/population_registry.csv": "21b4565ee161e4ebc2a6627c964d496945ab3e191514ea8325044c2a7247db0e",
+    "tables/consolidated/research_claims_matrix.csv": "d624dc21f4d75a6103d9286f44a7e0d2338d82941f8a7fa40f48e06978d0bef8",
+    "tables/consolidated/statistical_evidence.csv": "7c011c108819f10055cc7d8b01d59d13786fb626dfa46b9911b6300fc3787f95",
+    "tables/consolidated/synthetic_workload.csv": "f2f200f1b5816387d3bbd05c489972f89c0786480db4eaebb5a2de20fdb5398a",
+    "figures/consolidated/archived_evidence.pdf": "187ed973bda07e32595b7ceca789071ee7bf5e48e0528181302dedd3d8d04f75",
+    "figures/consolidated/augmentation_matrix.pdf": "7973bd76465353e1296e83c531d80d4eae332ceb7ad81a5f3a84721411695e97",
+    "figures/consolidated/d5_comparison.pdf": "42ab64d885b38bc162d89bd76d5b17223cace323293e81668d7a3b3201f83d1a",
+    "figures/consolidated/family_differences.pdf": "62c3fb4cc031c4ae08a855ede548a19122e2eb1ddc39bd8886ceb32faee397e1",
+    "figures/consolidated/neural_workload.pdf": "cd554a967f90028a6d7ec605c4117a68ca9771f26316088caf25a6208a2e90d0",
+    "figures/consolidated/representative_mae.pdf": "410376d366b368196e265bdc1d89ef2dd3359c176366a913947a9d5e26dd411b",
+    "figures/consolidated/representative_qlike.pdf": "bffcd5001c4410dfd33d5556ae913d052cea5f28a282195fc4437982de5df271",
+    "figures/consolidated/representative_rmse.pdf": "cd63ff2544e716e4e3bc5a69fb72a2f50b07a11a836a870cb7af40514034cb82"
+  }
+}

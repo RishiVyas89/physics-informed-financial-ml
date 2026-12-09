@@ -1,0 +1,17 @@
+{
+  "parent": "fb1c48188e0e8d1056f93f70d9317404921ab114",
+  "development_sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+  "d6b_inventory_sha256": "d0672a91502fa36bc457c36819fe61cc071b069d74338d581cd21ca9e05ea40f",
+  "panel": ["Ridge/E0 Conventional", "Ridge/E3 Absolute Physics", "Ridge/E5 All Physics", "XGB/tuned/X1", "XGB/tuned/X3", "D1/MLP", "D2/tuned/M10", "D3/LSTM", "D4/tuned/L1", "D4/tuned/L4", "D4/tuned/L5", "D5/P1", "D5/P2", "D5/P3", "D5/P4", "D5/P5"],
+  "floor_volatility": 0.000001,
+  "regimes": "Reuse D4 common outer training population after dropping the first 19 origins. RV22_past linear terciles, closed upper boundary for low and medium. Same masks for all models, as a unified descriptive comparison. D4 retrospective extremes use actual >= training target linear 95th percentile.",
+  "severe_underprediction": "Unaltered forecast < 0.5 * target",
+  "error_sign": "Unaltered forecast minus target",
+  "calibration": "Pooled per-model forecast deciles by ascending archived forecast, ties resolved by scoring order, split into equal counts with earlier bins receiving remainder.",
+  "tail": "Separately rank descending absolute error, squared error and variance QLIKE; earlier scoring origin wins ties; take ceiling of 1%, 5%, 10%. Cluster worst 5% within fold and consecutive session positions.",
+  "volatility_direction": "Observable change compares RV5_past to its value at prior trading session. Retrospective change compares target to RV5_past at the same origin. Keep flat separate.",
+  "mapping": "Use D6-A matched denominators and full canonical IDs. D5 focused comparisons P2 vs P1/P5 and P4 vs P3. Cross-phase D3 versus D4 conventional is descriptive only.",
+  "ig_review": "Re-evaluate first origin of exactly the 13 flagged batches at accepted, doubled, 2048 and 4096 midpoint steps. Recompute affected feature means and Spearman summaries with only those coordinates replaced. Flag materiality at any changed fold leader or absolute change >0.05 in a published median Spearman, or >5% of fold total attribution in a single mean-feature change. No change to D6-B.",
+  "budget_seconds": 3600,
+  "inference": "Descriptive only, no new tests or training."
+}

@@ -1,0 +1,25 @@
+model,artifact,folds,seeds,states,status,evidence
+XGB/X2,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X3,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X4,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X5,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X6,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X7,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X8,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X9,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+XGB/X10,native booster,4,1,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+D1/MLP,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D2/M3,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D2/M10,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D3/LSTM,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D4/L1,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D4/L4,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D4/L5,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D5/P1,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D5/P3,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D5/P4,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D5/P5,neural outer state,4,5,20,verified,"state digest, feature order and original-unit forecast reconstruction"
+D5/P2,NNLS solution,4,0,4,verified,"state digest, feature order and original-unit forecast reconstruction"
+D2/M1; D5/P0,D1/MLP,,,,alias,shared historical conventional MLP
+development Ridge,matched coefficient and scaling pairs,,,,unavailable,retained ablations only
+XGB conventional and fixed controls,fitted control boosters,,,,unavailable,no fresh attribution; no reconstruction by fitting

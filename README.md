@@ -65,3 +65,11 @@ On 1,008 matched development origins, tuned diffusion reduced pooled RMSE by 0.1
 ## Physics-guided multiscale forecasting
 
 Shrinking the neural correction toward a fitted multiscale baseline reduced pooled variance QLIKE by 3.01% against the unregularized hybrid, with Holm significance at all four HAC bandwidths. Pooled RMSE rose by 0.81%. The generically regularized positive MLP achieved lower pooled RMSE, MAE and QLIKE than the regularized hybrid. These development results establish a loss-specific benefit. [Physical interpretation and integration review](docs/d5_integration.md) · [Complete results](results/tables/deep_learning/d5_results.md)
+
+## Consolidated research evaluation
+
+D6 compares 71 archived configurations on 1,008 common development scoring origins. The numerical leaders differ by loss, and the synthesis connects those results to the physics ablations, fitted model explanations and forecasting failures. The original test period remains excluded from D6.
+
+[Model registry](results/tables/consolidated/model_registry.csv) · [Master forecasting scores](results/tables/consolidated/master_scores.csv) · [Evaluation populations](results/tables/consolidated/population_registry.csv) · [Statistical evidence](results/tables/consolidated/statistical_evidence.csv) · [Computational workload](results/tables/consolidated/computational_workload.csv)
+
+[Explainability](results/tables/attribution/d6b_results.md) · [Robustness and failure analysis](results/tables/robustness/d6c_results.md) · [Scientific synthesis](docs/d6d_scientific_synthesis.md) · [D6 reproducibility and integration](docs/d6_integration.md)

@@ -1,0 +1,40 @@
+source,label,policy,canonical,reason
+results/tables/diffusion_combined/diffusion_walk_forward_pooled.csv,E0 Conventional,tuned,Ridge/E0 Conventional,aligned predictions agree
+results/tables/diffusion_combined/diffusion_walk_forward_pooled.csv,E2 All PE,tuned,Ridge/E2 All PE,aligned predictions agree
+results/tables/diffusion_combined/diffusion_walk_forward_pooled.csv,E3 Absolute Physics,tuned,Ridge/E3 Absolute Physics,aligned predictions agree
+results/tables/pe_walk_forward_pooled.csv,E0 Conventional,tuned,Ridge/E0 Conventional,aligned predictions agree
+results/tables/pe_walk_forward_pooled.csv,E2 Absolute PE,tuned,Ridge/E2 Absolute PE,aligned predictions agree
+results/tables/pe_walk_forward_pooled.csv,E2 All PE,tuned,Ridge/E2 All PE,aligned predictions agree
+results/tables/pe_walk_forward_pooled.csv,E2 Signed PE,tuned,Ridge/E2 Signed PE,aligned predictions agree
+results/tables/xgboost/xgb_fixed_pooled.csv,X0 Conventional Fixed,fixed,XGB/fixed/X1,aligned predictions agree
+results/tables/xgboost/xgb_tuned_pooled.csv,X1 Conventional Tuned,tuned,XGB/tuned/X1,aligned predictions agree
+results/tables/xgboost/physics/matched_scores.csv,X1,matched comparison,XGB/tuned/X1,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R1,matched comparison,Ridge/E0 Conventional,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X2,matched comparison,XGB/tuned/X2,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R2,matched comparison,Ridge/E1 All Hurst,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X3,matched comparison,XGB/tuned/X3,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R3,matched comparison,Ridge/E1 Absolute Hurst,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X4,matched comparison,XGB/tuned/X4,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R4,matched comparison,Ridge/E2 All PE,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X5,matched comparison,XGB/tuned/X5,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R5,matched comparison,Ridge/E2 Absolute PE,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X6,matched comparison,XGB/tuned/X6,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R6,matched comparison,Ridge/E4 All Diffusion,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X7,matched comparison,XGB/tuned/X7,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R7,matched comparison,Ridge/E4 Raw Diffusion,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X8,matched comparison,XGB/tuned/X8,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R8,matched comparison,Ridge/E3 Absolute Physics,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X9,matched comparison,XGB/tuned/X9,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R9,matched comparison,Ridge/E5 Absolute + Raw,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,X10,matched comparison,XGB/tuned/X10,archived score copy
+results/tables/xgboost/physics/matched_scores.csv,R10,matched comparison,Ridge/E5 All Physics,archived score copy
+results/tables/deep_learning/d1_pooled_scores.csv,Ridge,tuned,Ridge/E0 Conventional,aligned predictions agree
+results/tables/deep_learning/d1_pooled_scores.csv,XGB fixed,tuned,XGB/fixed/X1,aligned predictions agree
+results/tables/deep_learning/d1_pooled_scores.csv,XGB tuned,tuned,XGB/tuned/X1,aligned predictions agree
+results/tables/deep_learning/d2_pooled_scores.csv,M1,tuned,D1/MLP,aligned predictions agree
+results/tables/deep_learning/d2_pooled_scores.csv,M1,controlled,D1/MLP,aligned predictions agree
+results/tables/deep_learning/d3_pooled.csv,Ridge,tuned,Ridge/E0 Conventional,aligned predictions agree
+results/tables/deep_learning/d3_pooled.csv,XGB fixed,tuned,XGB/fixed/X1,aligned predictions agree
+results/tables/deep_learning/d3_pooled.csv,XGB tuned,tuned,XGB/tuned/X1,aligned predictions agree
+results/tables/deep_learning/d3_pooled.csv,MLP,tuned,D1/MLP,aligned predictions agree
+results/tables/deep_learning/d5_scores.csv,P0,tuned,D1/MLP,aligned predictions agree
