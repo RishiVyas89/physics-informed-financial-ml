@@ -15,7 +15,6 @@ from __future__ import annotations
 
 import json
 import platform
-import subprocess
 import sys
 import warnings
 from pathlib import Path
@@ -91,25 +90,19 @@ def arch_reference_forecast(fit, r, t):
     return res.forecast(horizon=5, reindex=False).variance.to_numpy()[-1] / fm.UNIT ** 2
 
 
-def sklearn_fold_indices(n):
-    """TimeSeriesSplit and the inner split computed by scikit-learn in the ML environment (.venv).
-    Only integer indices cross the process boundary."""
-    code = ("import json,numpy as np\nfrom sklearn.model_selection import TimeSeriesSplit\n"
-            f"out=[]\nfor ti,si in TimeSeriesSplit(n_splits=4,test_size=252,gap=5).split(np.arange({n})):\n"
-            "    inner,val=ti[:-(252+5)],ti[-252:]\n"
-            "    out.append([int(ti[0]),int(ti[-1]),int(si[0]),int(si[-1]),int(inner[-1]),int(val[0]),int(val[-1])])\n"
-            "print(json.dumps(out))")
-    exe = ROOT / ".venv" / "Scripts" / "python.exe"
-    res = subprocess.run([str(exe), "-I", "-c", code], capture_output=True, text=True, timeout=300)
-    if res.returncode != 0:
-        raise RuntimeError(res.stderr)
-    return json.loads(res.stdout)
+def synthetic_matched_frame():
+    """Matched-sample frame in the shape load_matched_data returns (Date, session_position), built on the
+    structural layout verified in F0. The dates are synthetic placeholders (consecutive business days from
+    an arbitrary origin) that only give the audited folds() its ordering assertions; no real date is used."""
+    dates = pd.bdate_range("2000-01-03", periods=N_SESSIONS)
+    return pd.DataFrame({"Date": dates[MATCHED], "session_position": MATCHED}).reset_index(drop=True)
 
 
 def main():
     rng = np.random.default_rng(SEED)
     r, s2_true = simulate_decimal(N_SESSIONS, rng)
-    plan = fm.fold_plan(MATCHED)
+    matched = synthetic_matched_frame()
+    plan = fm.audited_fold_plan(matched)            # primary path: audited evaluate_xgboost_physics.folds
 
     # ---------------------------------------------------------------- 0. fold geometry
     expected_end = [1976, 2228, 2485, 2737]
@@ -119,18 +112,25 @@ def main():
     ok &= all(p["scoring_origins"].size == 252 and p["scoring_origins"][0] == p["outer_estimation"][1] + 1
               for p in plan)
     ok &= sum(p["scoring_origins"].size for p in plan) == 1008 and plan[0]["P0"] == 483
-    check("fold_plan_matches_F0_verified_positions", ok, estimation_end=[p["outer_estimation"][1] for p in plan],
+    check("audited_folds_match_F0_verified_positions", ok, estimation_end=[p["outer_estimation"][1] for p in plan],
           inner_estimation_end=[p["inner_estimation"][1] for p in plan],
           scoring_first_last=[[int(p["scoring_origins"][0]), int(p["scoring_origins"][-1])] for p in plan])
+    independent = fm.fold_plan(MATCHED)
+    checked = fm.checked_fold_plan(matched)
+    broken = [dict(p) for p in independent]
+    broken[1] = {**broken[1], "validation_origins": broken[1]["validation_origins"] + 1}
+    check("independent_fold_plan_agrees_with_audited_folds",
+          fm.same_plan(plan, independent) and fm.same_plan(checked, plan) and not fm.same_plan(plan, broken),
+          note="every key of every fold identical; a one-session shift in one fold is detected")
+    # Agreement is not hard-wired to one layout: on a different gap pattern both paths still agree.
+    shifted = matched.copy()
+    shifted.loc[1600:, "session_position"] += 1
     try:
-        sk = sklearn_fold_indices(MATCHED.size)
-        pos = {int(v): i for i, v in enumerate(MATCHED)}
-        mine = [[0, pos[p["outer_estimation"][1] - 5], pos[int(p["scoring_origins"][0])],
-                 pos[int(p["scoring_origins"][-1])], pos[p["inner_estimation"][1] - 5],
-                 pos[int(p["validation_origins"][0])], pos[int(p["validation_origins"][-1])]] for p in plan]
-        check("fold_plan_matches_sklearn_TimeSeriesSplit", mine == sk, sklearn=sk)
-    except Exception as exc:  # the ML environment is optional for this check
-        check("fold_plan_matches_sklearn_TimeSeriesSplit", False, error=repr(exc))
+        guard = fm.same_plan(fm.checked_fold_plan(shifted), fm.fold_plan(shifted.session_position.to_numpy()))
+    except AssertionError:
+        guard = False
+    check("checked_fold_plan_agrees_on_altered_layout", guard,
+          note="extra one-session gap inserted after matched row 1600")
 
     # ---------------------------------------------------------------- fit every model in every outer fold
     fits = {(p["fold"], m): fm.fit_model(m, r, p["outer_estimation"]) for p in plan for m in fm.F2_MODELS}

@@ -97,7 +97,7 @@
   ]
  },
  "checks": {
-  "fold_plan_matches_F0_verified_positions": {
+  "audited_folds_match_F0_verified_positions": {
    "pass": true,
    "estimation_end": [
     1976,
@@ -130,46 +130,13 @@
     ]
    ]
   },
-  "fold_plan_matches_sklearn_TimeSeriesSplit": {
+  "independent_fold_plan_agrees_with_audited_folds": {
    "pass": true,
-   "sklearn": [
-    [
-     0,
-     1488,
-     1494,
-     1745,
-     1231,
-     1237,
-     1488
-    ],
-    [
-     0,
-     1740,
-     1746,
-     1997,
-     1483,
-     1489,
-     1740
-    ],
-    [
-     0,
-     1992,
-     1998,
-     2249,
-     1735,
-     1741,
-     1992
-    ],
-    [
-     0,
-     2244,
-     2250,
-     2501,
-     1987,
-     1993,
-     2244
-    ]
-   ]
+   "note": "every key of every fold identical; a one-session shift in one fold is detected"
+  },
+  "checked_fold_plan_agrees_on_altered_layout": {
+   "pass": true,
+   "note": "extra one-session gap inserted after matched row 1600"
   },
   "all_fits_converged": {
    "pass": true,

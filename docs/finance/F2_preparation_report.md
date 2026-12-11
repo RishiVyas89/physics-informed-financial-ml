@@ -28,25 +28,25 @@ The protocol rules the code enforces:
 - **Starting values and failures.** arch's default first; on `convergence_flag ≠ 0`, retry from (α, β) = (0.05, 0.90), then (0.10, 0.80), with ω by variance targeting. After three failed starts the model is marked failed for that fold, its forecast is refused, and nothing is substituted.
 - **Diagnostics** (training window only): log-likelihood, AIC, BIC, persistence, half-life, unconditional variance, robust standard errors, Ljung–Box on z and z² at lags 5/10/22, and ARCH-LM on z at 5 lags.
 
-## 2. Implementation choices the protocol leaves open (for the protocol review)
+## 2. Implementation choices the protocol leaves open (accepted as clarifications)
 
-These are written into the code and its docstring. None of them changes `f_protocol.json`; they need confirming with Researcher 1 along with the protocol.
+These are written into the code and its docstring. None of them changes `f_protocol.json`. They were accepted by Researcher 2 and will be presented alongside the protocol in the review with Researcher 1.
 
 1. **`model_index` for the Monte Carlo seed.** The protocol names it but doesn't define it. I used the 1-based position in the protocol's candidate list: B1 = 1, B2 = 2, B2b = 3, B3 = 4, B4 = 5, then A1–A5 = 6–10.
 2. **ARCH(1) retry starts.** The protocol's retries are (α, β) pairs, but ARCH(1) has no β. I used α = 0.05, then 0.10, with ω = mean(x²)·(1 − α).
 3. **B1 secondary mapping.** HV22 has no stochastic model, so the Monte Carlo mapping is undefined for it and is recorded as NaN.
 4. **B2b at a bound.** The bounded search (Brent) stops just inside a bound. The code also evaluates the likelihood at both bounds, takes an endpoint when it is better, and flags `lambda_at_bound`.
-5. **Fold geometry.** The protocol says to import `folds` from `evaluate_xgboost_physics`, but scikit-learn is not installed in `.venv-finance`. `fold_plan` re-implements the TimeSeriesSplit index arithmetic instead. A test runs scikit-learn's own `TimeSeriesSplit` in the ML environment `.venv`, passing integer indices only, and the two agree exactly. For the real run, the options are:
-   - keep this checked re-implementation; or
-   - install the pinned scikit-learn into `.venv-finance`. This needs your approval before I install anything.
+5. **Fold geometry.** The primary path now imports the audited `evaluate_xgboost_physics.folds` unmodified (`audited_fold_plan`). The re-implementation `fold_plan` is kept as an independent cross-check that must agree exactly (`checked_fold_plan`). scikit-learn 1.9.1 and xgboost 3.4.1 (the latter is imported at module level by the audited code) were installed into `.venv-finance` at the `requirements.txt` pins.
 
-## 3. Synthetic validation: Python ([test_f2_synthetic.py](../../python/finance/test_f2_synthetic.py)), 24/24 pass
+All five were accepted on 2026-12-12 and are recorded as clarifications, not changes, in [protocol_clarifications.md](protocol_clarifications.md). That log also records open item **OI-1**: in arch 9.0.0, `random_state` does not seed simulation forecasts, which affects F3 EGARCH but not F2.
+
+## 3. Synthetic validation: Python ([test_f2_synthetic.py](../../python/finance/test_f2_synthetic.py)), 25/25 pass
 
 **Test data.** A synthetic GARCH(1,1) series (percent scale: ω = 0.02, α = 0.08, β = 0.90; seed 20261211) has the same length as the development snapshot (2,990 sessions). It is placed on the fold layout verified in F0, which uses only integers: first matched origin 483, purge rows 2429–2433, and 2,502 matched rows. All five models are fitted in all four outer folds. Runtime is about 30 s.
 
 | Check | Result |
 |---|---|
-| Fold plan | Estimation ends 1976/2228/2485/2737, inner ends 1719/1971/2223/2480, 4 × 252 scoring origins, train sizes 1489–2245 and inner sizes 1232–1988 all reproduce F0; identical to scikit-learn's `TimeSeriesSplit` |
+| Fold plan | Estimation ends 1976/2228/2485/2737, inner ends 1719/1971/2223/2480, 4 × 252 scoring origins, train sizes 1489–2245 and inner sizes 1232–1988 all reproduce F0, from the audited `folds()`; the independent `fold_plan` agrees exactly and a one-session shift is detected |
 | Recurrence | own recursion vs arch with fixed parameters: variance within 7×10⁻¹⁶ relative, log-likelihood within 2×10⁻¹³, for EWMA94, EWMA-ML, ARCH(1) and GARCH(1,1) |
 | Positivity | all filtered and forecast variances > 0 in every fold and model, including a series with an injected −20% day |
 | Recovery, GARCH | 200 replicates each at the first and last fold sizes (n = 1,494 and 2,255): the true values lie inside the 5–95% range of the estimates, with no convergence failures. Median persistence ≈ 0.978 against 0.98 true. Spread at fold size is wide (β from 0.87 to 0.93) |

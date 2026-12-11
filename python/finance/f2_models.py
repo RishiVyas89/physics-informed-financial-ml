@@ -28,8 +28,10 @@ Implementation conventions that the protocol leaves open (documented in docs/fin
 * model_index = 1-based position in the protocol's candidate list (B1 = 1 ... B4 = 5, A1 = 6 ... A5 = 10).
 * For ARCH(1) the retry starts use alpha = 0.05, then 0.10 (beta does not exist), omega = var * (1 - alpha).
 * B1 has no stochastic model, so the secondary mapping is not defined for it (NaN).
-* Fold geometry is computed by `fold_plan`, which re-implements the TimeSeriesSplit index arithmetic because
-  scikit-learn is not installed in .venv-finance. It is checked against sklearn itself in the F2 tests.
+* Fold geometry (protocol `folds.reuse_not_reimplement`): the primary path is `audited_fold_plan`, which imports
+  the audited `folds` from python/evaluate_xgboost_physics.py unmodified. `fold_plan` is an independent
+  re-implementation of the same index arithmetic, kept as a cross-check; `checked_fold_plan` returns the audited
+  plan only if the two agree exactly, and raises otherwise (clarification CL-5).
 
 No market data is read by this module.
 """
@@ -62,8 +64,60 @@ N_SPLITS, TEST_SIZE, GAP = 4, 252, 5
 
 
 # ------------------------------------------------------------------ folds
+FOLD_KEYS = ("fold", "P0", "outer_train_rows", "inner_train_rows", "outer_estimation", "inner_estimation",
+             "scoring_origins", "validation_origins")
+
+
+def _plan_entry(k, p0, train_pos, inner_pos, score_pos, val_pos):
+    return {"fold": int(k), "P0": int(p0),
+            "outer_train_rows": int(len(train_pos)), "inner_train_rows": int(len(inner_pos)),
+            "outer_estimation": (int(p0), int(train_pos[-1]) + HORIZON),          # P_T + 5
+            "inner_estimation": (int(p0), int(inner_pos[-1]) + HORIZON),
+            "scoring_origins": np.asarray(score_pos, dtype=int), "validation_origins": np.asarray(val_pos, dtype=int)}
+
+
+def audited_fold_plan(matched):
+    """Primary fold geometry: the audited python/evaluate_xgboost_physics.folds, imported unmodified.
+
+    `matched` is the matched-sample frame as returned by walk_forward_xgboost.load_matched_data (it needs the
+    Date and session_position columns). Positions are zero-based snapshot rows."""
+    import sys
+    from pathlib import Path
+    src = str(Path(__file__).resolve().parents[1])
+    if src not in sys.path:
+        sys.path.insert(0, src)
+    from evaluate_xgboost_physics import folds          # audited code; imports xgboost at module level
+    pos = matched["session_position"].to_numpy(dtype=int)
+    p0 = int(pos[0])
+    plan = []
+    for k, train, score, inner, val in folds(matched):
+        plan.append(_plan_entry(k, p0, train["session_position"].to_numpy(), inner["session_position"].to_numpy(),
+                                score["session_position"].to_numpy(), val["session_position"].to_numpy()))
+    return plan
+
+
+def same_plan(a, b):
+    """True when two fold plans agree exactly in every key."""
+    if len(a) != len(b):
+        return False
+    for x, y in zip(a, b):
+        for key in FOLD_KEYS:
+            if not np.array_equal(np.asarray(x[key]), np.asarray(y[key])):
+                return False
+    return True
+
+
+def checked_fold_plan(matched):
+    """The audited plan, returned only if the independent re-implementation agrees exactly."""
+    audited = audited_fold_plan(matched)
+    independent = fold_plan(matched["session_position"].to_numpy(dtype=int))
+    if not same_plan(audited, independent):
+        raise AssertionError("audited folds and independent fold_plan disagree: stop")
+    return audited
+
+
 def fold_plan(matched_positions):
-    """Outer and inner folds from the session positions of the matched rows.
+    """Independent cross-check: outer and inner folds from the session positions of the matched rows.
 
     Reproduces sklearn TimeSeriesSplit(n_splits=4, test_size=252, gap=5) and the inner split of
     python/evaluate_xgboost_physics.folds (inner = outer train minus its last 257 rows, validation = last 252).
@@ -79,15 +133,7 @@ def fold_plan(matched_positions):
         score_idx = np.arange(test_start, test_start + TEST_SIZE)
         inner_idx = train_idx[: -(TEST_SIZE + GAP)]
         val_idx = train_idx[-TEST_SIZE:]
-        p0 = int(pos[0])
-        outer_end = int(pos[train_idx[-1]]) + HORIZON          # P_T + 5
-        inner_end = int(pos[inner_idx[-1]]) + HORIZON
-        plan.append({
-            "fold": k, "P0": p0,
-            "outer_train_rows": int(train_idx.size), "inner_train_rows": int(inner_idx.size),
-            "outer_estimation": (p0, outer_end), "inner_estimation": (p0, inner_end),
-            "scoring_origins": pos[score_idx], "validation_origins": pos[val_idx],
-        })
+        plan.append(_plan_entry(k, pos[0], pos[train_idx], pos[inner_idx], pos[score_idx], pos[val_idx]))
     return plan
 
 
