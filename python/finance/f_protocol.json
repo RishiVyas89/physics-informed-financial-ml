@@ -11,7 +11,7 @@
     "path": "data/processed/ml_dataset_v1_all_physics_dev.csv",
     "sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
     "verify_checksum_before_parse": true,
-    "status_at_F0": "NOT PRESENT on this machine - requested privately from Researcher 1",
+    "status_at_F0": "Received privately 2026-12-11; checksum verified; 42/42 data checks pass (results/tables/finance/f0_data_verification.json)",
     "expected_shape": [2990, 28],
     "expected_matched_rows": 2502,
     "expected_matched_split_counts": {"train": 1946, "val": 556},
@@ -52,6 +52,7 @@
 
   "information_sets": {
     "notation": "P_T = session position of the last (inner or outer) training origin; P_0 = session position of the first matched origin; t = scoring origin position",
+    "verified_positions": "P_0 = 483; estimation_end = P_T + 5 = first scoring position - 1 in every fold (1976, 2228, 2485, 2737)",
     "estimation_returns_primary_M": "r[p] for P_0 <= p <= P_T + 5 (exactly the returns contained in the training origins' RV5 labels; the ML models saw the same returns through their targets)",
     "estimation_returns_sensitivity_L": "r[p] for 1 <= p <= P_T + 5 (longer available return history, labelled separately, never pooled with M in the primary family)",
     "parameter_estimation": "once per inner fold (selection) and once per outer fold (scoring); expanding window; parameters frozen inside every validation or scoring block",

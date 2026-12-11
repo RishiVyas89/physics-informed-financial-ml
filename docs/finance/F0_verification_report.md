@@ -23,28 +23,39 @@ There is no GARCH, VaR or ES code in the repository, and no `.wl` files. The ove
 - The regime definitions (D4/D6-C terciles, 140 retrospective extreme origins) and all inference code (`dm_test`, `block_means`, `holm` in `python/validate_xgboost_physics.py`) will be imported, not rewritten.
 - The two existing Mathematica notebooks cover data collection/EDA and feature engineering. F1 will build on them instead of repeating them.
 
-## 3. Data availability
+## 3. Data availability and integrity
 
-**Blocker.** `data/processed/ml_dataset_v1_all_physics_dev.csv` is not on this machine, and it has never been committed: `data/` is gitignored, and the docs say to restore it from private storage. Its checksum, fold membership and target alignment cannot be checked yet. The integrity checks to run on receipt are listed in the protocol. They include two identities that confirm the return column covers consecutive sessions:
+**Resolved 2026-12-11.** Researcher 1 sent a private handoff (a zip containing the snapshot, eight forecast archives, a README, fold definitions and a SHA-256 manifest). It was extracted outside the repository and verified before any parsing:
 
-- RV5_past[p] = sqrt(Σ_{k=0..4} r[p−k]²)
-- RV5_target[p] = RV5_past[p+5]
+- The snapshot's SHA-256 is `7b85f7ac…c37c29`, exactly the expected value.
+- All 20 manifest entries match on size and SHA-256.
+- Independently of the manifest, the snapshot and all eight forecast archives match the hashes already recorded in the repository's tracked reproducibility JSON files.
+- The six aggregate tables in the handoff are byte-identical to the tracked copies. `feature_dictionary.csv` differs only by Windows line endings.
 
-The local `data/` folder holds full-period files (`data/raw/SP500_2011_2026.csv` and three processed files). They were listed by name only, **not opened**, and they are on the protocol's forbidden-input list.
+The nine private files were copied to their usual gitignored locations, which were empty, so nothing was overwritten. No financial model has been fitted.
 
-What is already known about the snapshot from tracked code and tables:
-- `r` is the decimal log return from `python/01_prepare_ml_data.py`.
-- The 2,990 rows are 2,429 train, 5 purged and 556 validation rows, starting 2011-05-04 (`population_registry.csv`).
-- The matched sample drops the earliest rows, where the 504-session physics windows are incomplete. So **the return history extends roughly 480 sessions before the matched ML sample** (2,990 − 2,502 = 488 rows, 5 of which are purge rows). The protocol therefore separates the matched primary estimation window (M) from a separately labelled longer-history sensitivity analysis (L).
+[verify_f0_data.py](../../python/finance/verify_f0_data.py) runs in the original `.venv` and reuses the audited `load_matched_data` and `folds`. **All 42 checks pass** (`results/tables/finance/f0_data_verification.json`, which holds aggregate values and positions only, no dates):
+
+| Check | Result |
+|---|---|
+| Checksum before parse; shape; columns | 2,990 × 28, including `Close`, `r`, `RV5_past`, `RV5_target`, `split` |
+| Dates and split labels | Unique, increasing, last date = cutoff. 2,429 train, 556 val, 5 purged (positions 2429–2433, contiguous) |
+| Return series | `r` finite in all 2,990 rows. r = Δ log Close to 1.0×10⁻¹⁶ |
+| Consecutive-session identities | RV5_past[p] = sqrt(Σ r²) to 3.9×10⁻¹⁶; RV5_target[p] = RV5_past[p+5] exactly for p ≤ 2984. The last five targets cannot be checked inside the snapshot (inherited limitation). |
+| Calendar gaps between rows | 2,341 × 1 day, 539 × 3, 28 × 2, 80 × 4, 1 × 5. These are weekends, holidays and one multi-day market closure. No rows are missing and nothing is bridged. |
+| Matched sample and folds | 2,502 rows. Inner train, inner validation, outer train and scoring sizes all as specified. Scoring positions 1977–2228, 2229–2485, 2486–2737, 2738–2989 |
+| Information timing | Every fold has exactly 6 sessions between the last training origin and the first scoring origin, so the M estimation window ends at the session just before the first scoring origin |
+| Gaps inside scoring | Fold 2 contains the 5 purge sessions as one gap. They have observed returns and will be passed through by the variance filter. Other folds have none. |
+| Return history | The first matched origin is position 483, so **483 sessions of return history precede the matched sample**. Returns are finite over the whole span the filter will use (483–2989) and from position 0 for the L window. |
 
 ## 4. Forecast references
 
 | Reference | Status |
 |---|---|
 | Ridge E0 (`results/tables/diffusion_combined/diffusion_walk_forward_predictions.csv`, tracked) | Available. 1,008 unique dates, 252 per fold, latest date 2023-03-21. RMSE 0.014593, MAE 0.008342 and QLIKE 0.839942 reproduce exactly. |
-| XGBoost X0/X1 per-origin forecasts | Private and gitignored; need restoring |
-| MLP five-seed ensemble per-origin forecasts | Private (`results/tables/deep_learning/private/`); need restoring |
-| Regime tables (D1–D5) | Aggregate tables tracked; memberships private |
+| XGBoost X0, X1 and both X1–X10 physics panels | Restored privately. All 22 forecast sets align with the 1,008 origins on date, fold and target (maximum target difference 0). X0 0.016413 / 0.008632 / 0.707559 and X1 0.016437 / 0.008622 / 0.749262 reproduce. |
+| MLP D1 five-seed ensemble | Restored privately. The ensemble equals the mean of the five seeds exactly, and session positions match. 0.016340 / 0.009127 / 0.653591 reproduces, as does the tracked `d1_pooled_scores.csv` (to 9×10⁻¹⁷). |
+| Regime tables (D1–D5) | Aggregate tables tracked. The retrospective extreme subset reproduces 140 origins with or without the D4 19-origin rule. |
 
 Scoring folds run from 2019-03-14 to 2020-03-12, 2020-03-13 to 2021-03-19, 2021-03-22 to 2022-03-18, and 2022-03-21 to 2023-03-21. Fold 2 starts in the March 2020 crash, so fold 1's estimation window has no crash data.
 
@@ -272,17 +283,18 @@ Every DOI below was resolved through the Crossref API on 2026-12-11, and the aut
 | `results/models/finance/` | fitted models | no (covered by `results/models/`) |
 | `results/figures/finance/` | figures with aggregate or synthetic content only | yes |
 
-Execution order for F0 (synthetic only):
+Execution order for F0. The first three use synthetic data only; the last reads the private snapshot and archives:
 
 ```powershell
 .\.venv-finance\Scripts\python.exe python/finance/test_f0_synthetic.py
 & "C:\Program Files\Wolfram Research\Mathematica\13.0\wolfram.exe" -script mathematica/finance/F0_synthetic_garch.wl
 .\.venv-finance\Scripts\python.exe python/finance/compare_f0_mathematica.py
+.\.venv\Scripts\python.exe python/finance/verify_f0_data.py
 ```
 
 ## 16. Blockers and concerns
 
-1. **The snapshot is missing.** Researcher 1 needs to send it privately. The XGBoost and MLP per-origin forecasts and the D4 regime memberships are also needed, for C5 and F6.
+1. **Resolved: the snapshot and private forecasts** arrived and passed all checks (§3–4). The handoff zip is still in the repository root, **not gitignored**, and should be moved outside the project.
 2. **The interpreter differs** from Researcher 1's (3.13.3 vs 3.14.6). The scientific pins match.
 3. **Wolfram 14.2 is not activated.** All Wolfram work in F0 ran on 13.0.1.
 4. **Mathematica start-value convention.** `EstimatedProcess` does not document its start value, so cross-checks use the explicit likelihood.
@@ -298,5 +310,5 @@ Execution order for F0 (synthetic only):
   - the M/L estimation windows
   - the primary forecast mapping
   - the F3 selection rule
-- The snapshot and the private references have to arrive. The data checks then run before any fitting.
+- The data checks have passed (§3), so nothing data-related blocks F1.
 - Approve F1 (stylized facts) as the next milestone.
