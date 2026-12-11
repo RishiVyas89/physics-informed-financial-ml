@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "python": "3.13.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "arch": "9.0.0",
+    "seed": 20261211,
+    "data": "synthetic only",
+    "failures": []
+  },
+  "checks": {
+    "recurrence_matches_arch_fixed_params": {
+      "pass": true,
+      "max_rel_diff": 8.368719133582774e-16
+    },
+    "loglik_matches_arch_fixed_params": {
+      "pass": true,
+      "own": -26716.090289468528,
+      "arch": -26716.090289468528
+    },
+    "positive_variance": {
+      "pass": true,
+      "min_true": 0.28640158978941477,
+      "min_filtered": 0.28640158978941477
+    },
+    "own_qmle_matches_arch_fit": {
+      "pass": true,
+      "own": [
+        0.01863535099485319,
+        0.08150377578415406,
+        0.8994921007502098
+      ],
+      "arch": [
+        0.018635420705810056,
+        0.0815039170121777,
+        0.8994919582190325
+      ],
+      "max_abs_gap": 1.4253117730511633e-07
+    },
+    "recovery_long_path_n20000": {
+      "pass": true,
+      "estimate": [
+        0.018635420705810056,
+        0.0815039170121777,
+        0.8994919582190325
+      ],
+      "robust_se": [
+        0.0019112812369207403,
+        0.0041313999427835335,
+        0.004984682830804535
+      ],
+      "z": [
+        -0.7139604930085612,
+        0.3640211630453845,
+        -0.10192058315684828
+      ]
+    },
+    "recovery_monte_carlo_n1500_r200": {
+      "pass": true,
+      "true": [
+        0.02,
+        0.08,
+        0.9
+      ],
+      "median": [
+        0.021668002548457722,
+        0.07683702549216276,
+        0.8995173213396404
+      ],
+      "q05": [
+        0.012601513598346832,
+        0.05369400678087968,
+        0.8542875618048185
+      ],
+      "q95": [
+        0.04612748839710734,
+        0.10176914018266578,
+        0.9283975324573395
+      ],
+      "convergence_failures": 0,
+      "persistence_median": 0.9773479726525629,
+      "note": "sampling spread at fold-size samples is wide; omega and beta strongly negatively correlated"
+    },
+    "multistep_matches_arch": {
+      "pass": true,
+      "arch": [
+        0.5416785148825004,
+        0.5500198095069107,
+        0.5582025851275454,
+        0.5662298542593306,
+        0.5741045721669826
+      ],
+      "own": [
+        0.5416785148825004,
+        0.5500198095069107,
+        0.5582025851275454,
+        0.5662298542593306,
+        0.5741045721669826
+      ]
+    },
+    "multistep_sum_matches_monte_carlo": {
+      "pass": true,
+      "analytic_sum": 2.7902353359432697,
+      "mc_sum": 2.7907240632174775,
+      "mc_se": 0.004626385390982007
+    },
+    "jensen_gap_documented": {
+      "pass": true,
+      "sqrt_expected_sum": 1.670399753335491,
+      "expected_rv": 1.5702773746946235,
+      "relative_gap": 0.059939172309467215
+    },
+    "long_horizon_convergence": {
+      "pass": true,
+      "h2000": 0.9805987348817399,
+      "unconditional": 0.9805987348817439
+    },
+    "shock_decay_and_half_life": {
+      "pass": true,
+      "decay_ratio": 0.98,
+      "half_life_sessions": 34.309618491520645
+    },
+    "no_lookahead_frozen_params": {
+      "pass": true,
+      "origin": 12000
+    },
+    "arch_filter_causal": {
+      "pass": true,
+      "origin": 12000
+    },
+    "start_value_sensitivity": {
+      "pass": true,
+      "sessions_to_rel_gap_1e6": 159,
+      "rel_gap_at_250": 3.5388826058512644e-11,
+      "rel_gap_at_500": 0.0
+    },
+    "arch1_matches_arch": {
+      "pass": true
+    },
+    "ewma_recursion": {
+      "pass": true
+    },
+    "std_t_unit_variance": {
+      "pass": true,
+      "sample_var": 0.9979781452874289
+    },
+    "garch_t_recovery_and_loglik": {
+      "pass": true,
+      "estimate": [
+        0.021104214721974685,
+        0.07973415562985664,
+        0.9000013427866808,
+        5.544087810949956
+      ],
+      "own_loglik": -25602.63034695305,
+      "arch_loglik": -25602.630346953054
+    },
+    "gjr_recovery_and_multistep": {
+      "pass": true,
+      "estimate": [
+        0.018473089147489814,
+        0.03435195761698976,
+        0.08124478459127778,
+        0.9025913337098882
+      ],
+      "z": [
+        -0.8644098492151769,
+        1.037085412401514,
+        -1.3869890311058761,
+        0.4925521225502181
+      ]
+    },
+    "egarch_recursion_matches_arch": {
+      "pass": true
+    },
+    "egarch_recovery": {
+      "pass": true,
+      "estimate": [
+        0.00027616916450439745,
+        0.15391089560711077,
+        -0.08261166955472644,
+        0.9680255821553303
+      ],
+      "z": [
+        0.29764746703660866,
+        0.511129686141369,
+        -0.5790979745599687,
+        -0.7738917324521718
+      ]
+    },
+    "egarch_simulation_forecast_convergence": {
+      "pass": true,
+      "sum_1k": 7.590188731729692,
+      "sum_10k": 7.570062916419453,
+      "sum_100k": 7.561820669092615,
+      "own_mc_sum_400k": 7.563550785749894,
+      "own_mc_se": 0.008863585004606734,
+      "rel_err_10k_vs_100k": 0.001089981855894484,
+      "note": "h=1 is deterministic; h>1 by simulation"
+    },
+    "percent_to_decimal_units": {
+      "pass": true
+    }
+  }
+}
