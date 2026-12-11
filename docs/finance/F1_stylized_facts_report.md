@@ -12,6 +12,16 @@ Researcher 2, finance stream. Prepared 2026-12-12 on `research/financial-econome
 
 The checksum is verified before any parsing. The original test period is not touched.
 
+### No full-development result will be used for model selection
+
+No full-development (D) result in this report is used to choose, rank, tune or exclude any model, distribution or feature in F2 or F3. Model choice there is already fixed by the protocol, which was written in F0 before any real data was analysed:
+
+- the candidate set (A1–A5 and the reference models) is fixed in `f_protocol.json`, with `no_post_hoc_expansion: true`;
+- per outer fold, the selected model is the candidate with the lowest **inner-validation** QLIKE, computed on that fold's training data only;
+- AIC/BIC are reported only as diagnostics.
+
+F1 changes none of this, and `f_protocol.json` was not edited. Training-only results (T1–T4) are reported for context only and are not used for selection either. If a later change to the protocol is ever proposed, it will be justified from training-only evidence and agreed with Researcher 1 before any scoring.
+
 ## 2. Methods and dependence-aware inference
 
 - **Moving-block bootstrap** (2,000 replicates, fixed seeds) for moments, leverage correlations and asymmetry ratios, with block lengths of 20, 60 and 120 sessions.
@@ -43,7 +53,8 @@ The checksum is verified before any parsing. The original test period is not tou
 
 - **Heavy tails are clear.** The QQ plots bend sharply away from the Normal line in both tails, while the Student-t follows the body and most of the tails (f1_2). Hill estimates range between about 1.9 and 3.7 for k from 10 to 300 (f1_6), so tails have a finite variance but quite possibly an infinite fourth moment, which fits a ν near 2.6. Excess kurtosis is therefore a poorly behaved statistic here, and its very wide interval reflects that.
 - **Negative skew**: the block-bootstrap interval excludes zero at blocks 60 and 120 ([−1.26, −0.16] and [−1.19, −0.21]) but not at block 20 ([−1.37, +0.08]). The skew rests on a handful of crash days.
-- **Interpretation:** a time-varying Normal mixture produces fat unconditional tails. So the i.i.d. ν = 2.6 overstates how heavy the *conditional* (GARCH-standardised) tails will be. F3 will estimate that directly.
+- **Caveat on ν and kurtosis.** A Student-t distribution has a finite k-th moment only when ν > k. With ν ≈ 2.6 < 4, the fitted distribution has an **infinite population kurtosis** (and, since ν < 3, no finite skewness either). The Hill estimates of about 2.8–3.1 point the same way. When the fourth moment does not exist, sample excess kurtosis does not converge to anything as n grows. It is driven by the few largest returns in the sample, and it jumps when one more extreme day enters the window (3.6 in T1 to 14.8 in T2). So the kurtosis figures in this report are descriptive of this sample only. They are not estimates of a population parameter, and their bootstrap intervals are not reliable coverage statements.
+- **This ν is not comparable to GARCH-t's ν.** The ν here is fitted to *unconditional* returns as if they were i.i.d. The ν in a GARCH-t model describes the *conditional* innovations z_t = r_t/σ_t after time-varying volatility has been removed. A mixture of distributions with different variances is more heavy-tailed than any one of its components, so volatility clustering alone makes unconditional tails heavier. The conditional ν estimated in F3 is therefore expected to be larger, and the two numbers should not be compared or used to judge each other. Conversely, a GARCH process can have infinite unconditional kurtosis even when its innovations have finite kurtosis.
 
 **Training-only windows** (training-only; the M windows are nested and expanding):
 
@@ -99,7 +110,11 @@ The reverse direction, corr(r²_t, r_{t+k}) (does volatility predict returns?), 
 **News impact** (full-development; uses next-5-session realised variance, positions 0–2984 only):
 - Mean RV5² after the most negative decile of r_t is 18.2×10⁻⁴, against 11.6×10⁻⁴ after the most positive decile and 2.9–3.8×10⁻⁴ in the middle deciles.
 - The response is asymmetric and V-shaped, not symmetric.
-- After large moves (\|r_t\| above its median), RV5² following negative days is **1.66 times** that following positive days. Block CI [1.34, 2.02] at both block 20 and block 60; 661 negative vs 831 positive days.
+- After large moves (\|r_t\| above its median), RV5² following negative days is **1.66 times** that following positive days (661 negative vs 831 positive days). The 95% CI is [1.344, 2.016] with block length 20 and [1.344, 2.024] with block length 60.
+
+**How that CI was computed.** It is a percentile interval from a non-circular moving-block bootstrap: 2,000 replicates, seed 20261269 + block length. Each resampling unit is a row (r_t, RV5²_{t+1..t+5}, large-move flag) for t = 0…2984, and whole blocks of 20 or 60 *consecutive* rows are drawn with replacement. The ratio is recomputed on each resampled series. The median threshold for "large" is fixed at its full-sample value.
+
+**Overlap.** Consecutive RV5 targets share 4 of their 5 squared returns, so they are serially correlated by construction, on top of volatility clustering. Resampling single days would ignore this and give an interval that is too narrow. Here the overlap reaches only 4 sessions, much shorter than either block length. So within a block all overlapping pairs are kept intact, and the only overlap broken is at the joins between blocks: about 4 of every 20 rows at block 20, and 4 of every 60 at block 60. The interval is the same at both block lengths, so it is not sensitive to the choice. It is still an approximate interval, not an exact one.
 
 Training-only: corr(r_t, r²_{t+1}) is −0.19, −0.21, −0.08 and −0.08 for T1–T4, the same sign in every window.
 
@@ -144,7 +159,7 @@ The full table of all 16 features is in `f1_python.json` and figure f1_7.
 - **Entropy of \|r\|.** Permutation entropy of \|r\| is lower in high-volatility periods: 0.9967, then 0.9959, then 0.9907 for the 252-session, order-3 feature. Its correlation interval with RV22 excludes zero even at block 252. Read physically, turbulent periods have more ordinal structure in the magnitude of returns. **However, the fold-1 training-only correlation is only −0.08.** The full-development relationship comes mostly from later periods, including 2020, so it should not be assumed to hold out of sample.
 - **Diffusion.** The centred diffusion exponent rises mildly with volatility (0.863 → 0.895). The raw exponent falls (0.934 → 0.913). Both intervals include zero.
 - **Signed-return Hurst and entropy** have mostly negative but imprecise correlations with volatility. The strongest, hurst_r_504 in fold 1 (−0.51), has a full-development interval that includes zero.
-- **Overall:** apart from the entropy of \|r\|, no physics–volatility relationship survives dependence-aware intervals on the full development sample, and none is stable between fold-1 training data and the full sample. This fits Researcher 1's finding that physics augmentation sometimes helps numerically without statistical significance. **For F4:** a GARCH-X term should be motivated mainly by \|r\|-Hurst and \|r\|-entropy, with a clear expectation that the effect may be small and unstable.
+- **Overall:** apart from the entropy of \|r\|, no physics–volatility relationship survives dependence-aware intervals on the full development sample, and none is stable between fold-1 training data and the full sample. This fits Researcher 1's finding that physics augmentation sometimes helps numerically without statistical significance. **For F4:** these full-development correlations must not be used to choose which physics features enter a GARCH-X model. They include the scoring blocks. Feature choice for F4 will be fixed in its own design review, either specified in advance on physical grounds or selected on training-only data inside each fold.
 
 ## 9. Figures
 
