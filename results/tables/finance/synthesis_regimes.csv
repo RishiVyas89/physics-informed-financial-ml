@@ -1,0 +1,13 @@
+regime,observable_at_origin,metric,n,best_finance_model,best_finance_value,B4_value,best_ml_model,best_ml_value,ml_models_in_table
+low,True,rmse,129,A5_EGARCH111_GED,0.007179206715,0.007766948501,D2/controlled/M7,0.006717899476,71
+low,True,mae,129,A5_EGARCH111_GED,0.005267561394,0.005787266629,D4/controlled/L2,0.004781506203,71
+low,True,qlike,129,A4_EGARCH111_N,0.4784556051,0.540458738,D2/controlled/M10,0.4045188394,71
+medium,True,rmse,224,GX-H,0.00914376442,0.009428615452,XGB/fixed/X3,0.009215778705,71
+medium,True,mae,224,GX-RV,0.006660407199,0.00675089788,XGB/tuned/X6,0.00604783408,71
+medium,True,qlike,224,GX-H,0.5289007892,0.6310787194,D2/controlled/M3,0.6248660209,71
+high,True,rmse,655,GX-D,0.01627655032,0.0162796253,Ridge/E3 Absolute Physics,0.01662121593,71
+high,True,mae,655,B4_GARCH11_N,0.01001971456,0.01001971456,Ridge/E4 All Diffusion,0.009642269873,71
+high,True,qlike,655,GX-ALL,0.3870457792,0.4156929698,Ridge/E5 Absolute + Raw,0.4213896802,71
+retrospective_extreme,False,rmse,140,GX-ALL,0.03089668374,0.03186559942,Ridge/E5 Absolute + Raw,0.03277556352,71
+retrospective_extreme,False,mae,140,A3_GJR111_t,0.02166968363,0.02346654701,Ridge/E5 All Physics,0.02193246943,71
+retrospective_extreme,False,qlike,140,GX-ALL,1.046081341,1.490055741,D2/controlled/M9,1.059133412,71

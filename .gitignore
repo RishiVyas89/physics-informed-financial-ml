@@ -20,12 +20,15 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
+.venv-finance/
 venv/
 
 # OS
 .DS_Store
 Thumbs.db
 desktop.ini
+# Finance stream: dated forecasts and per-origin outputs stay private
+/results/tables/finance/private/
 # Development-only XGBoost outputs kept in private research storage
 /results/tables/xgboost/*_predictions.csv
 /results/tables/xgboost/physics/*predictions.csv

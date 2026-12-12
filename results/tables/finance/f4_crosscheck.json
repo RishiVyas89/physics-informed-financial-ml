@@ -1,0 +1,196 @@
+{
+ "summary": {
+  "n_fits": 16,
+  "recursion_and_alignment_agree": true,
+  "optima_agree": true,
+  "worst": {
+   "param_max_rel_diff": 2.0507643537004405e-05,
+   "delta_abs_diff": 4.236038385674323e-06,
+   "mathematica_loglik_minus_python": 7.185008144006133e-10,
+   "loglik_at_python_theta_abs_diff": 4.547473508864641e-13,
+   "standardisation_mean_rel_diff": 3.3306690738754696e-16,
+   "standardisation_sd_rel_diff": 2.220446049250313e-16,
+   "forecast_at_python_theta_max_rel_diff": 3.9968028886505635e-15,
+   "forecast_at_own_theta_max_rel_diff": 3.0535453092728204e-06,
+   "mathematica_loglik_minus_python_min": 3.183231456205249e-12
+  }
+ },
+ "fits": [
+  {
+   "fit": "fold1|GX-H",
+   "param_max_rel_diff": 1.1638116752532568e-06,
+   "delta_abs_diff": 8.059260203641117e-09,
+   "mathematica_loglik_minus_python": 2.1600499167107046e-11,
+   "loglik_at_python_theta_abs_diff": 2.2737367544323206e-13,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 3.3306690738754696e-16,
+   "forecast_at_own_theta_max_rel_diff": 2.6024762322940376e-07
+  },
+  {
+   "fit": "fold1|GX-PE",
+   "param_max_rel_diff": 4.1053230862564405e-06,
+   "delta_abs_diff": 2.960970890003578e-07,
+   "mathematica_loglik_minus_python": 3.728928277269006e-11,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 3.3306690738754696e-16,
+   "forecast_at_own_theta_max_rel_diff": 4.236167681082037e-07
+  },
+  {
+   "fit": "fold1|GX-D",
+   "param_max_rel_diff": 1.098279869660157e-05,
+   "delta_abs_diff": 2.2737256501481617e-06,
+   "mathematica_loglik_minus_python": 7.09405867382884e-10,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 3.0535453092728204e-06
+  },
+  {
+   "fit": "fold1|GX-RV",
+   "param_max_rel_diff": 3.0028480239030486e-06,
+   "delta_abs_diff": 7.203535005162465e-07,
+   "mathematica_loglik_minus_python": 6.59383658785373e-11,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 1.1102230246251565e-16,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 6.106484990997529e-07
+  },
+  {
+   "fit": "fold2|GX-H",
+   "param_max_rel_diff": 1.9238406743227188e-06,
+   "delta_abs_diff": 4.202257856966707e-07,
+   "mathematica_loglik_minus_python": 3.7971403799019754e-11,
+   "loglik_at_python_theta_abs_diff": 2.2737367544323206e-13,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 2.220446049250313e-16,
+   "forecast_at_own_theta_max_rel_diff": 7.155120282931193e-07
+  },
+  {
+   "fit": "fold2|GX-PE",
+   "param_max_rel_diff": 1.1407102488147913e-05,
+   "delta_abs_diff": 6.663105948864767e-07,
+   "mathematica_loglik_minus_python": 3.637978807091713e-11,
+   "loglik_at_python_theta_abs_diff": 2.2737367544323206e-13,
+   "standardisation_mean_rel_diff": 2.220446049250313e-16,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 1.3322676295501878e-15,
+   "forecast_at_own_theta_max_rel_diff": 1.0759892079548194e-06
+  },
+  {
+   "fit": "fold2|GX-D",
+   "param_max_rel_diff": 1.245786548143002e-06,
+   "delta_abs_diff": 1.9674832663074682e-07,
+   "mathematica_loglik_minus_python": 1.2937562132719904e-10,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 3.3306690738754696e-16,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 6.661338147750939e-16,
+   "forecast_at_own_theta_max_rel_diff": 5.86928207035875e-07
+  },
+  {
+   "fit": "fold2|GX-RV",
+   "param_max_rel_diff": 5.004123010410311e-06,
+   "delta_abs_diff": 1.320306216134881e-06,
+   "mathematica_loglik_minus_python": 3.0468072509393096e-11,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 2.220446049250313e-16,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 5.858287159821174e-07
+  },
+  {
+   "fit": "fold3|GX-H",
+   "param_max_rel_diff": 2.189101042215924e-06,
+   "delta_abs_diff": 3.626616302265795e-07,
+   "mathematica_loglik_minus_python": 1.3324097380973399e-10,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 1.1102230246251565e-16,
+   "standardisation_sd_rel_diff": 2.220446049250313e-16,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 4.1300143327482886e-07
+  },
+  {
+   "fit": "fold3|GX-PE",
+   "param_max_rel_diff": 8.841897058964321e-07,
+   "delta_abs_diff": 1.6065275423859937e-07,
+   "mathematica_loglik_minus_python": 5.9117155615240335e-12,
+   "loglik_at_python_theta_abs_diff": 4.547473508864641e-13,
+   "standardisation_mean_rel_diff": 2.220446049250313e-16,
+   "standardisation_sd_rel_diff": 2.220446049250313e-16,
+   "forecast_at_python_theta_max_rel_diff": 3.9968028886505635e-15,
+   "forecast_at_own_theta_max_rel_diff": 3.927981052642693e-07
+  },
+  {
+   "fit": "fold3|GX-D",
+   "param_max_rel_diff": 7.634497174446864e-07,
+   "delta_abs_diff": 2.3444652275106392e-08,
+   "mathematica_loglik_minus_python": 1.2278178473934531e-11,
+   "loglik_at_python_theta_abs_diff": 4.547473508864641e-13,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 2.220446049250313e-16,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 1.5625774063554587e-07
+  },
+  {
+   "fit": "fold3|GX-RV",
+   "param_max_rel_diff": 8.828926665316317e-07,
+   "delta_abs_diff": 1.6133549918251333e-07,
+   "mathematica_loglik_minus_python": 3.183231456205249e-12,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 1.0576252251759399e-07
+  },
+  {
+   "fit": "fold4|GX-H",
+   "param_max_rel_diff": 1.0946542561285355e-06,
+   "delta_abs_diff": 1.74117524120998e-07,
+   "mathematica_loglik_minus_python": 3.6834535421803594e-11,
+   "loglik_at_python_theta_abs_diff": 4.547473508864641e-13,
+   "standardisation_mean_rel_diff": 1.1102230246251565e-16,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 3.763867012507305e-07
+  },
+  {
+   "fit": "fold4|GX-PE",
+   "param_max_rel_diff": 4.142986417932093e-06,
+   "delta_abs_diff": 8.916745450060493e-07,
+   "mathematica_loglik_minus_python": 7.185008144006133e-10,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 2.220446049250313e-16,
+   "standardisation_sd_rel_diff": 2.220446049250313e-16,
+   "forecast_at_python_theta_max_rel_diff": 3.9968028886505635e-15,
+   "forecast_at_own_theta_max_rel_diff": 1.748789580036103e-06
+  },
+  {
+   "fit": "fold4|GX-D",
+   "param_max_rel_diff": 1.4973096131853936e-06,
+   "delta_abs_diff": 2.3843762361752674e-07,
+   "mathematica_loglik_minus_python": 1.6370904631912708e-11,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 2.220446049250313e-16,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 3.3306690738754696e-16,
+   "forecast_at_own_theta_max_rel_diff": 2.549891471304022e-07
+  },
+  {
+   "fit": "fold4|GX-RV",
+   "param_max_rel_diff": 2.0507643537004405e-05,
+   "delta_abs_diff": 4.236038385674323e-06,
+   "mathematica_loglik_minus_python": 3.7607605918310583e-10,
+   "loglik_at_python_theta_abs_diff": 0.0,
+   "standardisation_mean_rel_diff": 0.0,
+   "standardisation_sd_rel_diff": 0.0,
+   "forecast_at_python_theta_max_rel_diff": 4.440892098500626e-16,
+   "forecast_at_own_theta_max_rel_diff": 1.4503026338763547e-06
+  }
+ ]
+}

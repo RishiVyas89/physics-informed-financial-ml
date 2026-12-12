@@ -1,0 +1,160 @@
+{
+  "protocol_id": "F-econometrics-v0.1-F0-proposed",
+  "status": "PROPOSED - frozen on approval of the F0 review; no financial fit has been run",
+  "prepared": "2026-12-11",
+  "stream": "Researcher 2 - financial econometrics and risk",
+  "parent_commit": "3963df447ce0519901f3facc5392f32aace6b57c",
+  "verified_ml_checkpoint": "52658e58b0ec1fce95cd793d3ca42394d119656d",
+  "branch": "research/financial-econometrics",
+
+  "input": {
+    "path": "data/processed/ml_dataset_v1_all_physics_dev.csv",
+    "sha256": "7b85f7ac24a333393d057126812f762367fee0498caebb9e3f3330117ec37c29",
+    "verify_checksum_before_parse": true,
+    "status_at_F0": "Received privately 2026-12-11; checksum verified; 42/42 data checks pass (results/tables/finance/f0_data_verification.json)",
+    "expected_shape": [2990, 28],
+    "expected_matched_rows": 2502,
+    "expected_matched_split_counts": {"train": 1946, "val": 556},
+    "expected_split_labels": ["train", "val", "purged"],
+    "development_cutoff": "2023-03-21",
+    "forbidden_inputs": [
+      "data/raw/*",
+      "data/processed/ml_dataset_v1.csv",
+      "data/processed/sp500_rv5_dataset.csv",
+      "data/processed/features_v1.csv",
+      "any original test-period forecast or evaluation archive",
+      "any newer market-data download"
+    ],
+    "return_column": "r (decimal log return, r[p] = log(close[p]) - log(close[p-1]) per python/01_prepare_ml_data.py)",
+    "target_column": "RV5_target = sqrt(sum_{h=1..5} r[p+h]^2)",
+    "session_position": "row index p = 0..2989 of the snapshot (same as Date.searchsorted in walk_forward_xgboost.load_matched_data)"
+  },
+
+  "data_integrity_checks_on_receipt": [
+    "SHA-256 equals the expected value before any parse",
+    "shape, Date uniqueness and monotonicity, max Date == 2023-03-21, split labels",
+    "r finite for every row used in any estimation or state-update window; a missing return aborts (no bridging, no compression)",
+    "identity RV5_past[p] == sqrt(sum_{k=0..4} r[p-k]^2) for p >= 4 (confirms r rows are consecutive sessions)",
+    "identity RV5_target[p] == RV5_past[p+5] wherever p+5 <= 2989; the final five targets rely on the frozen upstream split (documented limitation)",
+    "calendar gaps between consecutive Dates tabulated (weekends/holidays expected); no gap is bridged",
+    "matched sample and four outer folds reproduce 2502 rows, 1946/556 and fold sizes 1489/1741/1993/2245 (outer train), 1232/1484/1736/1988 (inner train), 252 (inner validation and scoring)",
+    "1008 scoring dates, folds and targets equal the tracked Ridge E0 reference (results/tables/diffusion_combined/diffusion_walk_forward_predictions.csv) with atol 1e-12",
+    "private XGBoost and MLP references aligned by date, fold and target when restored"
+  ],
+
+  "folds": {
+    "generator": "sklearn TimeSeriesSplit(n_splits=4, test_size=252, gap=5) on the 2502 matched rows, as python/evaluate_xgboost_physics.folds",
+    "inner": "inner train = outer train minus its last 257 matched rows; inner validation = last 252 matched rows of outer train",
+    "purge_rows": 5,
+    "scoring_origins_total": 1008,
+    "reuse_not_reimplement": "import folds/load_matched_data from the existing modules"
+  },
+
+  "information_sets": {
+    "notation": "P_T = session position of the last (inner or outer) training origin; P_0 = session position of the first matched origin; t = scoring origin position",
+    "verified_positions": "P_0 = 483; estimation_end = P_T + 5 = first scoring position - 1 in every fold (1976, 2228, 2485, 2737)",
+    "estimation_returns_primary_M": "r[p] for P_0 <= p <= P_T + 5 (exactly the returns contained in the training origins' RV5 labels; the ML models saw the same returns through their targets)",
+    "estimation_returns_sensitivity_L": "r[p] for 1 <= p <= P_T + 5 (longer available return history, labelled separately, never pooled with M in the primary family)",
+    "parameter_estimation": "once per inner fold (selection) and once per outer fold (scoring); expanding window; parameters frozen inside every validation or scoring block",
+    "state_initialisation": "arch convention sigma2_0 = omega + (alpha + gamma/2 + beta) * backcast, backcast = 0.94-EWMA-weighted mean of the first 75 squared returns of the estimation window (EGARCH: arch log analogue); start-value sensitivity reported",
+    "state_updates": "with frozen parameters, the recursion runs forward through every session p <= t using observed r[p] (including purge-gap sessions and sessions absent from the matched sample); this is filtering, not refitting",
+    "forecast_information": "forecast at origin t uses r[p], p <= t, only",
+    "never_used": "r[p] for p > t at origin t; realized targets; future physics features; full-sample regime labels",
+    "unit_scaling": "estimate on 100 * r; divide variance forecasts by 1e4 before scoring in decimal units; no annualisation"
+  },
+
+  "conditional_mean": {
+    "primary": "zero mean",
+    "rationale": "RV5 target is an uncentred sum of squared returns; a daily mean of order 4e-4 contributes ~5*mu^2 ~ 1e-6 against E[sum r^2] ~ 5e-4, below forecast noise. Documented, not tuned."
+  },
+
+  "forecast_mapping": {
+    "primary": "RV5_hat(t) = sqrt( sum_{h=1..5} E[sigma2_{t+h} | F_t] ) in decimal units (square root of expected cumulative squared return)",
+    "secondary_prespecified": "E[ sqrt(sum_{h=1..5} r_{t+h}^2) | F_t ] by Monte Carlo (10,000 paths, seed 20261211 + 100*fold + model_index) reported separately and excluded from the primary test family",
+    "note": "the two are not interchangeable; on synthetic GARCH(1,1) the second is ~6% lower (Jensen gap). The mapping is frozen now and is not switched after outer scoring.",
+    "analytic_multistep": "GARCH/ARCH/GJR: sigma2_{t+h} = omega + (alpha + gamma/2 + beta) sigma2_{t+h-1}, h >= 2 (symmetric unit-variance innovations); EWMA: flat sigma2_{t+h} = sigma2_{t+1}",
+    "simulation_multistep": "EGARCH: arch simulation forecasts, 10,000 paths, numpy RandomState(seed 20261211 + 100*fold + model_index); convergence verified on synthetic data (10k vs 100k relative error 0.1%)"
+  },
+
+  "candidate_models": {
+    "F2_conventional": [
+      {"id": "B1_HV22", "spec": "RV5_hat = sqrt(5/22) * RV22_past (trailing 22-session realised variance scaled to five sessions)", "parameters": 0},
+      {"id": "B2_EWMA94", "spec": "sigma2_t = 0.94 sigma2_{t-1} + 0.06 eps_{t-1}^2 (RiskMetrics)", "parameters": 0},
+      {"id": "B2b_EWMA_ML", "spec": "as B2 with lambda by training-only Gaussian QMLE on the M window, lambda in [0.80, 0.995]; secondary", "parameters": 1},
+      {"id": "B3_ARCH1_N", "spec": "sigma2_t = omega + alpha eps_{t-1}^2, Gaussian QMLE", "parameters": 2},
+      {"id": "B4_GARCH11_N", "spec": "sigma2_t = omega + alpha eps_{t-1}^2 + beta sigma2_{t-1}, Gaussian QMLE", "parameters": 3}
+    ],
+    "F3_advanced": [
+      {"id": "A1_GARCH11_t", "spec": "B4 with unit-variance Student-t innovations, nu > 2", "parameters": 4},
+      {"id": "A2_GJR111_N", "spec": "sigma2_t = omega + (alpha + gamma I(eps_{t-1}<0)) eps_{t-1}^2 + beta sigma2_{t-1}", "parameters": 4},
+      {"id": "A3_GJR111_t", "spec": "A2 with unit-variance Student-t innovations", "parameters": 5},
+      {"id": "A4_EGARCH111_N", "spec": "ln sigma2_t = omega + alpha(|z_{t-1}| - E|z|) + gamma z_{t-1} + beta ln sigma2_{t-1}", "parameters": 4},
+      {"id": "A5_EGARCH111_t", "spec": "A4 with Student-t innovations (E|z| under the standardised t)", "parameters": 5}
+    ],
+    "excluded_by_design": ["ARMA mean terms", "orders above (1,1)", "FIGARCH / long-memory GARCH (possible F4 discussion only)", "regime switching", "HAR (already in ML baselines)"]
+  },
+
+  "estimation": {
+    "package": "arch 9.0.0 (Python 3.13.3, .venv-finance)",
+    "independent_checks": "python/finance/garch_core.py own likelihood at the fitted optimum; Mathematica 13.0.1 own Gaussian likelihood re-fit of B4 for every fold",
+    "objective": "(quasi-)log-likelihood with arch constants; robust (Bollerslev-Wooldridge) standard errors reported",
+    "constraints": "arch defaults: omega > 0, alpha >= 0, alpha + gamma >= 0, beta >= 0, alpha + gamma/2 + beta < 1 (EGARCH |beta| < 1); nu in (2.05, 500)",
+    "starting_values": "arch default; if convergence_flag != 0, retry from (alpha, beta) = (0.05, 0.90) then (0.10, 0.80); omega from variance targeting of the start",
+    "failure_rule": "after three failed starts the model is marked failed for that fold; no substitution; failures reported and the model leaves any comparison needing that fold",
+    "diagnostics_training_only": ["log-likelihood", "AIC", "BIC (same likelihood definition within each innovation family)", "persistence and half-life", "unconditional variance where persistence < 1", "Ljung-Box on z and z^2 (lags 5, 10, 22)", "ARCH-LM on z (5 lags)", "parameter stability across folds"]
+  },
+
+  "model_selection": {
+    "rule": "per outer fold, the F3 'selected' model is the A1-A5 candidate with the lowest inner-validation variance QLIKE (primary mapping); ties broken by fewer parameters then lower ID",
+    "information_criteria": "AIC/BIC reported as descriptive specification diagnostics only, not used for selection",
+    "no_post_hoc_expansion": true
+  },
+
+  "evaluation": {
+    "metrics": "raw RMSE and MAE; variance QLIKE q = (target / max(forecast, 1e-6))^2, loss = q - ln q - 1; floor applies to QLIKE only; floor hits and negatives counted",
+    "pooling": "pooled over 1008 origins and by fold",
+    "statistics_reuse": "python/validate_xgboost_physics.py: dm_test (session-aware Bartlett HAC, lags 4, 10, 20, 40), block_means (paired moving block bootstrap, lengths 5, 20, 60, 5000 reps, seed 42, no crossing of gaps or folds), holm",
+    "orientation": "d = loss(first-named econometric model) - loss(reference); negative favours the econometric model",
+    "primary_family": [
+      {"id": "C1", "model": "B4_GARCH11_N", "reference": "Ridge E0 Conventional"},
+      {"id": "C2", "model": "B4_GARCH11_N", "reference": "B2_EWMA94"},
+      {"id": "C3", "model": "F3 selected", "reference": "B4_GARCH11_N"},
+      {"id": "C4", "model": "F3 selected", "reference": "Ridge E0 Conventional"},
+      {"id": "C5", "model": "F3 selected", "reference": "MLP five-seed ensemble (D1 M1); requires private forecasts"}
+    ],
+    "family_size": "5 comparisons x 3 losses x 4 HAC lags = 60 tests, one Holm correction",
+    "intervals": "pointwise 95% percentile intervals conditional on fitted forecasts",
+    "everything_else": "descriptive; repeated development analyses are exploratory, not confirmation"
+  },
+
+  "risk_F5_outline": {
+    "loss": "L_{t+1} = -r_{t+1} (decimal log return)",
+    "horizon": "one session; origins = the 1008 scoring origins whose r_{t+1} lies in the snapshot (expected 1007; the 2023-03-21 origin is excluded and reported)",
+    "levels": "95% primary, 99% secondary",
+    "models": ["historical simulation, trailing 500 sessions", "EWMA94 Gaussian", "B4 Gaussian", "A1 Student-t", "F3 selected"],
+    "VaR_tests": ["exceedance counts and rates", "Kupiec POF LR", "Christoffersen independence and conditional coverage, with transitions only between consecutive sessions inside one scoring fold", "pinball (quantile) loss"],
+    "ES_tests": ["FZ0 joint VaR-ES loss (Patton, Ziegel and Chen 2019)", "McNeil-Frey exceedance-residual bootstrap test", "Acerbi-Szekely Z2 by simulation under each model (secondary)"],
+    "degenerate_cases": "0 * log 0 = 0; independence LR reported as not defined when no exceedance-to-exceedance transition is possible",
+    "power_note": "~50 expected exceedances at 95%, ~10 at 99%"
+  },
+
+  "regimes_F6_outline": "reuse the unified D6-C definitions: outer-training trailing RV22 terciles with the D4 eligibility rule; retrospective extreme subset = realised target >= outer-training target 95th percentile (140 origins); verify membership against the tracked D4/D5 regime tables",
+
+  "physics_F4": "not designed in F0; separate design review required (positive link or log-variance GARCH-X, frozen policy for unobservable future features, no realised future features)",
+
+  "outputs": {
+    "code": ["python/finance/", "mathematica/finance/"],
+    "aggregate_tables_public": "results/tables/finance/",
+    "private_dated_forecasts": "results/tables/finance/private/ (git-ignored)",
+    "models": "results/models/finance/ (git-ignored via results/models/)",
+    "figures": "results/figures/finance/ (aggregate or synthetic content only)",
+    "docs": "docs/finance/"
+  },
+
+  "environment": {
+    "python": "3.13.3 (3.14.6 not installed on this machine)",
+    "requirements": "requirements-finance.txt (arch 9.0.0; numpy, scipy, pandas, statsmodels pinned to requirements.txt)",
+    "mathematica": "13.0.1 kernel via wolfram.exe -script (14.2 present but not activated)",
+    "seeds": {"synthetic": 20261211, "bootstrap": 42, "simulation": "20261211 + 100*fold + model_index"}
+  }
+}

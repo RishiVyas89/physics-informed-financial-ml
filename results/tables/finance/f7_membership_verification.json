@@ -1,0 +1,167 @@
+{
+ "kind_A_reconstruction": {
+  "D4_rule": {
+   "thresholds": [
+    {
+     "fold": 1,
+     "train_n": 1470,
+     "low_ceiling": 0.025752374861711433,
+     "medium_ceiling": 0.03749032539175964,
+     "retrospective_cutoff": 0.0333542361322362
+    },
+    {
+     "fold": 2,
+     "train_n": 1722,
+     "low_ceiling": 0.0257181581733167,
+     "medium_ceiling": 0.037506565280994435,
+     "retrospective_cutoff": 0.035672868017708324
+    },
+    {
+     "fold": 3,
+     "train_n": 1974,
+     "low_ceiling": 0.027079324325091532,
+     "medium_ceiling": 0.0409674562763778,
+     "retrospective_cutoff": 0.041615078316155275
+    },
+    {
+     "fold": 4,
+     "train_n": 2226,
+     "low_ceiling": 0.027854184301839332,
+     "medium_ceiling": 0.041482263495241034,
+     "retrospective_cutoff": 0.040628515899597054
+    }
+   ],
+   "counts": {
+    "low": 129,
+    "medium": 224,
+    "high": 655
+   },
+   "extreme": 140
+  },
+  "D5_rule": {
+   "thresholds": [
+    {
+     "fold": 1,
+     "train_n": 1489,
+     "low_ceiling": 0.0258174091319198,
+     "medium_ceiling": 0.03760265042505,
+     "retrospective_cutoff": 0.03329571829374064
+    },
+    {
+     "fold": 2,
+     "train_n": 1741,
+     "low_ceiling": 0.0257905191916198,
+     "medium_ceiling": 0.03760265042505,
+     "retrospective_cutoff": 0.0352458250987135
+    },
+    {
+     "fold": 3,
+     "train_n": 1993,
+     "low_ceiling": 0.0271162502613993,
+     "medium_ceiling": 0.0410035060548533,
+     "retrospective_cutoff": 0.04138461158614008
+    },
+    {
+     "fold": 4,
+     "train_n": 2245,
+     "low_ceiling": 0.027876138338057,
+     "medium_ceiling": 0.0414416677196107,
+     "retrospective_cutoff": 0.0405410757866961
+    }
+   ],
+   "counts": {
+    "low": 129,
+    "medium": 229,
+    "high": 650
+   },
+   "extreme": 140
+  },
+  "D4_rule_thresholds_vs_committed_d6c_max_abs": 7.632783294297951e-17,
+  "D4_rule_equals_F6_labels": true,
+  "D4_vs_D5_rule": {
+   "regime_disagreements": 5,
+   "transitions": {
+    "high->medium": 5
+   },
+   "extreme_disagreements": 0
+  }
+ },
+ "kind_B_archived_label_agreement": {
+  "D2": {
+   "rows": 20160,
+   "series": 20,
+   "labels_identical_across_series": true,
+   "target_bitwise_equal_snapshot": true,
+   "archived_counts": {
+    "low": 129,
+    "medium": 229,
+    "high": 650
+   },
+   "archived_extreme": 140,
+   "matched_rule": "D5_rule",
+   "regime_agreement_with_matched_rule": "1008/1008",
+   "extreme_agreement_with_matched_rule": "1008/1008",
+   "regime_agreement_with_other_rule": "1003/1008"
+  },
+  "D3": {
+   "rows": 1008,
+   "series": 1,
+   "labels_identical_across_series": true,
+   "target_bitwise_equal_snapshot": true,
+   "archived_counts": {
+    "low": 129,
+    "medium": 229,
+    "high": 650
+   },
+   "archived_extreme": 140,
+   "matched_rule": "D5_rule",
+   "regime_agreement_with_matched_rule": "1008/1008",
+   "extreme_agreement_with_matched_rule": "1008/1008",
+   "regime_agreement_with_other_rule": "1003/1008"
+  },
+  "D4": {
+   "rows": 9072,
+   "series": 9,
+   "labels_identical_across_series": true,
+   "target_bitwise_equal_snapshot": true,
+   "archived_counts": {
+    "low": 129,
+    "medium": 224,
+    "high": 655
+   },
+   "archived_extreme": 140,
+   "matched_rule": "D4_rule",
+   "regime_agreement_with_matched_rule": "1008/1008",
+   "extreme_agreement_with_matched_rule": "1008/1008",
+   "regime_agreement_with_other_rule": "1003/1008"
+  },
+  "D5": {
+   "rows": 6048,
+   "series": 6,
+   "labels_identical_across_series": true,
+   "target_bitwise_equal_snapshot": true,
+   "archived_counts": {
+    "low": 129,
+    "medium": 229,
+    "high": 650
+   },
+   "archived_extreme": 140,
+   "matched_rule": "D5_rule",
+   "regime_agreement_with_matched_rule": "1008/1008",
+   "extreme_agreement_with_matched_rule": "1008/1008",
+   "regime_agreement_with_other_rule": "1003/1008"
+  }
+ },
+ "archive_sha256_verified": {
+  "D2": "10a3142f0d88b094d46ff79408a7e52ec55ae231aff5b35c8d823659119bf596",
+  "D3": "9abbb39de3a670f618904e04987f3cdea88e4ee7bf89c0e237c14c9310eb8207",
+  "D4": "81b7e8ad6d9c20bff4eae218ff0a25814d0d9a36acbea05d7a0bfe9d94128d35",
+  "D5": "62994f3c145d795d72d88f4673a077887b86c50c107dba8f0d7a4a8a078bc07f"
+ },
+ "not_available": [
+  "Independent historical membership references outside the forecast archives (for example dated D6-C membership records): Researcher 1 is checking whether they exist. Kind B therefore compares with the labels embedded in the archives, which are the original per-origin records but not an independent second source.",
+  "The original per-origin XGBoost physics archives (results/tables/xgboost/physics/predictions.csv, fixed_predictions.csv): not in this checkout; Researcher 1 is checking availability. XGBoost regime statistics remain archived aggregates (robustness/regimes.csv).",
+  "Ridge physics configurations E1-E5: no per-origin archive in the handoffs; archived aggregates only."
+ ],
+ "all_checks_pass": true
+}

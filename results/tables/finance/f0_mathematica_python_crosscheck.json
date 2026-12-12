@@ -1,0 +1,45 @@
+{
+  "pass": true,
+  "n": 3000,
+  "estimates": {
+    "mathematica_own_qmle_sample_init": {
+      "omega": 0.0155938229,
+      "alpha": 0.0694977491,
+      "beta": 0.9129558092,
+      "persistence": 0.9824535583
+    },
+    "mathematica_EstimatedProcess": {
+      "omega": 0.0155919554,
+      "alpha": 0.0695118974,
+      "beta": 0.9129524817,
+      "persistence": 0.9824643791
+    },
+    "python_own_qmle_sample_init": {
+      "omega": 0.0155937886,
+      "alpha": 0.0694977147,
+      "beta": 0.9129558777,
+      "persistence": 0.9824535924
+    },
+    "python_own_qmle_arch_init": {
+      "omega": 0.0155856903,
+      "alpha": 0.0694819099,
+      "beta": 0.9129611399,
+      "persistence": 0.9824430498
+    },
+    "python_arch_package": {
+      "omega": 0.0155864583,
+      "alpha": 0.0694826763,
+      "beta": 0.9129595806,
+      "persistence": 0.9824422569
+    }
+  },
+  "gaps": {
+    "same_convention_wl_vs_python_max_abs": 6.850636735666882e-08,
+    "nll_python_at_wl_optimum_minus_python_optimum": -1.9099388737231493e-11,
+    "EstimatedProcess_vs_python_sample_init_max_abs": 1.4182712746890758e-05,
+    "python_own_arch_init_vs_arch_package_max_abs": 1.5593009036196648e-06,
+    "start_value_convention_effect_max_abs": 1.503836002622605e-05
+  },
+  "mathematica_version": "13.0.1 for Microsoft Windows (64-bit) (January 28, 2022)",
+  "interpretation": "Mathematica own-likelihood fit and Python own fit share the Gaussian likelihood and sigma2_0 = mean(eps^2); arch uses sigma2_0 = omega + (alpha+beta)*backcast. Differences between conventions are finite-sample start-value effects."
+}

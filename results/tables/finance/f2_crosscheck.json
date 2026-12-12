@@ -1,0 +1,183 @@
+{
+ "pass": true,
+ "mathematica_version": "13.0.1 for Microsoft Windows (64-bit) (January 28, 2022)",
+ "mathematica_checks_passed": 8,
+ "mathematica_checks_total": 8,
+ "data": "synthetic only",
+ "comparisons": [
+  {
+   "quantity": "B1_HV22: forecasts with Python's parameters (1008 origins, rel.)",
+   "max_gap": 8.881784197001252e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B2_EWMA94: forecasts with Python's parameters (1008 origins, rel.)",
+   "max_gap": 7.993605777301127e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B2_EWMA94: log-likelihood at Python's parameters (abs.)",
+   "max_gap": 9.094947017729282e-13,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  {
+   "quantity": "B2_EWMA94: own estimates, parameters (max rel.)",
+   "max_gap": 0.0,
+   "tolerance": 0.001,
+   "pass": true,
+   "per_fold": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "quantity": "B2_EWMA94: own estimates, |loglik difference| (abs.)",
+   "max_gap": 9.094947017729282e-13,
+   "tolerance": 0.0001,
+   "pass": true,
+   "mathematica_minus_python": [
+    -4.547473508864641e-13,
+    -9.094947017729282e-13,
+    -4.547473508864641e-13,
+    0.0
+   ]
+  },
+  {
+   "quantity": "B2_EWMA94: own estimates, forecasts (max rel.)",
+   "max_gap": 7.993605777301127e-15,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B2b_EWMA_ML: forecasts with Python's parameters (1008 origins, rel.)",
+   "max_gap": 7.993605777301127e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B2b_EWMA_ML: log-likelihood at Python's parameters (abs.)",
+   "max_gap": 0.0,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  {
+   "quantity": "B2b_EWMA_ML: own estimates, parameters (max rel.)",
+   "max_gap": 8.23891014758991e-09,
+   "tolerance": 0.001,
+   "pass": true,
+   "per_fold": [
+    1.5860017284989924e-09,
+    2.2032550022345554e-09,
+    8.23891014758991e-09,
+    5.349291277331748e-10
+   ]
+  },
+  {
+   "quantity": "B2b_EWMA_ML: own estimates, |loglik difference| (abs.)",
+   "max_gap": 4.547473508864641e-13,
+   "tolerance": 0.0001,
+   "pass": true,
+   "mathematica_minus_python": [
+    0.0,
+    0.0,
+    0.0,
+    4.547473508864641e-13
+   ]
+  },
+  {
+   "quantity": "B2b_EWMA_ML: own estimates, forecasts (max rel.)",
+   "max_gap": 4.041410428534675e-08,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B3_ARCH1_N: forecasts with Python's parameters (1008 origins, rel.)",
+   "max_gap": 5.329070518200751e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B3_ARCH1_N: log-likelihood at Python's parameters (abs.)",
+   "max_gap": 4.547473508864641e-13,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  {
+   "quantity": "B3_ARCH1_N: own estimates, parameters (max rel.)",
+   "max_gap": 0.00022142431299977019,
+   "tolerance": 0.001,
+   "pass": true,
+   "per_fold": [
+    3.93019667400021e-06,
+    0.00013082375246952377,
+    0.00022142431299977019,
+    0.00016505573325209996
+   ]
+  },
+  {
+   "quantity": "B3_ARCH1_N: own estimates, |loglik difference| (abs.)",
+   "max_gap": 4.227958925184794e-07,
+   "tolerance": 0.0001,
+   "pass": true,
+   "mathematica_minus_python": [
+    1.3301360013429075e-10,
+    1.33865796669852e-07,
+    4.227958925184794e-07,
+    2.797105480567552e-07
+   ]
+  },
+  {
+   "quantity": "B3_ARCH1_N: own estimates, forecasts (max rel.)",
+   "max_gap": 2.0155891617079646e-05,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N: forecasts with Python's parameters (1008 origins, rel.)",
+   "max_gap": 6.8833827526759706e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N: log-likelihood at Python's parameters (abs.)",
+   "max_gap": 4.547473508864641e-13,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N: own estimates, parameters (max rel.)",
+   "max_gap": 0.00015899621146652865,
+   "tolerance": 0.001,
+   "pass": true,
+   "per_fold": [
+    0.00015899621146652865,
+    1.1691713454165767e-05,
+    4.263532047753971e-05,
+    0.00014001083293648187
+   ]
+  },
+  {
+   "quantity": "B4_GARCH11_N: own estimates, |loglik difference| (abs.)",
+   "max_gap": 2.608207978482824e-07,
+   "tolerance": 0.0001,
+   "pass": true,
+   "mathematica_minus_python": [
+    1.2665987014770508e-07,
+    3.880359145114198e-09,
+    2.4454493541270494e-08,
+    2.608207978482824e-07
+   ]
+  },
+  {
+   "quantity": "B4_GARCH11_N: own estimates, forecasts (max rel.)",
+   "max_gap": 2.768805474961944e-05,
+   "tolerance": 0.001,
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+stream,model_id,subset,observable_at_origin,n,rmse,mae,qlike,qlike_floor_count,raw_negative_count,severe_under,mean_ratio,worst5pct_sq_share,provenance,rmse_rank,mae_rank,qlike_rank
+ML (D0-D6),Ridge/E0 Conventional,low,True,129,0.007547342421,0.005002777468,0.6680105614,0,0,17,0.8144117886,0.4766513892,"archived aggregate (robustness/regimes.csv), newly verified per origin",41,18,70
+ML (D0-D6),Ridge/E0 Conventional,medium,True,224,0.009984657542,0.006439815693,1.502021809,0,0,21,0.8840735196,0.647499775,"archived aggregate (robustness/regimes.csv), newly verified per origin",59,28,86
+ML (D0-D6),Ridge/E0 Conventional,high,True,655,0.01680478055,0.009650065404,0.6473816555,0,0,39,0.8727169053,0.7123451473,"archived aggregate (robustness/regimes.csv), newly verified per origin",17,2,56
+ML (D0-D6),Ridge/E0 Conventional,retrospective_extreme,False,140,0.03466430816,0.02508037672,3.782032559,0,0,45,0.6354357368,0.4942293767,"archived aggregate (robustness/regimes.csv), newly verified per origin",23,28,79
+ML (D0-D6),Ridge/E0 Conventional,retrospective_other,False,868,0.007313415963,0.005642185608,0.3654109145,0,0,32,0.9874425371,0.3376194753,per-origin computation (new),3,11,58
+ML (D0-D6),Ridge/E1 Absolute Hurst,low,True,129,0.00742500753,0.005089632067,0.5938377372,0,0,11,0.8483282086,0.4765947635,"archived aggregate (robustness/regimes.csv), newly verified per origin",32,26,55
+ML (D0-D6),Ridge/E1 Absolute Hurst,medium,True,224,0.009402291259,0.006454734568,0.7376403319,0,0,12,0.9806688496,0.5812819932,"archived aggregate (robustness/regimes.csv), newly verified per origin",9,30,25
+ML (D0-D6),Ridge/E1 Absolute Hurst,high,True,655,0.01684569706,0.01001142751,0.5200417005,0,0,33,0.9145959316,0.6943659053,"archived aggregate (robustness/regimes.csv), newly verified per origin",18,14,28
+ML (D0-D6),Ridge/E1 Absolute Hurst,retrospective_extreme,False,140,0.03382752565,0.02391685823,2.031998344,0,0,39,0.6599582488,0.5125410194,"archived aggregate (robustness/regimes.csv), newly verified per origin",18,23,35
+ML (D0-D6),Ridge/E1 Absolute Hurst,retrospective_other,False,868,0.007783520874,0.006119294872,0.3432995945,0,0,17,1.048892676,0.3123293272,per-origin computation (new),22,36,43
+ML (D0-D6),Ridge/E1 All Hurst,low,True,129,0.007518845544,0.005028761232,0.6563806532,0,0,15,0.7886500544,0.4736732388,"archived aggregate (robustness/regimes.csv), newly verified per origin",36,22,69
+ML (D0-D6),Ridge/E1 All Hurst,medium,True,224,0.00952455451,0.006330731124,0.8628853673,0,0,14,0.9323080616,0.6154038588,"archived aggregate (robustness/regimes.csv), newly verified per origin",23,20,44
+ML (D0-D6),Ridge/E1 All Hurst,high,True,655,0.01735175871,0.009856131607,0.591928906,0,0,36,0.872054112,0.7237104262,"archived aggregate (robustness/regimes.csv), newly verified per origin",26,10,42
+ML (D0-D6),Ridge/E1 All Hurst,retrospective_extreme,False,140,0.03556550929,0.02526621475,2.623190715,0,0,41,0.6260398045,0.5235385663,"archived aggregate (robustness/regimes.csv), newly verified per origin",33,31,49
+ML (D0-D6),Ridge/E1 All Hurst,retrospective_other,False,868,0.007415914982,0.005743421783,0.34380894,0,0,24,0.9989261005,0.3177853122,per-origin computation (new),10,16,44
+ML (D0-D6),Ridge/E1 Signed Hurst,low,True,129,0.007844095563,0.005154514415,0.835238627,0,0,21,0.7417832827,0.4763126706,"archived aggregate (robustness/regimes.csv), newly verified per origin",60,28,84
+ML (D0-D6),Ridge/E1 Signed Hurst,medium,True,224,0.01026355927,0.006523971598,2.082764346,0,0,25,0.8164349586,0.6552989733,"archived aggregate (robustness/regimes.csv), newly verified per origin",67,34,88
+ML (D0-D6),Ridge/E1 Signed Hurst,high,True,655,0.01752929442,0.009878511582,0.8276734081,0,0,54,0.8281949534,0.7222450723,"archived aggregate (robustness/regimes.csv), newly verified per origin",27,11,81
+ML (D0-D6),Ridge/E1 Signed Hurst,retrospective_extreme,False,140,0.03642099362,0.02646236954,5.161297689,0,0,51,0.6026613602,0.5042152069,"archived aggregate (robustness/regimes.csv), newly verified per origin",41,45,83
+ML (D0-D6),Ridge/E1 Signed Hurst,retrospective_other,False,868,0.007365625108,0.00563593934,0.4537205095,0,0,49,0.9290236199,0.3408191511,per-origin computation (new),6,10,69
+ML (D0-D6),Ridge/E2 Absolute PE,low,True,129,0.007248239217,0.004984127654,0.5478544802,0,0,16,0.8623893182,0.4538165534,"archived aggregate (robustness/regimes.csv), newly verified per origin",17,15,37
+ML (D0-D6),Ridge/E2 Absolute PE,medium,True,224,0.009983097286,0.00653784069,1.346289971,0,0,19,0.9147666114,0.6388873252,"archived aggregate (robustness/regimes.csv), newly verified per origin",58,35,83
+ML (D0-D6),Ridge/E2 Absolute PE,high,True,655,0.0168694738,0.009722656166,0.5728442834,0,0,37,0.9206633585,0.7105079366,"archived aggregate (robustness/regimes.csv), newly verified per origin",20,5,37
+ML (D0-D6),Ridge/E2 Absolute PE,retrospective_extreme,False,140,0.03433968095,0.02419375806,3.253765507,0,0,43,0.6560257113,0.5129594625,"archived aggregate (robustness/regimes.csv), newly verified per origin",20,25,65
+ML (D0-D6),Ridge/E2 Absolute PE,retrospective_other,False,868,0.007620841674,0.005862491294,0.3363225991,0,0,29,1.045360526,0.3653827512,per-origin computation (new),17,22,35
+ML (D0-D6),Ridge/E2 All PE,low,True,129,0.007516385486,0.005990285308,0.4438218561,0,0,4,1.080314459,0.3386193577,"archived aggregate (robustness/regimes.csv), newly verified per origin",35,63,4
+ML (D0-D6),Ridge/E2 All PE,medium,True,224,0.01012315225,0.007522862289,0.7694934877,0,0,16,1.074778324,0.5038219818,"archived aggregate (robustness/regimes.csv), newly verified per origin",64,72,31
+ML (D0-D6),Ridge/E2 All PE,high,True,655,0.01768885972,0.01026266234,0.5002136055,0,0,37,0.9329674689,0.7069299864,"archived aggregate (robustness/regimes.csv), newly verified per origin",29,26,23
+ML (D0-D6),Ridge/E2 All PE,retrospective_extreme,False,140,0.03592282671,0.025489757,2.030080817,0,0,48,0.635211094,0.5328634142,"archived aggregate (robustness/regimes.csv), newly verified per origin",34,35,34
+ML (D0-D6),Ridge/E2 All PE,retrospective_other,False,868,0.007925844718,0.006464684115,0.3145716104,0,0,9,1.128322361,0.2971139878,per-origin computation (new),30,48,15
+ML (D0-D6),Ridge/E2 Signed PE,low,True,129,0.007342891917,0.005287801146,0.5780684059,0,0,10,0.930061906,0.4730863336,"archived aggregate (robustness/regimes.csv), newly verified per origin",23,33,51
+ML (D0-D6),Ridge/E2 Signed PE,medium,True,224,0.01000137009,0.00672593742,1.336010185,0,0,17,0.9204945366,0.6276424238,"archived aggregate (robustness/regimes.csv), newly verified per origin",60,41,82
+ML (D0-D6),Ridge/E2 Signed PE,high,True,655,0.01754235338,0.009899089043,0.6169049822,0,0,39,0.8731451399,0.7297751089,"archived aggregate (robustness/regimes.csv), newly verified per origin",28,12,49
+ML (D0-D6),Ridge/E2 Signed PE,retrospective_extreme,False,140,0.03615129527,0.02548437288,3.317082802,0,0,43,0.6320929796,0.5278823909,"archived aggregate (robustness/regimes.csv), newly verified per origin",38,34,69
+ML (D0-D6),Ridge/E2 Signed PE,retrospective_other,False,868,0.007433203599,0.005881137615,0.3611961715,0,0,23,1.010018519,0.3273373268,per-origin computation (new),11,24,57
+ML (D0-D6),Ridge/E3 Absolute Physics,low,True,129,0.007662890032,0.005329941105,0.8104339458,0,0,17,0.8234789672,0.4776579559,"archived aggregate (robustness/regimes.csv), newly verified per origin",51,34,83
+ML (D0-D6),Ridge/E3 Absolute Physics,medium,True,224,0.00945356918,0.006511381517,0.8166089173,0,0,22,0.9420471482,0.5720440654,"archived aggregate (robustness/regimes.csv), newly verified per origin",17,33,38
+ML (D0-D6),Ridge/E3 Absolute Physics,high,True,655,0.01662121593,0.009788374803,0.4339772379,0,0,24,0.9649609993,0.7032261967,"archived aggregate (robustness/regimes.csv), newly verified per origin",11,6,13
+ML (D0-D6),Ridge/E3 Absolute Physics,retrospective_extreme,False,140,0.0330610151,0.02257090011,1.709653056,0,0,34,0.6868203284,0.5394092064,"archived aggregate (robustness/regimes.csv), newly verified per origin",15,10,27
+ML (D0-D6),Ridge/E3 Absolute Physics,retrospective_other,False,868,0.007997903965,0.006218400165,0.3829147921,0,0,29,1.083705036,0.3523721162,per-origin computation (new),35,39,61
+ML (D0-D6),Ridge/E3 All Physics,low,True,129,0.007135339264,0.005063576785,0.5234344874,0,0,11,0.90882345,0.4648355348,"archived aggregate (robustness/regimes.csv), newly verified per origin",9,24,30
+ML (D0-D6),Ridge/E3 All Physics,medium,True,224,0.009542173974,0.006952033781,0.7473151354,0,0,17,1.00860088,0.4968072473,"archived aggregate (robustness/regimes.csv), newly verified per origin",25,53,27
+ML (D0-D6),Ridge/E3 All Physics,high,True,655,0.0179348962,0.01040724527,0.4675968155,0,0,27,0.9899603535,0.7115074964,"archived aggregate (robustness/regimes.csv), newly verified per origin",31,33,20
+ML (D0-D6),Ridge/E3 All Physics,retrospective_extreme,False,140,0.03511119405,0.02279548354,1.637628954,0,0,36,0.6934474897,0.5916514937,"archived aggregate (robustness/regimes.csv), newly verified per origin",27,12,26
+ML (D0-D6),Ridge/E3 All Physics,retrospective_other,False,868,0.008657584544,0.006723312127,0.3593657832,0,0,19,1.133380847,0.3575381461,per-origin computation (new),55,56,55
+ML (D0-D6),Ridge/E4 All Diffusion,low,True,129,0.007854587614,0.005333653554,0.790275464,0,0,17,0.7836777307,0.4506646516,"archived aggregate (robustness/regimes.csv), newly verified per origin",62,35,81
+ML (D0-D6),Ridge/E4 All Diffusion,medium,True,224,0.009960065849,0.006422777397,1.245903352,0,0,19,0.9036573821,0.6364746509,"archived aggregate (robustness/regimes.csv), newly verified per origin",57,26,79
+ML (D0-D6),Ridge/E4 All Diffusion,high,True,655,0.01704011068,0.009642269873,0.5956393559,0,0,38,0.876718208,0.7215745325,"archived aggregate (robustness/regimes.csv), newly verified per origin",21,1,44
+ML (D0-D6),Ridge/E4 All Diffusion,retrospective_extreme,False,140,0.03518522979,0.0251979386,3.28565324,0,0,46,0.6341888585,0.5093171216,"archived aggregate (robustness/regimes.csv), newly verified per origin",28,30,68
+ML (D0-D6),Ridge/E4 All Diffusion,retrospective_other,False,868,0.007362355368,0.005662118442,0.3585025464,0,0,28,0.993640197,0.330424043,per-origin computation (new),5,12,54
+ML (D0-D6),Ridge/E4 Centered Diffusion,low,True,129,0.007530809671,0.005024228524,0.6456162905,0,0,16,0.8165993834,0.4657045944,"archived aggregate (robustness/regimes.csv), newly verified per origin",38,20,66
+ML (D0-D6),Ridge/E4 Centered Diffusion,medium,True,224,0.009935022981,0.006444290332,1.320909252,0,0,18,0.90743756,0.6416658776,"archived aggregate (robustness/regimes.csv), newly verified per origin",55,29,81
+ML (D0-D6),Ridge/E4 Centered Diffusion,high,True,655,0.01685216753,0.009652404111,0.6109344202,0,0,36,0.8803665379,0.7143485568,"archived aggregate (robustness/regimes.csv), newly verified per origin",19,3,47
+ML (D0-D6),Ridge/E4 Centered Diffusion,retrospective_extreme,False,140,0.03470899572,0.02496962135,3.412308086,0,0,44,0.6387265542,0.4989548567,"archived aggregate (robustness/regimes.csv), newly verified per origin",25,27,74
+ML (D0-D6),Ridge/E4 Centered Diffusion,retrospective_other,False,868,0.007341482236,0.005666156933,0.3474736027,0,0,26,1.000054822,0.3344809247,per-origin computation (new),4,13,47
+ML (D0-D6),Ridge/E4 Raw Diffusion,low,True,129,0.00737374215,0.005043327517,0.5746345686,0,0,15,0.8584753012,0.4625962131,"archived aggregate (robustness/regimes.csv), newly verified per origin",28,23,50
+ML (D0-D6),Ridge/E4 Raw Diffusion,medium,True,224,0.009859610064,0.006496234841,1.193533468,0,0,17,0.9365846544,0.6327228126,"archived aggregate (robustness/regimes.csv), newly verified per origin",48,32,74
+ML (D0-D6),Ridge/E4 Raw Diffusion,high,True,655,0.01677561363,0.00967142981,0.5810656663,0,0,36,0.8884491266,0.711054336,"archived aggregate (robustness/regimes.csv), newly verified per origin",16,4,40
+ML (D0-D6),Ridge/E4 Raw Diffusion,retrospective_extreme,False,140,0.03440597798,0.0246529809,3.092561895,0,0,44,0.6465039213,0.5006104751,"archived aggregate (robustness/regimes.csv), newly verified per origin",21,26,61
+ML (D0-D6),Ridge/E4 Raw Diffusion,retrospective_other,False,868,0.007389148136,0.005747828403,0.3330860626,0,0,24,1.016491231,0.3295127605,per-origin computation (new),9,17,30
+ML (D0-D6),Ridge/E5 Absolute + Centered,low,True,129,0.007475423042,0.005012487594,0.6350545414,0,0,14,0.8097409242,0.4928739707,"archived aggregate (robustness/regimes.csv), newly verified per origin",33,19,63
+ML (D0-D6),Ridge/E5 Absolute + Centered,medium,True,224,0.009438893153,0.006422073067,0.7627805248,0,0,14,0.9634796928,0.5812049341,"archived aggregate (robustness/regimes.csv), newly verified per origin",16,25,29
+ML (D0-D6),Ridge/E5 Absolute + Centered,high,True,655,0.01674700481,0.009814670249,0.4388362438,0,0,23,0.9653317587,0.7074181114,"archived aggregate (robustness/regimes.csv), newly verified per origin",15,8,14
+ML (D0-D6),Ridge/E5 Absolute + Centered,retrospective_extreme,False,140,0.0334676539,0.02293600028,1.852027864,0,0,35,0.677316365,0.540264324,"archived aggregate (robustness/regimes.csv), newly verified per origin",17,13,31
+ML (D0-D6),Ridge/E5 Absolute + Centered,retrospective_other,False,868,0.007891583817,0.006109129309,0.3236621106,0,0,16,1.092005211,0.3479378509,per-origin computation (new),28,35,25
+ML (D0-D6),Ridge/E5 Absolute + Diffusion,low,True,129,0.007542026536,0.005025846326,0.6404511444,0,0,15,0.8064144281,0.4915663726,"archived aggregate (robustness/regimes.csv), newly verified per origin",40,21,65
+ML (D0-D6),Ridge/E5 Absolute + Diffusion,medium,True,224,0.009473087226,0.006822562198,0.644450701,0,0,12,1.020961356,0.503396279,"archived aggregate (robustness/regimes.csv), newly verified per origin",19,48,13
+ML (D0-D6),Ridge/E5 Absolute + Diffusion,high,True,655,0.01714867863,0.010429826,0.4441198149,0,0,25,0.9996338763,0.6716312763,"archived aggregate (robustness/regimes.csv), newly verified per origin",23,35,15
+ML (D0-D6),Ridge/E5 Absolute + Diffusion,retrospective_extreme,False,140,0.03306327342,0.02204608807,1.537320755,0,0,36,0.7110792032,0.5517249313,"archived aggregate (robustness/regimes.csv), newly verified per origin",16,6,23
+ML (D0-D6),Ridge/E5 Absolute + Diffusion,retrospective_other,False,868,0.008786691729,0.006822202547,0.3486736494,0,0,16,1.127467782,0.3288191088,per-origin computation (new),58,61,49
+ML (D0-D6),Ridge/E5 Absolute + Raw,low,True,129,0.007644781815,0.0053554336,0.7991647856,0,0,16,0.8329444826,0.4754101338,"archived aggregate (robustness/regimes.csv), newly verified per origin",48,38,82
+ML (D0-D6),Ridge/E5 Absolute + Raw,medium,True,224,0.009432891749,0.006649949294,0.7651133525,0,0,21,0.9635400431,0.5470201326,"archived aggregate (robustness/regimes.csv), newly verified per origin",14,36,30
+ML (D0-D6),Ridge/E5 Absolute + Raw,high,True,655,0.01669805793,0.009920834735,0.4213896802,0,0,23,0.9865817,0.6932634712,"archived aggregate (robustness/regimes.csv), newly verified per origin",13,13,12
+ML (D0-D6),Ridge/E5 Absolute + Raw,retrospective_extreme,False,140,0.03277556352,0.02203909949,1.530784343,0,0,33,0.7048928721,0.5453150248,"archived aggregate (robustness/regimes.csv), newly verified per origin",14,5,21
+ML (D0-D6),Ridge/E5 Absolute + Raw,retrospective_other,False,868,0.0082938341,0.006443677879,0.3873019364,0,0,27,1.105750591,0.3543015325,per-origin computation (new),41,46,63
+ML (D0-D6),Ridge/E5 All Physics,low,True,129,0.007190712622,0.005347267483,0.4531627845,0,0,8,0.978857481,0.422647003,"archived aggregate (robustness/regimes.csv), newly verified per origin",14,37,6
+ML (D0-D6),Ridge/E5 All Physics,medium,True,224,0.009850565077,0.00771933983,0.6388055328,0,0,9,1.12526486,0.4169640469,"archived aggregate (robustness/regimes.csv), newly verified per origin",46,73,12
+ML (D0-D6),Ridge/E5 All Physics,high,True,655,0.01828394316,0.01086696144,0.4485178291,0,0,20,1.059029266,0.6834662418,"archived aggregate (robustness/regimes.csv), newly verified per origin",34,56,16
+ML (D0-D6),Ridge/E5 All Physics,retrospective_extreme,False,140,0.03469918573,0.02193246943,1.460298322,0,0,31,0.7287334947,0.6063118666,"archived aggregate (robustness/regimes.csv), newly verified per origin",24,3,18
+ML (D0-D6),Ridge/E5 All Physics,retrospective_other,False,868,0.009528586151,0.007449589456,0.3351242529,0,0,6,1.229673003,0.3471452611,per-origin computation (new),72,73,32
+ML (D0-D6),XGB/tuned/X1,low,True,129,0.007582807916,0.00499400588,0.7296114886,0,0,16,0.7750107804,0.480247438,"archived aggregate (robustness/regimes.csv), newly verified per origin",45,17,76
+ML (D0-D6),XGB/tuned/X1,medium,True,224,0.009732558228,0.006204791528,1.015329752,0,0,17,0.8795789254,0.649446063,"archived aggregate (robustness/regimes.csv), newly verified per origin",39,9,66
+ML (D0-D6),XGB/tuned/X1,high,True,655,0.01928893103,0.01016364753,0.6621417361,0,0,42,0.8536730644,0.7526849541,"archived aggregate (robustness/regimes.csv), newly verified per origin",43,21,60
+ML (D0-D6),XGB/tuned/X1,retrospective_extreme,False,140,0.03982225285,0.02795137128,3.330369883,0,0,50,0.6046632895,0.5976207377,"archived aggregate (robustness/regimes.csv), newly verified per origin",61,61,70
+ML (D0-D6),XGB/tuned/X1,retrospective_other,False,868,0.007614167068,0.005504720294,0.3329548387,0,0,25,0.9751759117,0.4327008541,per-origin computation (new),15,5,29
+ML (D0-D6),XGB/tuned/X10,low,True,129,0.007755571248,0.005449610269,0.4774677894,0,0,7,0.9975146548,0.3769352301,"archived aggregate (robustness/regimes.csv), newly verified per origin",54,46,12
+ML (D0-D6),XGB/tuned/X10,medium,True,224,0.01035158706,0.007323786598,0.8874957516,0,0,16,1.038457018,0.5244198206,"archived aggregate (robustness/regimes.csv), newly verified per origin",68,66,49
+ML (D0-D6),XGB/tuned/X10,high,True,655,0.01981061734,0.01017664947,0.7212484163,0,0,34,0.9393069271,0.7836513863,"archived aggregate (robustness/regimes.csv), newly verified per origin",58,22,71
+ML (D0-D6),XGB/tuned/X10,retrospective_extreme,False,140,0.0406918186,0.02697596188,3.473659704,0,0,48,0.6157025441,0.629340837,"archived aggregate (robustness/regimes.csv), newly verified per origin",74,51,75
+ML (D0-D6),XGB/tuned/X10,retrospective_other,False,868,0.008104181794,0.006028339477,0.2839835799,0,0,9,1.128724054,0.3750239006,per-origin computation (new),37,29,3
+ML (D0-D6),XGB/tuned/X2,low,True,129,0.007561816431,0.005747131298,0.5566710266,0,0,8,1.013322461,0.4594106239,"archived aggregate (robustness/regimes.csv), newly verified per origin",43,58,40
+ML (D0-D6),XGB/tuned/X2,medium,True,224,0.009855566832,0.006271377962,1.10908864,0,0,24,0.8228975541,0.6424836776,"archived aggregate (robustness/regimes.csv), newly verified per origin",47,16,72
+ML (D0-D6),XGB/tuned/X2,high,True,655,0.01966706466,0.01058653908,0.7575134044,0,0,50,0.813604772,0.7360450426,"archived aggregate (robustness/regimes.csv), newly verified per origin",53,40,76
+ML (D0-D6),XGB/tuned/X2,retrospective_extreme,False,140,0.04044463811,0.02866738291,3.617934695,0,0,53,0.5906522813,0.5850253997,"archived aggregate (robustness/regimes.csv), newly verified per origin",70,67,78
+ML (D0-D6),XGB/tuned/X2,retrospective_other,False,868,0.007849098311,0.00583746324,0.3570355304,0,0,29,0.9487755984,0.4052149095,per-origin computation (new),26,20,53
+ML (D0-D6),XGB/tuned/X3,low,True,129,0.007290801366,0.005601685607,0.4680394261,0,0,9,1.031969884,0.4543081481,"archived aggregate (robustness/regimes.csv), newly verified per origin",19,53,9
+ML (D0-D6),XGB/tuned/X3,medium,True,224,0.009233050248,0.006130013237,0.7027617172,0,0,16,0.9299132864,0.6005563998,"archived aggregate (robustness/regimes.csv), newly verified per origin",5,3,23
+ML (D0-D6),XGB/tuned/X3,high,True,655,0.01863022878,0.01012735108,0.5707115348,0,0,33,0.8586364802,0.7440356693,"archived aggregate (robustness/regimes.csv), newly verified per origin",36,18,35
+ML (D0-D6),XGB/tuned/X3,retrospective_extreme,False,140,0.0382624873,0.02666222535,2.332999002,0,0,47,0.6086573717,0.6007890905,"archived aggregate (robustness/regimes.csv), newly verified per origin",49,46,40
+ML (D0-D6),XGB/tuned/X3,retrospective_other,False,868,0.007461989925,0.005756271674,0.3052902139,0,0,11,1.017771989,0.3632750401,per-origin computation (new),12,18,9
+ML (D0-D6),XGB/tuned/X4,low,True,129,0.009893902836,0.006946973743,0.5481718458,0,0,6,1.144711856,0.3151009011,"archived aggregate (robustness/regimes.csv), newly verified per origin",86,82,38
+ML (D0-D6),XGB/tuned/X4,medium,True,224,0.01153367408,0.008006550519,0.943457206,0,0,15,1.055881461,0.4442318694,"archived aggregate (robustness/regimes.csv), newly verified per origin",78,75,56
+ML (D0-D6),XGB/tuned/X4,high,True,655,0.01979994704,0.01079841882,0.6637055612,0,0,38,0.9166011897,0.7312261425,"archived aggregate (robustness/regimes.csv), newly verified per origin",57,54,61
+ML (D0-D6),XGB/tuned/X4,retrospective_extreme,False,140,0.04006764273,0.0277368831,3.041439576,0,0,50,0.6055863888,0.6053325584,"archived aggregate (robustness/regimes.csv), newly verified per origin",67,57,60
+ML (D0-D6),XGB/tuned/X4,retrospective_other,False,868,0.009261439021,0.006773534128,0.3352237144,0,0,9,1.12682105,0.3990563727,per-origin computation (new),69,57,33
+ML (D0-D6),XGB/tuned/X5,low,True,129,0.00739522837,0.005125147702,0.5392078872,0,0,12,0.8970869201,0.4361926207,"archived aggregate (robustness/regimes.csv), newly verified per origin",30,27,33
+ML (D0-D6),XGB/tuned/X5,medium,True,224,0.00973225296,0.006351128383,0.947945466,0,0,18,0.9251973143,0.6390589084,"archived aggregate (robustness/regimes.csv), newly verified per origin",38,21,57
+ML (D0-D6),XGB/tuned/X5,high,True,655,0.01968964611,0.01014547222,0.6939725073,0,0,43,0.8767532515,0.7596080218,"archived aggregate (robustness/regimes.csv), newly verified per origin",54,20,65
+ML (D0-D6),XGB/tuned/X5,retrospective_extreme,False,140,0.04064124933,0.02831946914,3.500150301,0,0,54,0.5886128685,0.600085795,"archived aggregate (robustness/regimes.csv), newly verified per origin",72,63,77
+ML (D0-D6),XGB/tuned/X5,retrospective_other,False,868,0.007662505301,0.005488888752,0.2839038618,0,0,19,1.033425375,0.4579647034,per-origin computation (new),20,4,2
+ML (D0-D6),XGB/tuned/X6,low,True,129,0.006890940161,0.00490291415,0.4683029343,0,0,10,0.920323409,0.4264595623,"archived aggregate (robustness/regimes.csv), newly verified per origin",3,8,10
+ML (D0-D6),XGB/tuned/X6,medium,True,224,0.009485344436,0.00604783408,0.8588645901,0,0,18,0.9137516557,0.6473377312,"archived aggregate (robustness/regimes.csv), newly verified per origin",20,1,43
+ML (D0-D6),XGB/tuned/X6,high,True,655,0.01970561608,0.01059326571,0.7242986102,0,0,39,0.828723376,0.7420320477,"archived aggregate (robustness/regimes.csv), newly verified per origin",56,41,73
+ML (D0-D6),XGB/tuned/X6,retrospective_extreme,False,140,0.04045778224,0.02861341979,3.26538556,0,0,50,0.5822754033,0.5923762853,"archived aggregate (robustness/regimes.csv), newly verified per origin",71,66,66
+ML (D0-D6),XGB/tuned/X6,retrospective_other,False,868,0.007700219262,0.005668088744,0.3111271406,0,0,17,0.9801630697,0.4108336176,per-origin computation (new),21,14,12
+ML (D0-D6),XGB/tuned/X7,low,True,129,0.00693708336,0.004850300641,0.4885081952,0,0,13,0.8907588515,0.4216101428,"archived aggregate (robustness/regimes.csv), newly verified per origin",5,5,18
+ML (D0-D6),XGB/tuned/X7,medium,True,224,0.009562128676,0.006233179824,0.8652694196,0,0,17,0.9350866824,0.6338212226,"archived aggregate (robustness/regimes.csv), newly verified per origin",26,13,45
+ML (D0-D6),XGB/tuned/X7,high,True,655,0.01963073371,0.01045605381,0.695613349,0,0,37,0.8555911581,0.742766111,"archived aggregate (robustness/regimes.csv), newly verified per origin",52,37,66
+ML (D0-D6),XGB/tuned/X7,retrospective_extreme,False,140,0.04016954839,0.02793619661,3.203203647,0,0,49,0.6045713203,0.6017952367,"archived aggregate (robustness/regimes.csv), newly verified per origin",68,60,64
+ML (D0-D6),XGB/tuned/X7,retrospective_other,False,868,0.007828867947,0.005713788924,0.3041660601,0,0,18,1.001992056,0.4266975905,per-origin computation (new),24,15,8
+ML (D0-D6),XGB/tuned/X8,low,True,129,0.009313777951,0.006627810958,0.5466049411,0,0,6,1.114767921,0.3171163876,"archived aggregate (robustness/regimes.csv), newly verified per origin",80,80,36
+ML (D0-D6),XGB/tuned/X8,medium,True,224,0.01059697884,0.007266243788,0.7945656531,0,0,16,1.053661898,0.4882410296,"archived aggregate (robustness/regimes.csv), newly verified per origin",72,63,34
+ML (D0-D6),XGB/tuned/X8,high,True,655,0.0198344645,0.01076422033,0.6349225825,0,0,36,0.9483929605,0.7389253778,"archived aggregate (robustness/regimes.csv), newly verified per origin",59,53,54
+ML (D0-D6),XGB/tuned/X8,retrospective_extreme,False,140,0.03988756176,0.02734234684,2.82059808,0,0,50,0.6096493691,0.6129445321,"archived aggregate (robustness/regimes.csv), newly verified per origin",62,53,55
+ML (D0-D6),XGB/tuned/X8,retrospective_other,False,868,0.009062191986,0.006572882465,0.3104669401,0,0,8,1.158453571,0.4306949821,per-origin computation (new),66,52,11
+ML (D0-D6),XGB/tuned/X9,low,True,129,0.009438262624,0.00820295256,0.5732245872,0,0,2,1.351899688,0.1821319358,"archived aggregate (robustness/regimes.csv), newly verified per origin",83,86,44
+ML (D0-D6),XGB/tuned/X9,medium,True,224,0.009911420298,0.007225567164,0.7445004938,0,0,14,1.083695948,0.4850461876,"archived aggregate (robustness/regimes.csv), newly verified per origin",51,62,26
+ML (D0-D6),XGB/tuned/X9,high,True,655,0.01949444078,0.01041252466,0.6457938533,0,0,28,0.9748057796,0.7759687528,"archived aggregate (robustness/regimes.csv), newly verified per origin",47,34,55
+ML (D0-D6),XGB/tuned/X9,retrospective_extreme,False,140,0.03952475009,0.02565733302,2.732733942,0,0,38,0.6282694907,0.6466725146,"archived aggregate (robustness/regimes.csv), newly verified per origin",57,38,52
+ML (D0-D6),XGB/tuned/X9,retrospective_other,False,868,0.00856725104,0.00680286285,0.3238782309,0,0,6,1.212449704,0.318031598,per-origin computation (new),50,58,26
+ML (D0-D6),XGB/fixed/X1,low,True,129,0.007527357593,0.004886578857,0.7002170389,0,0,16,0.7812913839,0.4840251475,"archived aggregate (robustness/regimes.csv), newly verified per origin",37,7,74
+ML (D0-D6),XGB/fixed/X1,medium,True,224,0.009702701414,0.006213650128,0.9665687438,0,0,18,0.8751853042,0.6462001284,"archived aggregate (robustness/regimes.csv), newly verified per origin",35,10,58
+ML (D0-D6),XGB/fixed/X1,high,True,655,0.01926742018,0.01019641408,0.620427119,0,0,38,0.847797689,0.7453292751,"archived aggregate (robustness/regimes.csv), newly verified per origin",42,24,50
+ML (D0-D6),XGB/fixed/X1,retrospective_extreme,False,140,0.03971651394,0.02842112088,3.095624858,0,0,48,0.5858008045,0.5757846954,"archived aggregate (robustness/regimes.csv), newly verified per origin",60,65,62
+ML (D0-D6),XGB/fixed/X1,retrospective_other,False,868,0.007644077465,0.005440000689,0.3223867276,0,0,24,0.977433222,0.4530557451,per-origin computation (new),19,2,24
+ML (D0-D6),XGB/fixed/X10,low,True,129,0.007014718743,0.005226990835,0.4246674551,0,0,4,1.00393286,0.4461456314,"archived aggregate (robustness/regimes.csv), newly verified per origin",7,31,3
+ML (D0-D6),XGB/fixed/X10,medium,True,224,0.00965994571,0.006426101602,0.8871034827,0,0,16,0.961529343,0.6258063776,"archived aggregate (robustness/regimes.csv), newly verified per origin",27,27,48
+ML (D0-D6),XGB/fixed/X10,high,True,655,0.01996213163,0.01053041066,0.6845823437,0,0,32,0.9416960798,0.7686545816,"archived aggregate (robustness/regimes.csv), newly verified per origin",61,39,64
+ML (D0-D6),XGB/fixed/X10,retrospective_extreme,False,140,0.04096637394,0.02746467342,3.330776831,0,0,44,0.586541031,0.6163853325,"archived aggregate (robustness/regimes.csv), newly verified per origin",76,55,71
+ML (D0-D6),XGB/fixed/X10,retrospective_other,False,868,0.007836515485,0.005951720365,0.271412397,0,0,8,1.130277346,0.4026391677,per-origin computation (new),25,26,1
+ML (D0-D6),XGB/fixed/X2,low,True,129,0.007208269686,0.004991998538,0.5424777996,0,0,9,0.8936364876,0.5272349532,"archived aggregate (robustness/regimes.csv), newly verified per origin",15,16,35
+ML (D0-D6),XGB/fixed/X2,medium,True,224,0.00971843543,0.006162246635,0.9914963441,0,0,21,0.8368956321,0.6406481893,"archived aggregate (robustness/regimes.csv), newly verified per origin",36,4,63
+ML (D0-D6),XGB/fixed/X2,high,True,655,0.01970261206,0.01060829352,0.6958625342,0,0,49,0.8245325872,0.7401382459,"archived aggregate (robustness/regimes.csv), newly verified per origin",55,42,67
+ML (D0-D6),XGB/fixed/X2,retrospective_extreme,False,140,0.04068384132,0.02917727224,3.274892049,0,0,53,0.5575841294,0.5709883757,"archived aggregate (robustness/regimes.csv), newly verified per origin",73,70,67
+ML (D0-D6),XGB/fixed/X2,retrospective_other,False,868,0.007620079541,0.005631250227,0.3333869703,0,0,26,0.9681578914,0.4081979708,per-origin computation (new),16,9,31
+ML (D0-D6),XGB/fixed/X3,low,True,129,0.007558154491,0.005842553894,0.5199448758,0,0,10,1.040357569,0.4480922336,"archived aggregate (robustness/regimes.csv), newly verified per origin",42,61,28
+ML (D0-D6),XGB/fixed/X3,medium,True,224,0.009215778705,0.006094437962,0.6974342372,0,0,14,0.9316631363,0.6059813173,"archived aggregate (robustness/regimes.csv), newly verified per origin",3,2,22
+ML (D0-D6),XGB/fixed/X3,high,True,655,0.0187811199,0.0106287691,0.556210889,0,0,43,0.8719877021,0.7152082877,"archived aggregate (robustness/regimes.csv), newly verified per origin",38,45,30
+ML (D0-D6),XGB/fixed/X3,retrospective_extreme,False,140,0.03813402392,0.02722841653,2.227571083,0,0,50,0.5896665107,0.5756752224,"archived aggregate (robustness/regimes.csv), newly verified per origin",48,52,38
+ML (D0-D6),XGB/fixed/X3,retrospective_other,False,868,0.007876025984,0.006069941245,0.3176916345,0,0,17,1.044258924,0.3762501866,per-origin computation (new),27,34,19
+ML (D0-D6),XGB/fixed/X4,low,True,129,0.008076882809,0.005917448624,0.4583321568,0,0,5,1.070565705,0.3103730551,"archived aggregate (robustness/regimes.csv), newly verified per origin",71,62,8
+ML (D0-D6),XGB/fixed/X4,medium,True,224,0.01036322146,0.007146798032,0.9216393865,0,0,15,0.9930320685,0.5455522973,"archived aggregate (robustness/regimes.csv), newly verified per origin",69,59,53
+ML (D0-D6),XGB/fixed/X4,high,True,655,0.01919107993,0.01004266553,0.5869787172,0,0,33,0.9344097559,0.762873271,"archived aggregate (robustness/regimes.csv), newly verified per origin",40,16,41
+ML (D0-D6),XGB/fixed/X4,retrospective_extreme,False,140,0.03968880735,0.02692742514,2.869070902,0,0,45,0.5943409385,0.6210388919,"archived aggregate (robustness/regimes.csv), newly verified per origin",59,50,57
+ML (D0-D6),XGB/fixed/X4,retrospective_other,False,868,0.007827262975,0.00595891709,0.2861442446,0,0,8,1.131822073,0.3488585561,per-origin computation (new),23,27,4
+ML (D0-D6),XGB/fixed/X5,low,True,129,0.00902902536,0.006434275117,0.6707761791,0,0,11,1.00508166,0.29824066,"archived aggregate (robustness/regimes.csv), newly verified per origin",79,75,71
+ML (D0-D6),XGB/fixed/X5,medium,True,224,0.01090483068,0.007424561533,1.047063639,0,0,20,0.9952755037,0.5133699834,"archived aggregate (robustness/regimes.csv), newly verified per origin",75,69,68
+ML (D0-D6),XGB/fixed/X5,high,True,655,0.02026559379,0.01086095075,0.6978736294,0,0,35,0.9323715762,0.7494978944,"archived aggregate (robustness/regimes.csv), newly verified per origin",65,55,68
+ML (D0-D6),XGB/fixed/X5,retrospective_extreme,False,140,0.04129945286,0.02902314542,3.47549316,0,0,46,0.5737968352,0.583415807,"archived aggregate (robustness/regimes.csv), newly verified per origin",78,69,76
+ML (D0-D6),XGB/fixed/X5,retrospective_other,False,868,0.008809820412,0.006386872877,0.3359568745,0,0,20,1.133057962,0.4074838643,per-origin computation (new),59,42,34
+ML (D0-D6),XGB/fixed/X6,low,True,129,0.006923568711,0.004781887236,0.4807251572,0,0,12,0.8922054838,0.4540443084,"archived aggregate (robustness/regimes.csv), newly verified per origin",4,2,14
+ML (D0-D6),XGB/fixed/X6,medium,True,224,0.009663945019,0.006297987505,0.8846353391,0,0,17,0.9182041986,0.6264634394,"archived aggregate (robustness/regimes.csv), newly verified per origin",28,17,47
+ML (D0-D6),XGB/fixed/X6,high,True,655,0.0202361517,0.01102638104,0.705429664,0,0,52,0.829786396,0.7196505197,"archived aggregate (robustness/regimes.csv), newly verified per origin",64,58,69
+ML (D0-D6),XGB/fixed/X6,retrospective_extreme,False,140,0.04130936494,0.02999526449,3.163587155,0,0,57,0.551282398,0.5538744499,"archived aggregate (robustness/regimes.csv), newly verified per origin",79,76,63
+ML (D0-D6),XGB/fixed/X6,retrospective_other,False,868,0.008062420875,0.005818611987,0.3218042505,0,0,24,0.9948077771,0.4361324371,per-origin computation (new),36,19,23
+ML (D0-D6),XGB/fixed/X7,low,True,129,0.007008730093,0.004861142522,0.5049043478,0,0,12,0.8881414556,0.425638268,"archived aggregate (robustness/regimes.csv), newly verified per origin",6,6,24
+ML (D0-D6),XGB/fixed/X7,medium,True,224,0.009729680212,0.006365642031,0.8995331628,0,0,17,0.9357277493,0.6224117134,"archived aggregate (robustness/regimes.csv), newly verified per origin",37,23,52
+ML (D0-D6),XGB/fixed/X7,high,True,655,0.01987224598,0.01062088381,0.7283033185,0,0,53,0.8110954271,0.7401302858,"archived aggregate (robustness/regimes.csv), newly verified per origin",60,44,74
+ML (D0-D6),XGB/fixed/X7,retrospective_extreme,False,140,0.04119069259,0.02981707921,3.357788294,0,0,58,0.5471010655,0.5624646573,"archived aggregate (robustness/regimes.csv), newly verified per origin",77,74,72
+ML (D0-D6),XGB/fixed/X7,retrospective_other,False,868,0.007488193872,0.005570597934,0.3151801865,0,0,24,0.9782365757,0.3798912735,per-origin computation (new),13,6,17
+ML (D0-D6),XGB/fixed/X8,low,True,129,0.007853747298,0.00646421173,0.5058199574,0,0,5,1.141171424,0.328108607,"archived aggregate (robustness/regimes.csv), newly verified per origin",61,76,25
+ML (D0-D6),XGB/fixed/X8,medium,True,224,0.009669224114,0.006738790216,0.7531533288,0,0,17,1.004395409,0.5552948023,"archived aggregate (robustness/regimes.csv), newly verified per origin",30,42,28
+ML (D0-D6),XGB/fixed/X8,high,True,655,0.01961140619,0.01075975869,0.5709464366,0,0,28,0.994533575,0.7461785317,"archived aggregate (robustness/regimes.csv), newly verified per origin",49,52,36
+ML (D0-D6),XGB/fixed/X8,retrospective_extreme,False,140,0.03935049494,0.02638225452,2.488030153,0,0,41,0.6144968386,0.6171008288,"archived aggregate (robustness/regimes.csv), newly verified per origin",54,44,44
+ML (D0-D6),XGB/fixed/X8,retrospective_other,False,868,0.008588967412,0.006563938515,0.2990815837,0,0,9,1.202586864,0.3989498305,per-origin computation (new),51,51,6
+ML (D0-D6),XGB/fixed/X9,low,True,129,0.007758935196,0.006474736082,0.4882482229,0,0,5,1.133427472,0.3380234666,"archived aggregate (robustness/regimes.csv), newly verified per origin",55,77,17
+ML (D0-D6),XGB/fixed/X9,medium,True,224,0.009258180401,0.00631180612,0.6856167701,0,0,14,0.9888732239,0.5876628547,"archived aggregate (robustness/regimes.csv), newly verified per origin",6,19,21
+ML (D0-D6),XGB/fixed/X9,high,True,655,0.02017590144,0.01129870799,0.5930977939,0,0,27,1.01028685,0.7259606635,"archived aggregate (robustness/regimes.csv), newly verified per origin",63,60,43
+ML (D0-D6),XGB/fixed/X9,retrospective_extreme,False,140,0.03958577763,0.02636519584,2.464571664,0,0,38,0.622548714,0.6222946052,"archived aggregate (robustness/regimes.csv), newly verified per origin",58,42,42
+ML (D0-D6),XGB/fixed/X9,retrospective_other,False,868,0.00924637224,0.006864760185,0.2995405522,0,0,8,1.21291388,0.4587696332,per-origin computation (new),68,63,7
+ML (D0-D6),D1/MLP,low,True,129,0.00736268602,0.004823478492,0.6105757755,0,0,15,0.8120203132,0.4739187995,"archived aggregate (robustness/regimes.csv), newly verified per origin",24,3,58
+ML (D0-D6),D1/MLP,medium,True,224,0.009773697223,0.006270912857,1.048467254,0,0,21,0.8587674729,0.6471978583,"archived aggregate (robustness/regimes.csv), newly verified per origin",42,15,69
+ML (D0-D6),D1/MLP,high,True,655,0.01917165709,0.01095122202,0.527020889,0,0,40,0.9479981556,0.6889315572,"archived aggregate (robustness/regimes.csv), newly verified per origin",39,57,29
+ML (D0-D6),D1/MLP,retrospective_extreme,False,140,0.03912750293,0.02937192415,2.559833335,0,0,44,0.7848597225,0.4460439354,"archived aggregate (robustness/regimes.csv), newly verified per origin",53,72,48
+ML (D0-D6),D1/MLP,retrospective_other,False,868,0.007945874812,0.005861629316,0.346132437,0,0,32,0.9955946579,0.4186537903,per-origin computation (new),32,21,46
+ML (D0-D6),D2/controlled/M10,low,True,129,0.00753620695,0.006085462086,0.4045188394,0,0,1,1.159454592,0.2905516757,"archived aggregate (robustness/regimes.csv), newly verified per origin",39,66,1
+ML (D0-D6),D2/controlled/M10,medium,True,224,0.01051235171,0.008281857609,0.6744001091,0,0,9,1.189641142,0.3594019511,"archived aggregate (robustness/regimes.csv), newly verified per origin",70,78,20
+ML (D0-D6),D2/controlled/M10,high,True,655,0.02853780089,0.01980766558,0.6065179413,0,0,19,1.467927572,0.4002969747,"archived aggregate (robustness/regimes.csv), newly verified per origin",89,89,46
+ML (D0-D6),D2/controlled/M10,retrospective_extreme,False,140,0.03725962836,0.02586293006,1.098012528,0,0,21,0.9956091899,0.4717416093,"archived aggregate (robustness/regimes.csv), newly verified per origin",47,40,3
+ML (D0-D6),D2/controlled/M10,retrospective_other,False,868,0.02067850827,0.01381724822,0.5147419958,0,0,8,1.61070615,0.4602106264,per-origin computation (new),89,87,76
+ML (D0-D6),D2/controlled/M2,low,True,129,0.007564785529,0.005640803406,0.5538870873,0,0,8,0.9410367304,0.473192953,"archived aggregate (robustness/regimes.csv), newly verified per origin",44,56,39
+ML (D0-D6),D2/controlled/M2,medium,True,224,0.01159565466,0.008195115985,0.6503676479,0,0,8,1.149761092,0.3710569492,"archived aggregate (robustness/regimes.csv), newly verified per origin",79,77,15
+ML (D0-D6),D2/controlled/M2,high,True,655,0.01920340623,0.01286304864,0.7055214097,0,0,65,1.002012829,0.551993948,"archived aggregate (robustness/regimes.csv), newly verified per origin",41,76,70
+ML (D0-D6),D2/controlled/M2,retrospective_extreme,False,140,0.03430978921,0.02400663265,1.602441715,0,0,39,0.7796524807,0.511754633,"archived aggregate (robustness/regimes.csv), newly verified per origin",19,24,25
+ML (D0-D6),D2/controlled/M2,retrospective_other,False,868,0.01147243068,0.008787716486,0.5240880999,0,0,42,1.138302389,0.2876378959,per-origin computation (new),78,78,77
+ML (D0-D6),D2/controlled/M3,low,True,129,0.007502221593,0.005569668968,0.5086047017,0,0,9,0.9676512597,0.4620485008,"archived aggregate (robustness/regimes.csv), newly verified per origin",34,52,26
+ML (D0-D6),D2/controlled/M3,medium,True,224,0.01329562377,0.009122284921,0.6248660209,0,0,8,1.262374023,0.3608872957,"archived aggregate (robustness/regimes.csv), newly verified per origin",85,80,8
+ML (D0-D6),D2/controlled/M3,high,True,655,0.02328631292,0.01601983441,0.6261010861,0,0,37,1.154058898,0.5058185295,"archived aggregate (robustness/regimes.csv), newly verified per origin",80,82,51
+ML (D0-D6),D2/controlled/M3,retrospective_extreme,False,140,0.03944674537,0.02953179141,1.22824023,0,0,35,0.9301986972,0.4050262482,"archived aggregate (robustness/regimes.csv), newly verified per origin",55,73,8
+ML (D0-D6),D2/controlled/M3,retrospective_other,False,868,0.01456697308,0.01050739615,0.5112011227,0,0,19,1.268986359,0.3266227804,per-origin computation (new),81,81,75
+ML (D0-D6),D2/controlled/M4,low,True,129,0.01245892,0.009683851285,0.6475963545,0,0,3,1.463673384,0.3137822591,"archived aggregate (robustness/regimes.csv), newly verified per origin",91,91,67
+ML (D0-D6),D2/controlled/M4,medium,True,224,0.01333182327,0.01010295354,1.012410974,0,0,15,1.222888872,0.3215791566,"archived aggregate (robustness/regimes.csv), newly verified per origin",86,87,65
+ML (D0-D6),D2/controlled/M4,high,True,655,0.02802851077,0.01933401677,0.7931705616,0,0,36,1.379299775,0.4128080178,"archived aggregate (robustness/regimes.csv), newly verified per origin",88,88,78
+ML (D0-D6),D2/controlled/M4,retrospective_extreme,False,140,0.03893039485,0.0278610399,2.316256308,0,0,38,0.9027779784,0.4951352444,"archived aggregate (robustness/regimes.csv), newly verified per origin",50,59,39
+ML (D0-D6),D2/controlled/M4,retrospective_other,False,868,0.02042810549,0.01414229701,0.5824548646,0,0,16,1.593083621,0.4065879211,per-origin computation (new),88,89,83
+ML (D0-D6),D2/controlled/M5,low,True,129,0.01173694736,0.008411211177,0.9111598966,0,0,13,1.167222776,0.306379701,"archived aggregate (robustness/regimes.csv), newly verified per origin",89,88,85
+ML (D0-D6),D2/controlled/M5,medium,True,224,0.01291136502,0.009547396396,1.209426225,0,0,18,1.166327152,0.3530756582,"archived aggregate (robustness/regimes.csv), newly verified per origin",83,85,77
+ML (D0-D6),D2/controlled/M5,high,True,655,0.02562635371,0.01759897849,0.7778121759,0,0,32,1.32215141,0.4216993008,"archived aggregate (robustness/regimes.csv), newly verified per origin",86,86,77
+ML (D0-D6),D2/controlled/M5,retrospective_extreme,False,140,0.03602097728,0.02528087584,2.842651537,0,0,38,0.8453016087,0.509536496,"archived aggregate (robustness/regimes.csv), newly verified per origin",37,32,56
+ML (D0-D6),D2/controlled/M5,retrospective_other,False,868,0.01870230048,0.01291667204,0.5759756464,0,0,25,1.510208526,0.4015309104,per-origin computation (new),87,86,81
+ML (D0-D6),D2/controlled/M6,low,True,129,0.007152500011,0.005502957201,0.7352292043,0,0,10,0.9147490984,0.351513147,"archived aggregate (robustness/regimes.csv), newly verified per origin",11,47,77
+ML (D0-D6),D2/controlled/M6,medium,True,224,0.009494386837,0.006369791494,0.9666462988,0,0,16,0.9917569192,0.5949554293,"archived aggregate (robustness/regimes.csv), newly verified per origin",21,24,59
+ML (D0-D6),D2/controlled/M6,high,True,655,0.01812462953,0.01065560305,0.6549951927,0,0,56,0.8884683555,0.6811312068,"archived aggregate (robustness/regimes.csv), newly verified per origin",33,48,58
+ML (D0-D6),D2/controlled/M6,retrospective_extreme,False,140,0.0365589663,0.02677857496,2.767916293,0,0,49,0.7068624318,0.4967566226,"archived aggregate (robustness/regimes.csv), newly verified per origin",44,48,54
+ML (D0-D6),D2/controlled/M6,retrospective_other,False,868,0.007948737563,0.006183334419,0.406551738,0,0,33,1.004314707,0.3197225343,per-origin computation (new),33,38,65
+ML (D0-D6),D2/controlled/M7,low,True,129,0.006717899476,0.004833336359,0.4475626845,0,0,10,0.9259278835,0.4099123472,"archived aggregate (robustness/regimes.csv), newly verified per origin",1,4,5
+ML (D0-D6),D2/controlled/M7,medium,True,224,0.009402872824,0.006191861697,0.777612775,0,0,18,0.9648740371,0.6052720736,"archived aggregate (robustness/regimes.csv), newly verified per origin",10,7,32
+ML (D0-D6),D2/controlled/M7,high,True,655,0.02016049905,0.01180783054,0.5742649901,0,0,55,0.9675939979,0.671052433,"archived aggregate (robustness/regimes.csv), newly verified per origin",62,66,38
+ML (D0-D6),D2/controlled/M7,retrospective_extreme,False,140,0.04040211425,0.03052156271,2.110389188,0,0,49,0.8202121546,0.4136618937,"archived aggregate (robustness/regimes.csv), newly verified per origin",69,78,36
+ML (D0-D6),D2/controlled/M7,retrospective_other,False,868,0.008541182641,0.006303672388,0.3601496891,0,0,34,1.036159958,0.4079887322,per-origin computation (new),48,40,56
+ML (D0-D6),D2/controlled/M8,low,True,129,0.009393961462,0.006868512057,0.6537722483,0,0,10,1.118629931,0.3191397163,"archived aggregate (robustness/regimes.csv), newly verified per origin",82,81,68
+ML (D0-D6),D2/controlled/M8,medium,True,224,0.0123116658,0.00973213231,0.7949371879,0,0,4,1.350433854,0.3039037131,"archived aggregate (robustness/regimes.csv), newly verified per origin",80,86,35
+ML (D0-D6),D2/controlled/M8,high,True,655,0.02910617382,0.02125498404,0.658126132,0,0,18,1.535156889,0.3700065577,"archived aggregate (robustness/regimes.csv), newly verified per origin",90,90,59
+ML (D0-D6),D2/controlled/M8,retrospective_extreme,False,140,0.03651364991,0.02547260458,1.351890797,0,0,25,0.9986900658,0.4724782477,"archived aggregate (robustness/regimes.csv), newly verified per origin",43,33,12
+ML (D0-D6),D2/controlled/M8,retrospective_other,False,868,0.02182825909,0.01546300184,0.580887621,0,0,7,1.718366471,0.4037372507,per-origin computation (new),90,90,82
+ML (D0-D6),D2/controlled/M9,low,True,129,0.009911412891,0.00777872395,0.5212572874,0,0,3,1.322232878,0.2954778804,"archived aggregate (robustness/regimes.csv), newly verified per origin",87,84,29
+ML (D0-D6),D2/controlled/M9,medium,True,224,0.0135386888,0.01085961246,0.815685169,0,0,4,1.465213328,0.2881628181,"archived aggregate (robustness/regimes.csv), newly verified per origin",87,90,37
+ML (D0-D6),D2/controlled/M9,high,True,655,0.02422511316,0.01788456357,0.5670011093,0,0,17,1.42081043,0.4310532743,"archived aggregate (robustness/regimes.csv), newly verified per origin",85,87,31
+ML (D0-D6),D2/controlled/M9,retrospective_extreme,False,140,0.03460551005,0.02254854347,1.059133412,0,0,21,0.9493921773,0.5586129619,"archived aggregate (robustness/regimes.csv), newly verified per origin",22,9,2
+ML (D0-D6),D2/controlled/M9,retrospective_other,False,868,0.01765209572,0.01381751341,0.54500313,0,0,3,1.65531198,0.3134811982,per-origin computation (new),86,88,78
+ML (D0-D6),D2/tuned/M10,low,True,129,0.008341289095,0.006606594114,0.4572099875,0,0,2,1.218800885,0.3065730935,"archived aggregate (robustness/regimes.csv), newly verified per origin",75,79,7
+ML (D0-D6),D2/tuned/M10,medium,True,224,0.01984339418,0.01352542393,0.9420637424,0,0,4,1.620641505,0.3439051426,"archived aggregate (robustness/regimes.csv), newly verified per origin",91,91,55
+ML (D0-D6),D2/tuned/M10,high,True,655,0.03087883457,0.02250340894,0.7293444085,0,0,13,1.515744716,0.3560909584,"archived aggregate (robustness/regimes.csv), newly verified per origin",91,91,75
+ML (D0-D6),D2/tuned/M10,retrospective_extreme,False,140,0.04183580283,0.03126891571,1.346393267,0,0,17,1.057991023,0.4043170774,"archived aggregate (robustness/regimes.csv), newly verified per origin",80,80,11
+ML (D0-D6),D2/tuned/M10,retrospective_other,False,868,0.02343460909,0.01641017311,0.6442717706,0,0,2,1.734850209,0.3151580414,per-origin computation (new),91,91,87
+ML (D0-D6),D2/tuned/M2,low,True,129,0.007927680382,0.005554111526,0.7684035868,0,0,16,0.7913300805,0.4618635631,"archived aggregate (robustness/regimes.csv), newly verified per origin",65,49,80
+ML (D0-D6),D2/tuned/M2,medium,True,224,0.01364125909,0.00917985038,0.8923381414,0,0,19,1.118663244,0.3554798858,"archived aggregate (robustness/regimes.csv), newly verified per origin",88,81,50
+ML (D0-D6),D2/tuned/M2,high,True,655,0.02257756739,0.01543176502,0.8256720263,0,0,69,1.056349161,0.5144210506,"archived aggregate (robustness/regimes.csv), newly verified per origin",77,81,80
+ML (D0-D6),D2/tuned/M2,retrospective_extreme,False,140,0.03895665575,0.02890132973,1.726709109,0,0,38,0.8629631976,0.4593664819,"archived aggregate (robustness/regimes.csv), newly verified per origin",51,68,30
+ML (D0-D6),D2/tuned/M2,retrospective_other,False,868,0.01404433638,0.01017786497,0.6890365303,0,0,66,1.137608411,0.3266902116,per-origin computation (new),80,80,89
+ML (D0-D6),D2/tuned/M3,low,True,129,0.007750650917,0.005567423562,0.6146012635,0,0,11,0.8841461016,0.4622297917,"archived aggregate (robustness/regimes.csv), newly verified per origin",53,51,59
+ML (D0-D6),D2/tuned/M3,medium,True,224,0.01388500588,0.009527211563,0.7283066023,0,0,14,1.203101504,0.3528163037,"archived aggregate (robustness/regimes.csv), newly verified per origin",90,84,24
+ML (D0-D6),D2/tuned/M3,high,True,655,0.02401857133,0.01686072325,0.7215195751,0,0,48,1.13410689,0.4870298521,"archived aggregate (robustness/regimes.csv), newly verified per origin",83,84,72
+ML (D0-D6),D2/tuned/M3,retrospective_extreme,False,140,0.03996360786,0.02988215581,1.334221969,0,0,32,0.9235351892,0.4262306756,"archived aggregate (robustness/regimes.csv), newly verified per origin",65,75,10
+ML (D0-D6),D2/tuned/M3,retrospective_other,False,868,0.01537573189,0.01118959095,0.6085581659,0,0,41,1.227030714,0.3160151036,per-origin computation (new),83,83,85
+ML (D0-D6),D2/tuned/M4,low,True,129,0.01172592644,0.009153360607,0.6900143056,0,0,5,1.375959726,0.2960162706,"archived aggregate (robustness/regimes.csv), newly verified per origin",88,90,73
+ML (D0-D6),D2/tuned/M4,medium,True,224,0.01270495289,0.009480821172,1.068569119,0,0,14,1.164438183,0.3587977659,"archived aggregate (robustness/regimes.csv), newly verified per origin",81,83,71
+ML (D0-D6),D2/tuned/M4,high,True,655,0.02232901312,0.01501986746,0.6678366943,0,0,35,1.19793474,0.4726618757,"archived aggregate (robustness/regimes.csv), newly verified per origin",73,79,62
+ML (D0-D6),D2/tuned/M4,retrospective_extreme,False,140,0.03593572688,0.02636589432,2.469729482,0,0,42,0.8077530916,0.4842019608,"archived aggregate (robustness/regimes.csv), newly verified per origin",36,43,43
+ML (D0-D6),D2/tuned/M4,retrospective_other,False,868,0.01516706731,0.01088856618,0.4839196259,0,0,12,1.405153451,0.362229273,per-origin computation (new),82,82,71
+ML (D0-D6),D2/tuned/M5,low,True,129,0.01179487726,0.008473976417,0.9667823688,0,0,14,1.152040473,0.2965699458,"archived aggregate (robustness/regimes.csv), newly verified per origin",90,89,87
+ML (D0-D6),D2/tuned/M5,medium,True,224,0.01272225435,0.009417437962,1.208555651,0,0,20,1.165390556,0.3481424699,"archived aggregate (robustness/regimes.csv), newly verified per origin",82,82,76
+ML (D0-D6),D2/tuned/M5,high,True,655,0.02111320815,0.01373404333,0.6342860887,0,0,31,1.178055449,0.5382754267,"archived aggregate (robustness/regimes.csv), newly verified per origin",69,78,53
+ML (D0-D6),D2/tuned/M5,retrospective_extreme,False,140,0.03651118602,0.02596669064,2.746214697,0,0,40,0.8138425001,0.5011541773,"archived aggregate (robustness/regimes.csv), newly verified per origin",42,41,53
+ML (D0-D6),D2/tuned/M5,retrospective_other,False,868,0.01355779866,0.009865334968,0.4912658088,0,0,25,1.354585753,0.326728456,per-origin computation (new),79,79,72
+ML (D0-D6),D2/tuned/M6,low,True,129,0.007186316315,0.005394951372,0.7530672467,0,0,15,0.8866504346,0.3769325882,"archived aggregate (robustness/regimes.csv), newly verified per origin",13,44,78
+ML (D0-D6),D2/tuned/M6,medium,True,224,0.00949456131,0.006306670087,0.977114456,0,0,15,0.9762292268,0.6051378344,"archived aggregate (robustness/regimes.csv), newly verified per origin",22,18,60
+ML (D0-D6),D2/tuned/M6,high,True,655,0.01948742335,0.01138335799,0.6528681888,0,0,54,0.9348732573,0.6785476955,"archived aggregate (robustness/regimes.csv), newly verified per origin",46,61,57
+ML (D0-D6),D2/tuned/M6,retrospective_extreme,False,140,0.03898858576,0.02840210269,2.72488856,0,0,49,0.7634863547,0.4941708277,"archived aggregate (robustness/regimes.csv), newly verified per origin",52,64,51
+ML (D0-D6),D2/tuned/M6,retrospective_other,False,868,0.008504677033,0.006438304072,0.4172391454,0,0,35,1.02420012,0.3654101962,per-origin computation (new),46,45,66
+ML (D0-D6),D2/tuned/M7,low,True,129,0.006824520587,0.004922145353,0.4728424444,0,0,11,0.9191749405,0.4076245283,"archived aggregate (robustness/regimes.csv), newly verified per origin",2,10,11
+ML (D0-D6),D2/tuned/M7,medium,True,224,0.009432893432,0.006251434799,0.8016103625,0,0,18,0.9691268841,0.6047915564,"archived aggregate (robustness/regimes.csv), newly verified per origin",15,14,36
+ML (D0-D6),D2/tuned/M7,high,True,655,0.02041287925,0.0119676099,0.6727149386,0,0,68,0.9423315073,0.6650446759,"archived aggregate (robustness/regimes.csv), newly verified per origin",67,68,63
+ML (D0-D6),D2/tuned/M7,retrospective_extreme,False,140,0.04085718191,0.03086103651,2.367797048,0,0,51,0.8032585438,0.429040575,"archived aggregate (robustness/regimes.csv), newly verified per origin",75,79,41
+ML (D0-D6),D2/tuned/M7,retrospective_other,False,868,0.008664593017,0.006398061654,0.4028733809,0,0,46,1.015099481,0.398316555,per-origin computation (new),56,43,64
+ML (D0-D6),D2/tuned/M8,low,True,129,0.009879897999,0.007095853535,0.9161409357,0,0,16,1.050801177,0.3180579885,"archived aggregate (robustness/regimes.csv), newly verified per origin",85,83,86
+ML (D0-D6),D2/tuned/M8,medium,True,224,0.01385355568,0.01083113866,0.9268919068,0,0,8,1.407099569,0.2967241188,"archived aggregate (robustness/regimes.csv), newly verified per origin",89,89,54
+ML (D0-D6),D2/tuned/M8,high,True,655,0.02247657504,0.01616650558,0.5670965424,0,0,20,1.32908416,0.4726182155,"archived aggregate (robustness/regimes.csv), newly verified per origin",76,83,32
+ML (D0-D6),D2/tuned/M8,retrospective_extreme,False,140,0.03522974558,0.02341095292,1.533965585,0,0,25,0.8990052256,0.5430385936,"archived aggregate (robustness/regimes.csv), newly verified per origin",29,19,22
+ML (D0-D6),D2/tuned/M8,retrospective_other,False,868,0.01565494375,0.01227311972,0.5558744484,0,0,19,1.530605616,0.2561165705,per-origin computation (new),84,84,80
+ML (D0-D6),D2/tuned/M9,low,True,129,0.008549510909,0.006213582173,0.491426626,0,0,7,1.111972774,0.3481997353,"archived aggregate (robustness/regimes.csv), newly verified per origin",77,71,19
+ML (D0-D6),D2/tuned/M9,medium,True,224,0.01300624168,0.01016773618,0.8983453229,0,0,5,1.369427926,0.3214259747,"archived aggregate (robustness/regimes.csv), newly verified per origin",84,88,51
+ML (D0-D6),D2/tuned/M9,high,True,655,0.02345612274,0.01699979286,0.569277864,0,0,16,1.359587417,0.4513930234,"archived aggregate (robustness/regimes.csv), newly verified per origin",81,85,33
+ML (D0-D6),D2/tuned/M9,retrospective_extreme,False,140,0.03528058505,0.02353376801,1.41372273,0,0,21,0.907313828,0.5375230435,"archived aggregate (robustness/regimes.csv), newly verified per origin",30,21,15
+ML (D0-D6),D2/tuned/M9,retrospective_other,False,868,0.01639921735,0.01257979471,0.5064276565,0,0,7,1.56088653,0.3059288254,per-origin computation (new),85,85,74
+ML (D0-D6),D3/LSTM,low,True,129,0.00736535168,0.004920056843,0.6171052017,0,0,15,0.8202524764,0.4770275408,"archived aggregate (robustness/regimes.csv), newly verified per origin",26,9,60
+ML (D0-D6),D3/LSTM,medium,True,224,0.009817739465,0.006172963873,1.157202651,0,0,21,0.8775860316,0.6591567309,"archived aggregate (robustness/regimes.csv), newly verified per origin",44,6,73
+ML (D0-D6),D3/LSTM,high,True,655,0.0205586114,0.01071660818,0.80130677,0,0,41,0.8030173545,0.7679506187,"archived aggregate (robustness/regimes.csv), newly verified per origin",68,49,79
+ML (D0-D6),D3/LSTM,retrospective_extreme,False,140,0.0432783223,0.03131619544,4.159789935,0,0,51,0.491747636,0.5481891796,"archived aggregate (robustness/regimes.csv), newly verified per origin",81,81,81
+ML (D0-D6),D3/LSTM,retrospective_other,False,868,0.007055337711,0.005360071704,0.3240844567,0,0,26,0.9765304042,0.3513384174,per-origin computation (new),1,1,27
+ML (D0-D6),D3/Flat,low,True,129,0.00736847248,0.004952314074,0.587641017,0,0,16,0.8462193524,0.491837974,"archived aggregate (robustness/regimes.csv), newly verified per origin",27,13,54
+ML (D0-D6),D3/Flat,medium,True,224,0.01023241367,0.006168611267,1.621314829,0,0,28,0.8226512125,0.6635051364,"archived aggregate (robustness/regimes.csv), newly verified per origin",66,5,87
+ML (D0-D6),D3/Flat,high,True,655,0.01961691025,0.0114608958,0.6127041297,0,0,44,0.9312542192,0.6689615533,"archived aggregate (robustness/regimes.csv), newly verified per origin",50,63,48
+ML (D0-D6),D3/Flat,retrospective_extreme,False,140,0.03998174703,0.03045126972,3.40281707,0,0,45,0.7823561198,0.4255847709,"archived aggregate (robustness/regimes.csv), newly verified per origin",66,77,73
+ML (D0-D6),D3/Flat,retrospective_other,False,868,0.008225007536,0.006064892195,0.4192477281,0,0,43,0.9731065021,0.4032775639,per-origin computation (new),39,32,67
+ML (D0-D6),D4/controlled/L2,low,True,129,0.00714021901,0.004781506203,0.6897808133,0,0,21,0.8057031331,0.4513344362,"archived aggregate (robustness/regimes.csv), newly verified per origin",10,1,72
+ML (D0-D6),D4/controlled/L2,medium,True,224,0.009850342795,0.006358600684,1.204784088,0,0,39,0.7885652081,0.585066335,"archived aggregate (robustness/regimes.csv), newly verified per origin",45,22,75
+ML (D0-D6),D4/controlled/L2,high,True,655,0.02403260128,0.01315209405,2.315531678,0,0,110,0.7568877746,0.7361427749,"archived aggregate (robustness/regimes.csv), newly verified per origin",84,77,89
+ML (D0-D6),D4/controlled/L2,retrospective_extreme,False,140,0.04905458071,0.03508456727,9.274938968,0,0,74,0.4333860345,0.5279556586,"archived aggregate (robustness/regimes.csv), newly verified per origin",89,88,88
+ML (D0-D6),D4/controlled/L2,retrospective_other,False,868,0.008962784076,0.006617422852,0.6647870443,0,0,96,0.9307310471,0.3639494734,per-origin computation (new),64,54,88
+ML (D0-D6),D4/controlled/L3,low,True,129,0.009825944492,0.00831104663,0.5742466269,0,0,2,1.345261187,0.237711412,"archived aggregate (robustness/regimes.csv), newly verified per origin",84,87,48
+ML (D0-D6),D4/controlled/L3,medium,True,224,0.01139363285,0.008039985981,2.876846113,0,0,27,0.9874345131,0.5132363078,"archived aggregate (robustness/regimes.csv), newly verified per origin",76,76,90
+ML (D0-D6),D4/controlled/L3,high,True,655,0.02302971134,0.01212175258,6.508515139,0,0,80,0.8637515798,0.7649533583,"archived aggregate (robustness/regimes.csv), newly verified per origin",78,70,90
+ML (D0-D6),D4/controlled/L3,retrospective_extreme,False,140,0.04779287429,0.03413861157,8.716544312,0,0,63,0.4552721288,0.5348755,"archived aggregate (robustness/regimes.csv), newly verified per origin",87,86,87
+ML (D0-D6),D4/controlled/L3,retrospective_other,False,868,0.00892505405,0.006950949537,4.333240273,0,0,46,1.146893998,0.2881362932,per-origin computation (new),63,66,90
+ML (D0-D6),D4/controlled/L4,low,True,129,0.007925504982,0.006169493534,1.184768836,0,0,16,0.9318111983,0.3713224425,"archived aggregate (robustness/regimes.csv), newly verified per origin",64,68,91
+ML (D0-D6),D4/controlled/L4,medium,True,224,0.01064729196,0.007126768829,2.758371207,0,0,26,0.8850654126,0.6123657263,"archived aggregate (robustness/regimes.csv), newly verified per origin",73,58,89
+ML (D0-D6),D4/controlled/L4,high,True,655,0.02390249363,0.01283181182,2.096339468,0,0,98,0.7509161697,0.7546181587,"archived aggregate (robustness/regimes.csv), newly verified per origin",82,75,88
+ML (D0-D6),D4/controlled/L4,retrospective_extreme,False,140,0.04965886182,0.0357158579,11.70015406,0,0,79,0.4176313712,0.4985587203,"archived aggregate (robustness/regimes.csv), newly verified per origin",90,89,89
+ML (D0-D6),D4/controlled/L4,retrospective_other,False,868,0.008483987931,0.006678430319,0.5827086554,0,0,61,0.9660334179,0.3052746808,per-origin computation (new),45,55,84
+ML (D0-D6),D4/controlled/L5,low,True,129,0.00712695919,0.005065984635,0.4105936811,0,0,5,0.9909401969,0.3932589855,"archived aggregate (robustness/regimes.csv), newly verified per origin",8,25,2
+ML (D0-D6),D4/controlled/L5,medium,True,224,0.01054253307,0.007295084424,1.372497527,0,0,22,0.9512661601,0.5597668161,"archived aggregate (robustness/regimes.csv), newly verified per origin",71,64,84
+ML (D0-D6),D4/controlled/L5,high,True,655,0.0262383022,0.01527820462,1374421.991,1,1,216,0.6597046429,0.7136272811,"archived aggregate (robustness/regimes.csv), newly verified per origin",87,80,91
+ML (D0-D6),D4/controlled/L5,retrospective_extreme,False,140,0.05288543316,0.03818021182,29.61899259,0,0,93,0.3777331472,0.5011762933,"archived aggregate (robustness/regimes.csv), newly verified per origin",91,91,91
+ML (D0-D6),D4/controlled/L5,retrospective_other,False,868,0.01022899961,0.008006457717,1037145.873,1,1,150,0.8993452883,0.2753769947,per-origin computation (new),76,77,91
+ML (D0-D6),D4/tuned/L1,low,True,129,0.007365013719,0.004970200675,0.6312581474,0,0,15,0.8279780128,0.48073567,"archived aggregate (robustness/regimes.csv), newly verified per origin",25,14,61
+ML (D0-D6),D4/tuned/L1,medium,True,224,0.009917307045,0.006203881212,1.263989094,0,0,25,0.8697203669,0.6573756963,"archived aggregate (robustness/regimes.csv), newly verified per origin",53,8,80
+ML (D0-D6),D4/tuned/L1,high,True,655,0.02193911341,0.01127228887,1.127383329,0,0,61,0.7957704841,0.774416704,"archived aggregate (robustness/regimes.csv), newly verified per origin",72,59,83
+ML (D0-D6),D4/tuned/L1,retrospective_extreme,False,140,0.04614693582,0.03333501581,5.761603044,0,0,68,0.458747809,0.533978782,"archived aggregate (robustness/regimes.csv), newly verified per origin",85,83,84
+ML (D0-D6),D4/tuned/L1,retrospective_other,False,868,0.007292489508,0.005469207689,0.3414487473,0,0,33,0.9836529811,0.3776220272,per-origin computation (new),2,3,41
+ML (D0-D6),D4/tuned/L2,low,True,129,0.007780107461,0.005223588501,0.9887812435,0,0,24,0.7429979844,0.4674596327,"archived aggregate (robustness/regimes.csv), newly verified per origin",58,30,89
+ML (D0-D6),D4/tuned/L2,medium,True,224,0.009944713139,0.006715919329,1.215682628,0,0,35,0.8243053164,0.5412626561,"archived aggregate (robustness/regimes.csv), newly verified per origin",56,40,78
+ML (D0-D6),D4/tuned/L2,high,True,655,0.02314611811,0.0120723169,1.734297039,0,0,107,0.7034907592,0.7729930583,"archived aggregate (robustness/regimes.csv), newly verified per origin",79,69,86
+ML (D0-D6),D4/tuned/L2,retrospective_extreme,False,140,0.04831069463,0.0345944737,7.039467861,0,0,80,0.4299494077,0.5144386361,"archived aggregate (robustness/regimes.csv), newly verified per origin",88,87,86
+ML (D0-D6),D4/tuned/L2,retrospective_other,False,868,0.007896482625,0.006039573844,0.6339916467,0,0,86,0.8705030048,0.3083323083,per-origin computation (new),29,31,86
+ML (D0-D6),D4/tuned/L3,low,True,129,0.008442074958,0.006589137303,0.4985058434,0,0,4,1.153810915,0.3260306099,"archived aggregate (robustness/regimes.csv), newly verified per origin",76,78,21
+ML (D0-D6),D4/tuned/L3,medium,True,224,0.01148642764,0.007799339432,5.381953835,0,0,35,0.9487751783,0.5684592972,"archived aggregate (robustness/regimes.csv), newly verified per origin",77,74,91
+ML (D0-D6),D4/tuned/L3,high,True,655,0.02235826079,0.01168224258,1.751306899,0,0,91,0.7525133887,0.7506064144,"archived aggregate (robustness/regimes.csv), newly verified per origin",74,65,87
+ML (D0-D6),D4/tuned/L3,retrospective_extreme,False,140,0.04748730845,0.03631890412,14.18504555,0,0,78,0.4003969243,0.4697030264,"archived aggregate (robustness/regimes.csv), newly verified per origin",86,90,90
+ML (D0-D6),D4/tuned/L3,retrospective_other,False,868,0.007625349619,0.005949623341,0.4966181501,0,0,52,1.014356554,0.3162599693,per-origin computation (new),18,25,73
+ML (D0-D6),D4/tuned/L4,low,True,129,0.007658518827,0.005601795969,0.9744849663,0,0,15,0.8523857127,0.4122523952,"archived aggregate (robustness/regimes.csv), newly verified per origin",50,54,88
+ML (D0-D6),D4/tuned/L4,medium,True,224,0.01004333062,0.006469199195,1.452923825,0,0,22,0.8465283048,0.6506122886,"archived aggregate (robustness/regimes.csv), newly verified per origin",61,31,85
+ML (D0-D6),D4/tuned/L4,high,True,655,0.02187164313,0.01159346337,1.194879659,0,0,80,0.7619387405,0.7614598761,"archived aggregate (robustness/regimes.csv), newly verified per origin",71,64,84
+ML (D0-D6),D4/tuned/L4,retrospective_extreme,False,140,0.04586595201,0.03340222698,5.94741371,0,0,75,0.453450312,0.4953775931,"archived aggregate (robustness/regimes.csv), newly verified per origin",83,84,85
+ML (D0-D6),D4/tuned/L4,retrospective_other,False,868,0.007511614364,0.005863063399,0.462179441,0,0,42,0.9441746064,0.3088813097,per-origin computation (new),14,23,70
+ML (D0-D6),D4/tuned/L5,low,True,129,0.007285264322,0.005189600623,0.6402656503,0,0,15,0.8331716568,0.406408043,"archived aggregate (robustness/regimes.csv), newly verified per origin",18,29,64
+ML (D0-D6),D4/tuned/L5,medium,True,224,0.01009215189,0.007504982424,1.043192886,0,0,11,1.05498746,0.4546400004,"archived aggregate (robustness/regimes.csv), newly verified per origin",63,71,67
+ML (D0-D6),D4/tuned/L5,high,True,655,0.02246616087,0.01256330033,1.339529467,0,0,115,0.7657742707,0.7281249168,"archived aggregate (robustness/regimes.csv), newly verified per origin",75,73,85
+ML (D0-D6),D4/tuned/L5,retrospective_extreme,False,140,0.04594757529,0.03305202971,5.101739707,0,0,74,0.4548531353,0.5203071635,"archived aggregate (robustness/regimes.csv), newly verified per origin",84,82,82
+ML (D0-D6),D4/tuned/L5,retrospective_other,False,868,0.008633164319,0.006857433294,0.5523245586,0,0,67,0.9906986481,0.2602928084,per-origin computation (new),53,62,79
+ML (D0-D6),D5/P1,low,True,129,0.007330384492,0.004951127167,0.573890199,0,0,14,0.8453390327,0.4717809585,"archived aggregate (robustness/regimes.csv), newly verified per origin",22,12,46
+ML (D0-D6),D5/P1,medium,True,224,0.009673232566,0.006221419901,0.9783771341,0,0,18,0.9087982741,0.6445653639,"archived aggregate (robustness/regimes.csv), newly verified per origin",32,12,62
+ML (D0-D6),D5/P1,high,True,655,0.01725693516,0.009817244964,0.5018265564,0,0,31,0.9178490132,0.7155855497,"archived aggregate (robustness/regimes.csv), newly verified per origin",25,9,25
+ML (D0-D6),D5/P1,retrospective_extreme,False,140,0.03542018487,0.02564741119,2.511445673,0,0,42,0.7103670367,0.4904654667,"archived aggregate (robustness/regimes.csv), newly verified per origin",32,37,46
+ML (D0-D6),D5/P1,retrospective_other,False,868,0.007382677765,0.005612847175,0.3113851542,0,0,21,1.011746817,0.3655374905,per-origin computation (new),8,8,14
+ML (D0-D6),D5/P2,low,True,129,0.0079449173,0.006299065296,0.5017428397,0,0,8,1.092816828,0.3663204554,"archived aggregate (robustness/regimes.csv), newly verified per origin",66,74,23
+ML (D0-D6),D5/P2,medium,True,224,0.009760696929,0.007362167884,0.6511694674,0,0,10,1.096954556,0.4787619198,"archived aggregate (robustness/regimes.csv), newly verified per origin",40,67,16
+ML (D0-D6),D5/P2,high,True,655,0.01875279059,0.01141003271,0.5111483743,0,0,34,0.9979390289,0.6467791852,"archived aggregate (robustness/regimes.csv), newly verified per origin",37,62,27
+ML (D0-D6),D5/P2,retrospective_extreme,False,140,0.03626987216,0.02678688507,1.71471035,0,0,47,0.7312917751,0.4895332935,"archived aggregate (robustness/regimes.csv), newly verified per origin",39,49,28
+ML (D0-D6),D5/P2,retrospective_other,False,868,0.009335955051,0.007125705697,0.3517621235,0,0,5,1.162839463,0.4045975216,per-origin computation (new),70,70,51
+ML (D0-D6),D5/P3,low,True,129,0.007642378768,0.00537194525,0.5746098362,0,0,13,0.9034633425,0.4078214019,"archived aggregate (robustness/regimes.csv), newly verified per origin",47,41,49
+ML (D0-D6),D5/P3,medium,True,224,0.009700193031,0.006664932913,0.8286467009,0,0,15,0.9848913487,0.5892474313,"archived aggregate (robustness/regimes.csv), newly verified per origin",34,38,41
+ML (D0-D6),D5/P3,high,True,655,0.01934234881,0.01071761346,0.6264981654,0,0,50,0.8720845071,0.7225805011,"archived aggregate (robustness/regimes.csv), newly verified per origin",44,50,52
+ML (D0-D6),D5/P3,retrospective_extreme,False,140,0.03950079308,0.02814969637,2.625699926,0,0,53,0.6184892039,0.5329521535,"archived aggregate (robustness/regimes.csv), newly verified per origin",56,62,50
+ML (D0-D6),D5/P3,retrospective_other,False,868,0.007976089343,0.006065674233,0.3485021182,0,0,25,1.026520391,0.351857756,per-origin computation (new),34,33,48
+ML (D0-D6),D5/P4,low,True,129,0.007645444394,0.005378925348,0.5734502825,0,0,13,0.90513935,0.4067177399,"archived aggregate (robustness/regimes.csv), newly verified per origin",49,42,45
+ML (D0-D6),D5/P4,medium,True,224,0.009692066871,0.006666528879,0.8195769215,0,0,15,0.9877473436,0.5877221283,"archived aggregate (robustness/regimes.csv), newly verified per origin",33,39,40
+ML (D0-D6),D5/P4,high,True,655,0.01951823732,0.01061128765,0.5990103724,0,0,48,0.8853030018,0.7397870642,"archived aggregate (robustness/regimes.csv), newly verified per origin",48,43,45
+ML (D0-D6),D5/P4,retrospective_extreme,False,140,0.03995764344,0.02784892171,2.549675845,0,0,53,0.6345277778,0.5537012583,"archived aggregate (robustness/regimes.csv), newly verified per origin",64,58,47
+ML (D0-D6),D5/P4,retrospective_other,False,868,0.00793014549,0.006035401162,0.3375086318,0,0,23,1.034847018,0.353438024,per-origin computation (new),31,30,37
+ML (D0-D6),D5/P5,low,True,129,0.007328823838,0.004948254221,0.5741022838,0,0,14,0.8449512039,0.4723236008,"archived aggregate (robustness/regimes.csv), newly verified per origin",21,11,47
+ML (D0-D6),D5/P5,medium,True,224,0.009672997316,0.006221336155,0.9771786569,0,0,18,0.9090807459,0.644566317,"archived aggregate (robustness/regimes.csv), newly verified per origin",31,11,61
+ML (D0-D6),D5/P5,high,True,655,0.01725225107,0.009810448734,0.5013972065,0,0,31,0.9184890794,0.7158416726,"archived aggregate (robustness/regimes.csv), newly verified per origin",24,7,24
+ML (D0-D6),D5/P5,retrospective_extreme,False,140,0.03541387825,0.02563778766,2.509107902,0,0,42,0.7101124234,0.49060779,"archived aggregate (robustness/regimes.csv), newly verified per origin",31,36,45
+ML (D0-D6),D5/P5,retrospective_other,False,868,0.007378985727,0.005608822283,0.3111604582,0,0,21,1.012645552,0.3657830516,per-origin computation (new),7,7,13
+finance,B1_HV22,low,True,129,0.008570620978,0.005552202114,1.00624084,0,0,23,0.7504368058,0.4807831456,per-origin computation (new),78,48,90
+finance,B1_HV22,medium,True,224,0.01007071217,0.00736694792,0.7867897336,0,0,22,0.9646853065,0.4810530558,per-origin computation (new),62,68,33
+finance,B1_HV22,high,True,655,0.0203993426,0.01256252199,0.4667005996,0,0,25,1.100005958,0.6608733266,per-origin computation (new),66,72,19
+finance,B1_HV22,retrospective_extreme,False,140,0.03989710098,0.02931801148,1.723488849,0,0,40,0.7973254464,0.4169689487,per-origin computation (new),63,71,29
+finance,B1_HV22,retrospective_other,False,868,0.009714347218,0.007477374079,0.4267815927,0,0,30,1.184236293,0.3536793622,per-origin computation (new),73,74,68
+finance,B2_EWMA94,low,True,129,0.008104765156,0.005565499583,0.701931847,0,0,14,0.871516742,0.4660072985,per-origin computation (new),72,50,75
+finance,B2_EWMA94,medium,True,224,0.009761633116,0.007445084801,0.6523944615,0,0,11,1.047534124,0.4644423879,per-origin computation (new),41,70,17
+finance,B2_EWMA94,high,True,655,0.01961737565,0.01258615106,0.4571629327,0,0,18,1.113080151,0.6013322746,per-origin computation (new),51,74,18
+finance,B2_EWMA94,retrospective_extreme,False,140,0.03640739975,0.02735065932,1.450277398,0,0,33,0.7932445387,0.4674639818,per-origin computation (new),40,54,17
+finance,B2_EWMA94,retrospective_other,False,868,0.01053411201,0.007834660231,0.3837424572,0,0,10,1.232625288,0.4496005581,per-origin computation (new),77,76,62
+finance,B2b_EWMA_ML,low,True,129,0.008223900227,0.005630313578,0.7630299298,0,0,15,0.8595255193,0.4663648806,per-origin computation (new),74,55,79
+finance,B2b_EWMA_ML,medium,True,224,0.009666482953,0.007175944307,0.6727752079,0,0,12,1.018746531,0.5038420916,per-origin computation (new),29,60,19
+finance,B2b_EWMA_ML,high,True,655,0.01938764066,0.01229867051,0.454480859,0,0,18,1.104427939,0.6132763148,per-origin computation (new),45,71,17
+finance,B2b_EWMA_ML,retrospective_extreme,False,140,0.03678586767,0.02761764381,1.539697984,0,0,33,0.7955529537,0.4620065981,per-origin computation (new),46,56,24
+finance,B2b_EWMA_ML,retrospective_other,False,868,0.009977460094,0.007514839896,0.3816356594,0,0,12,1.213802975,0.4224966384,per-origin computation (new),75,75,60
+finance,B3_ARCH1_N,low,True,129,0.009332491955,0.008198907464,0.5574396473,0,0,3,1.348506923,0.2096496185,per-origin computation (new),81,85,41
+finance,B3_ARCH1_N,medium,True,224,0.01068556455,0.008729898743,0.6384774033,0,0,9,1.262963337,0.346451345,per-origin computation (new),74,79,11
+finance,B3_ARCH1_N,high,True,655,0.02151275082,0.01186664932,0.9935447924,0,0,67,0.7905513212,0.7286848463,per-origin computation (new),70,67,82
+finance,B3_ARCH1_N,retrospective_extreme,False,140,0.04446866948,0.0337603183,3.912190948,0,0,79,0.4492742199,0.4719269124,per-origin computation (new),82,85,80
+finance,B3_ARCH1_N,retrospective_other,False,868,0.008526195783,0.006980837702,0.3663522571,0,0,0,1.123358304,0.255737822,per-origin computation (new),47,67,59
+finance,B4_GARCH11_N,low,True,129,0.007766948501,0.005787266629,0.540458738,0,0,10,1.00003508,0.4277456072,per-origin computation (new),57,60,34
+finance,B4_GARCH11_N,medium,True,224,0.009428615452,0.00675089788,0.6310787194,0,0,10,1.050851796,0.52864374,per-origin computation (new),12,45,10
+finance,B4_GARCH11_N,high,True,655,0.0162796253,0.01001971456,0.4156929698,0,0,29,0.9792234152,0.6346488431,per-origin computation (new),2,15,8
+finance,B4_GARCH11_N,retrospective_extreme,False,140,0.03186559942,0.02346654701,1.490055741,0,0,42,0.7089239597,0.4874590827,per-origin computation (new),11,20,19
+finance,B4_GARCH11_N,retrospective_other,False,868,0.008253555171,0.006378289142,0.3165344491,0,0,7,1.132011146,0.3632538874,per-origin computation (new),40,41,18
+finance,A1_GARCH11_t,low,True,129,0.007807490983,0.005689338803,0.5721001321,0,0,10,0.9690028608,0.4389514617,per-origin computation (new),59,57,43
+finance,A1_GARCH11_t,medium,True,224,0.009536126132,0.006920723386,0.6279472093,0,0,10,1.069268034,0.5079951553,per-origin computation (new),24,51,9
+finance,A1_GARCH11_t,high,True,655,0.01660972484,0.01072398544,0.3914460451,0,0,20,1.067763383,0.6020616545,per-origin computation (new),10,51,3
+finance,A1_GARCH11_t,retrospective_extreme,False,140,0.0312029987,0.02303812117,1.263583088,0,0,34,0.7880274631,0.453548841,per-origin computation (new),6,15,9
+finance,A1_GARCH11_t,retrospective_other,False,868,0.009147349072,0.007008110883,0.3386596995,0,0,6,1.197197678,0.3747569841,per-origin computation (new),67,68,40
+finance,A2_GJR111_N,low,True,129,0.007377714403,0.005445091157,0.5002796081,0,0,7,0.9673449146,0.4448694893,per-origin computation (new),29,45,22
+finance,A2_GJR111_N,medium,True,224,0.009914803089,0.006864809629,0.8173407841,0,0,12,1.035473682,0.5776981068,per-origin computation (new),52,50,39
+finance,A2_GJR111_N,high,True,655,0.01646238701,0.01007143324,0.4732960378,0,0,25,1.012344127,0.6485178848,per-origin computation (new),9,17,22
+finance,A2_GJR111_N,retrospective_extreme,False,140,0.03119129656,0.02245238883,2.0294292,0,0,33,0.7632734819,0.4756478677,per-origin computation (new),4,8,33
+finance,A2_GJR111_N,retrospective_other,False,868,0.009002533865,0.006559433697,0.3151027902,0,0,11,1.136940543,0.450529803,per-origin computation (new),65,50,16
+finance,A3_GJR111_t,low,True,129,0.007302022543,0.00534016284,0.5107448505,0,0,7,0.9458126274,0.4509902142,per-origin computation (new),20,36,27
+finance,A3_GJR111_t,medium,True,224,0.01016584001,0.007076791185,0.8666624241,0,0,12,1.040281098,0.5649521718,per-origin computation (new),65,56,46
+finance,A3_GJR111_t,high,True,655,0.01713535197,0.01063599232,0.4725336616,0,0,20,1.074013019,0.6294555469,per-origin computation (new),22,47,21
+finance,A3_GJR111_t,retrospective_extreme,False,140,0.03119094505,0.02166968363,1.969650529,0,0,28,0.83196608,0.4684008194,per-origin computation (new),3,2,32
+finance,A3_GJR111_t,retrospective_other,False,868,0.009962263151,0.007150808172,0.3384526994,0,0,11,1.173831675,0.4674208313,per-origin computation (new),74,71,39
+finance,A4_EGARCH111_N,low,True,129,0.007210030675,0.005362461094,0.4784556051,0,0,8,0.9572993113,0.4264659935,per-origin computation (new),16,39,13
+finance,A4_EGARCH111_N,medium,True,224,0.009889524054,0.006744808934,1.010301455,0,0,11,1.027218718,0.6092773099,per-origin computation (new),50,43,64
+finance,A4_EGARCH111_N,high,True,655,0.01793645281,0.01028057012,0.5807942478,0,0,33,0.9145600459,0.692116625,per-origin computation (new),32,28,39
+finance,A4_EGARCH111_N,retrospective_extreme,False,140,0.03593049374,0.02667328524,2.934600625,0,0,42,0.5867021018,0.4880898505,per-origin computation (new),35,47,59
+finance,A4_EGARCH111_N,retrospective_other,False,868,0.008216396203,0.005993212187,0.2967793133,0,0,10,1.107325231,0.448492369,per-origin computation (new),38,28,5
+finance,A5_EGARCH111_GED,low,True,129,0.007179206715,0.005267561394,0.4976169687,0,0,8,0.9321993607,0.4402411957,per-origin computation (new),12,32,20
+finance,A5_EGARCH111_GED,medium,True,224,0.009923623022,0.006744932531,1.061174381,0,0,12,1.014942436,0.6124106206,per-origin computation (new),54,44,70
+finance,A5_EGARCH111_GED,high,True,655,0.01784716812,0.01034888435,0.5706928845,0,0,30,0.9395999851,0.6883629515,per-origin computation (new),30,30,34
+finance,A5_EGARCH111_GED,retrospective_extreme,False,140,0.03510008257,0.02583179359,2.93082878,0,0,39,0.6111882686,0.4800978278,per-origin computation (new),26,39,58
+finance,A5_EGARCH111_GED,retrospective_other,False,868,0.008644091774,0.006166415268,0.3057413139,0,0,11,1.119170735,0.4817047469,per-origin computation (new),54,37,10
+finance,F3_selected,low,True,129,0.007420048137,0.005384260222,0.5384165058,0,0,8,0.9282067945,0.4266606439,per-origin computation (new),31,43,32
+finance,F3_selected,medium,True,224,0.009810765251,0.006772163507,0.8378166504,0,0,11,1.019772864,0.593274001,per-origin computation (new),43,46,42
+finance,F3_selected,high,True,655,0.01861847067,0.01051721288,0.5050673032,0,0,30,1.009025775,0.7198043883,per-origin computation (new),35,38,26
+finance,F3_selected,retrospective_extreme,False,140,0.03658493707,0.02517208638,2.210669511,0,0,38,0.7501872253,0.5165544311,per-origin computation (new),45,29,37
+finance,F3_selected,retrospective_other,False,868,0.0088726675,0.006424212602,0.3207972477,0,0,11,1.131949873,0.449535262,per-origin computation (new),61,44,22
+finance,GX-H,low,True,129,0.008129906077,0.006251602621,0.6023422789,0,0,10,1.024061054,0.4090888531,per-origin computation (new),73,72,56
+finance,GX-H,medium,True,224,0.00914376442,0.006941784703,0.5289007892,0,0,8,1.094668662,0.449209483,per-origin computation (new),1,52,2
+finance,GX-H,high,True,655,0.01639126476,0.01035532542,0.4131102237,0,0,27,0.977896031,0.6205898565,per-origin computation (new),6,31,6
+finance,GX-H,retrospective_extreme,False,140,0.03161083775,0.02305759429,1.214654038,0,0,38,0.7085500214,0.5034862773,per-origin computation (new),9,16,7
+finance,GX-H,retrospective_other,False,868,0.008542484245,0.006815773574,0.3418335967,0,0,7,1.142666033,0.3331618105,per-origin computation (new),49,60,42
+finance,GX-PE,low,True,129,0.007960867753,0.005999994567,0.4813441117,0,0,6,1.083933325,0.3505507649,per-origin computation (new),67,64,15
+finance,GX-PE,medium,True,224,0.009867360029,0.00731382108,0.6526027205,0,0,11,1.121428159,0.4677955104,per-origin computation (new),49,65,18
+finance,GX-PE,high,True,655,0.01638162998,0.01021677108,0.4003458425,0,0,24,1.029484872,0.6275762313,per-origin computation (new),5,25,5
+finance,GX-PE,retrospective_extreme,False,140,0.03142871022,0.02278265952,1.372558342,0,0,37,0.7219422022,0.5018142411,per-origin computation (new),7,11,14
+finance,GX-PE,retrospective_other,False,868,0.008816653063,0.006814179662,0.3206736852,0,0,4,1.208914671,0.3467535368,per-origin computation (new),60,59,21
+finance,GX-D,low,True,129,0.007867416292,0.006115566381,0.6320728944,0,0,6,1.018417106,0.4068080709,per-origin computation (new),63,67,62
+finance,GX-D,medium,True,224,0.009431089131,0.006818227108,0.6180600598,0,0,13,1.047828008,0.5030588062,per-origin computation (new),13,47,7
+finance,GX-D,high,True,655,0.01627655032,0.01013762235,0.4137385507,0,0,27,0.9825434215,0.6329811151,per-origin computation (new),1,19,7
+finance,GX-D,retrospective_extreme,False,140,0.03165800846,0.02311070614,1.361995022,0,0,37,0.7137543439,0.494794654,per-origin computation (new),10,17,13
+finance,GX-D,retrospective_other,False,868,0.00839154536,0.006590823405,0.3459703969,0,0,9,1.134850178,0.3569437906,per-origin computation (new),42,53,45
+finance,GX-RV,low,True,129,0.00776033488,0.005781906995,0.5381632425,0,0,9,1.00106337,0.4264678652,per-origin computation (new),56,59,31
+finance,GX-RV,medium,True,224,0.009422992716,0.006660407199,0.6471793086,0,0,13,1.034431985,0.5404909196,per-origin computation (new),11,37,14
+finance,GX-RV,high,True,655,0.01641133916,0.01019100706,0.4209267963,0,0,29,0.9974264203,0.6285023783,per-origin computation (new),8,23,11
+finance,GX-RV,retrospective_extreme,False,140,0.0319060003,0.02364810155,1.521446513,0,0,42,0.7372264591,0.4656275643,per-origin computation (new),12,22,20
+finance,GX-RV,retrospective_other,False,868,0.008420940353,0.006454115924,0.3192347501,0,0,9,1.135856666,0.3736920465,per-origin computation (new),44,47,20
+finance,GX-ALL,low,True,129,0.007962256603,0.006206815459,0.5847200826,0,0,9,1.029986392,0.4096655928,per-origin computation (new),68,70,52
+finance,GX-ALL,medium,True,224,0.009262966384,0.007192833402,0.5391227597,0,0,7,1.113878408,0.4189098828,per-origin computation (new),8,61,3
+finance,GX-ALL,high,True,655,0.0163561097,0.01044415825,0.3870457792,0,0,15,1.020408072,0.6206191647,per-origin computation (new),4,36,1
+finance,GX-ALL,retrospective_extreme,False,140,0.03089668374,0.02197004931,1.046081341,0,0,25,0.7293393024,0.5248202655,per-origin computation (new),2,4,1
+finance,GX-ALL,retrospective_other,False,868,0.008914627415,0.007116348648,0.3493732563,0,0,6,1.187052035,0.338986969,per-origin computation (new),62,69,50
+finance,GX-ALL-noH,low,True,129,0.007601839494,0.006015232095,0.4876340918,0,0,7,1.052133187,0.3769221564,per-origin computation (new),46,65,16
+finance,GX-ALL-noH,medium,True,224,0.009468209681,0.007085822944,0.6068763396,0,0,13,1.090535098,0.4730641789,per-origin computation (new),18,57,6
+finance,GX-ALL-noH,high,True,655,0.01664346648,0.01063506021,0.3930667284,0,0,20,1.061519261,0.6096914189,per-origin computation (new),12,46,4
+finance,GX-ALL-noH,retrospective_extreme,False,140,0.03073521713,0.02151663666,1.168351382,0,0,34,0.7440748588,0.525276365,per-origin computation (new),1,1,5
+finance,GX-ALL-noH,retrospective_other,False,868,0.009401584189,0.007277447676,0.3372518567,0,0,6,1.225434633,0.3940574129,per-origin computation (new),71,72,36
+finance,GX-ALL-noPE,low,True,129,0.008033804022,0.006285482677,0.6056658216,0,0,9,1.031023822,0.4069559792,per-origin computation (new),69,73,57
+finance,GX-ALL-noPE,medium,True,224,0.009225039999,0.007056342107,0.5411387922,0,0,9,1.097861537,0.4412373014,per-origin computation (new),4,55,4
+finance,GX-ALL-noPE,high,True,655,0.01639981337,0.01040392159,0.4168968996,0,0,27,0.979338193,0.6182828368,per-origin computation (new),7,32,9
+finance,GX-ALL-noPE,retrospective_extreme,False,140,0.03152424574,0.02293768856,1.192111058,0,0,38,0.7111992687,0.5040599702,per-origin computation (new),8,14,6
+finance,GX-ALL-noPE,retrospective_other,False,868,0.008615204976,0.006906382647,0.3519791493,0,0,7,1.144481203,0.3328079467,per-origin computation (new),52,64,52
+finance,GX-ALL-noD,low,True,129,0.008074905548,0.00620048694,0.5867916072,0,0,10,1.024793721,0.4094951741,per-origin computation (new),70,69,53
+finance,GX-ALL-noD,medium,True,224,0.009167037865,0.007043718866,0.5267907595,0,0,8,1.107303435,0.4324964726,per-origin computation (new),2,54,1
+finance,GX-ALL-noD,high,True,655,0.01633021805,0.01034003071,0.3900494315,0,0,17,1.004407781,0.6244034091,per-origin computation (new),3,29,2
+finance,GX-ALL-noD,retrospective_extreme,False,140,0.03119817108,0.02242283029,1.110538889,0,0,28,0.7201189679,0.5170528634,per-origin computation (new),5,7,4
+finance,GX-ALL-noD,retrospective_other,False,868,0.008696246778,0.006925322254,0.3383688716,0,0,7,1.17086296,0.3352577476,per-origin computation (new),57,65,38
+finance,GX-selected,low,True,129,0.007667227629,0.005365954989,0.5577560664,0,0,10,0.9251324724,0.4680689927,per-origin computation (new),52,40,42
+finance,GX-selected,medium,True,224,0.009259283922,0.006863653663,0.6046670612,0,0,10,1.06943208,0.4743388307,per-origin computation (new),7,49,5
+finance,GX-selected,high,True,655,0.01670779058,0.01026518893,0.420165222,0,0,24,0.9800103416,0.6451381949,per-origin computation (new),14,27,10
+finance,GX-selected,retrospective_extreme,False,140,0.03253303956,0.02333069789,1.435836703,0,0,35,0.7047317728,0.5178193578,per-origin computation (new),13,18,16
+finance,GX-selected,retrospective_other,False,868,0.008414352059,0.006551921263,0.324409028,0,0,9,1.130882553,0.3555251397,per-origin computation (new),43,49,28

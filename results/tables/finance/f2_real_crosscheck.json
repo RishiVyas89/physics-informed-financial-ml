@@ -1,0 +1,108 @@
+{
+ "pass": true,
+ "mathematica_version": "13.0.1 for Microsoft Windows (64-bit) (January 28, 2022)",
+ "comparisons": [
+  {
+   "quantity": "B1_HV22 (no estimated parameters): forecasts, 4 x 252 origins, rel.",
+   "max_gap": 9.325873406851315e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B2_EWMA94 (no estimated parameters): forecasts, 4 x 252 origins, rel.",
+   "max_gap": 8.659739592076221e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B2_EWMA94: log-likelihood on M (abs.)",
+   "max_gap": 4.547473508864641e-13,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  {
+   "quantity": "B4 (M): Mathematica log-likelihood at Python's parameters (abs.)",
+   "max_gap": 2.2737367544323206e-13,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  {
+   "quantity": "B4 (M): Mathematica forecasts with Python's parameters (rel.)",
+   "max_gap": 7.549516567451064e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "quantity": "B2b_EWMA_ML (M): independent estimates, parameters (max rel.)",
+   "max_gap": 6.718835964642859e-09,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B2b_EWMA_ML (M): independent estimates, |log-likelihood difference|",
+   "max_gap": 9.094947017729282e-13,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "quantity": "B2b_EWMA_ML (M): independent estimates, forecasts (max rel.)",
+   "max_gap": 3.7008031306129396e-08,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B3_ARCH1_N (M): independent estimates, parameters (max rel.)",
+   "max_gap": 1.7274487960017933e-05,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B3_ARCH1_N (M): independent estimates, |log-likelihood difference|",
+   "max_gap": 8.087044989224523e-08,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "quantity": "B3_ARCH1_N (M): independent estimates, forecasts (max rel.)",
+   "max_gap": 8.678399440631424e-06,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N (M): independent estimates, parameters (max rel.)",
+   "max_gap": 0.00010114816139940215,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N (M): independent estimates, |log-likelihood difference|",
+   "max_gap": 4.1717817111930344e-07,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N (M): independent estimates, forecasts (max rel.)",
+   "max_gap": 3.098972213599893e-05,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N (L): independent estimates, parameters (max rel.)",
+   "max_gap": 0.00010680876397804837,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N (L): independent estimates, |log-likelihood difference|",
+   "max_gap": 3.4306140150874853e-07,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "quantity": "B4_GARCH11_N (L): independent estimates, forecasts (max rel.)",
+   "max_gap": 2.667295874303477e-05,
+   "tolerance": 0.001,
+   "pass": true
+  }
+ ]
+}
