@@ -23,6 +23,8 @@ The definitions are reused from the ML stream (D4/D6-C):
 - the counts are **129 low / 224 medium / 655 high** and **140 extreme**;
 - Ridge E0's and the MLP D1 ensemble's per-regime n, RMSE, MAE, QLIKE and severe-under-prediction counts reproduce `results/tables/robustness/regimes.csv` (to 1.5×10⁻¹⁴).
 
+**What this verification covers (clarified after Researcher 1's 20:22 IST review).** This is an aggregate-based verification. The thresholds, counts and per-regime statistics match the archived aggregates, so a membership error would have to leave all of them unchanged. It is not an independent per-origin membership check: the private D4/D5 per-origin regime labels were not compared origin by origin. That check needs those archives and is listed in [F7_plan.md](F7_plan.md).
+
 **Regime counts by fold:**
 
 | Fold | low | medium | high | extreme |
@@ -91,7 +93,7 @@ All 18 models, with RMSE, the forecast-to-target ratio and ranks, are in `f6_res
 | Ridge E0 | 77 | 45 | 17 / 21 / 39 |
 | MLP D1 | 76 | 44 | 15 / 21 / 40 |
 
-- **For the GARCH family (including the GX arms), severe misses are almost all stress events.** 72–90% of them fall in the retrospective extreme subset, against 58% for Ridge and the MLP. The ML models also miss severely in calm periods: 32 severe misses outside the extreme subset each, against 7 for B4.
+- **For the GARCH family (including the GX arms), severe misses are almost all stress events.** 72–90% of them fall in the retrospective extreme subset, against 58% for Ridge and the MLP. The ML models have 32 severe misses each outside the retrospective extreme subset, against 7 for B4. Outside the extreme subset does not mean the observable calm regime: those origins can lie in any observable regime, including high (the regime split of all severe misses is in the last column).
 - **GX-ALL has the fewest severe misses** (31; B4 has 49). The single-feature arms reduce them only slightly (41–46), and GX-RV does not reduce them at all (51).
 - **Squared loss is concentrated.** The worst 5% of origins carry 61–71% of each model's squared loss.
 
@@ -143,7 +145,7 @@ Each cell gives exceedances against the expected count. The regime is the origin
 
 ## 6. Physics features in turbulent periods
 
-Each feature is taken at the forecast origin (window ending at r_t, the F4 §3.2 convention) and standardised with each fold's training moments. The table gives the mean z by regime and the Spearman correlation with trailing RV22.
+Each feature is taken at the forecast origin (window ending at r_t, the F4 §3.2 convention) and standardised with each fold's training moments. `hurst_abs_r_252` and `pe_abs_r_252_m3` are computed from absolute returns. `diff_centered_252` is not: it is the centred MSD scaling exponent of the log-price path reconstructed from **signed** returns within each window. The table gives the mean z by regime and the Spearman correlation with trailing RV22.
 
 | Feature | low | medium | high | extreme | other | ρ with RV22 |
 |---|---|---|---|---|---|---|
@@ -161,10 +163,10 @@ Each feature is taken at the forecast origin (window ending at r_t, the F4 §3.2
 | GX-RV | 1.21 | 1.01 | 0.74 | 0.66 | 0.89 |
 
 **Reading.**
-- **Hurst and diffusion rise in turbulent periods.** Both are highest in the extreme subset (z ≈ +1.1 to +1.25). They are only weakly correlated with trailing RV22 (ρ ≈ 0.16), so they carry information that RV22 does not.
+- **Hurst of |r| and the signed-path diffusion exponent rise in turbulent periods.** Both are highest in the extreme subset (z ≈ +1.1 to +1.25). Their correlation with trailing RV22 is weak (ρ ≈ 0.16). A weak correlation shows they are not near-duplicates of RV22. It does not establish that they carry incremental predictive information; F4 found no such benefit after Holm.
   - GX-H's baseline variance is 41% higher on extreme origins (multiplier 1.41), against 24% higher elsewhere. That points the right way, but it is far too small to close the under-prediction gap of §2: mean forecast ÷ target is about 0.71.
 - **The entropy of |r| has drifted far below its training range throughout the scoring period.** Its mean z is −2.0 even outside stress, and −2.45 in the high regime.
-  - So GX-PE raises its intercept nearly everywhere (multiplier 1.3–1.7). That fits its over-forecasting in calm periods (§2), and it shows that much of GX-PE's behaviour reflects a level shift relative to training, not a response to turbulence.
+  - So GX-PE raises its intercept nearly everywhere (multiplier 1.3–1.7). This distribution shift relative to training is a plausible partial explanation of its over-forecasting in calm periods (§2), and suggests that much of GX-PE's behaviour reflects a level shift rather than a response to turbulence. It is not a demonstrated causal explanation; F6 does not isolate it.
   - The entropy multiplier is *lower* in the extreme subset than outside it (1.45 against 1.63).
 - **GX-RV lowers its intercept when trailing RV is high** (0.74 in high, 0.66 in extreme). This offsets the GARCH terms and is consistent with δ̂ < 0 (F4).
 - **Of all 16 features** (supplementary table in the JSON), the 504-session |r| entropies have the strongest negative association with RV22 (ρ ≈ −0.5). The 504-session Hurst and diffusion features are *negatively* related to RV22 (ρ ≈ −0.14 to −0.34), unlike their 252-session versions.
@@ -182,7 +184,7 @@ Each feature is taken at the forecast origin (window ending at r_t, the F4 §3.2
    - No model is best in every regime.
 3. **VaR.** The GARCH family's 95% under-coverage comes from the high regime. HS500's apparently correct coverage hides compensating regime errors. GARCH-t's 99% excess comes mainly from calm regimes.
 4. **Dynamics.** Persistence grows with the training window. Negative shocks raise variance about 2–3 times as much as positive shocks.
-5. **Physics features.** Hurst and diffusion of |r| rise in turbulent periods, and the intercept shift they induce points the right way but is small. Entropy of |r| sits far outside its training range throughout scoring, which explains part of GX-PE's calm-period over-forecasting.
+5. **Physics features.** Hurst of |r| and the signed-path diffusion exponent rise in turbulent periods, and the intercept shift they induce points the right way but is small. Weak correlation with RV22 does not establish incremental predictive information. Entropy of |r| sits far outside its training range throughout scoring, a plausible partial (not demonstrated causal) explanation of GX-PE's calm-period over-forecasting.
 
 **Limitations.**
 - Descriptive only.

@@ -75,7 +75,7 @@ Loss is −r_{t+1} on 1,007 origins. These are unadjusted model-adequacy diagnos
 
 ## 6. Regimes and stress (F6 and D6-C; same definitions, same 129 / 224 / 655 / 140 origins)
 
-Observable regimes (terciles of RV22_past at the origin, thresholds from outer training) are kept apart from the retrospective extreme subset (target ≥ 95th percentile of the training target). F6 reproduces the D6-C thresholds to 7.6e-17 and the Ridge and MLP regime statistics to 1.5e-14.
+Observable regimes (terciles of RV22_past at the origin, thresholds from outer training) are kept apart from the retrospective extreme subset (target ≥ 95th percentile of the training target). F6 reproduces the D6-C thresholds to 7.6e-17 and the Ridge and MLP regime statistics to 1.5e-14. This is aggregate-based verification, not an independent per-origin membership check (see F7_plan.md).
 
 | Regime (n) | Best finance QLIKE | B4 QLIKE | Best ML QLIKE | Best finance MAE | Best ML MAE |
 |---|---|---|---|---|---|
@@ -87,10 +87,10 @@ Observable regimes (terciles of RV22_past at the origin, thresholds from outer t
 The "best" entries are minima over many configurations and carry selection bias; they are descriptive only. Findings:
 - **Errors concentrate in stress.** The worst 5% of origins carry 61–71% of squared loss for the finance models, and 77.7% for D4 L1.
 - **Every model under-predicts in the extreme subset** (forecast/target ratio 0.45–0.83).
-- **Severe under-prediction.** 72–90% of GARCH-family severe misses fall in the extreme subset. ML has 58% there and 32 outside it (B4 has 7). GX-ALL has the fewest severe misses (31; B4 49).
+- **Severe under-prediction.** 72–90% of GARCH-family severe misses fall in the extreme subset. ML has 58% there and 32 outside it (B4 has 7); "outside the extreme subset" is not the observable calm regime and includes high-regime origins. GX-ALL has the fewest severe misses (31; B4 49).
 - **No model is best in every regime.** Asymmetric GARCH models win in calm periods and lose in turbulence; heavy-tailed and physics GARCH-X models do the reverse; ML references have the lowest MAE in the observable regimes.
 - **Dynamics.** Persistence rises as 2020 enters the training window (B4 0.932 → 0.953). A −2σ shock raises variance 2.1–3.1 times as much as a +2σ shock.
-- **Physics features in turbulence.** Hurst and diffusion of |r| are highest in the extreme subset (z ≈ +1.1 to +1.25). pe_abs_r_252_m3 sits about −2 training SD throughout scoring. GX-H's intercept multiplier is 1.41 in the extreme subset vs 1.24 elsewhere.
+- **Physics features in turbulence.** Hurst of |r| and the diffusion exponent (computed from the log-price path reconstructed from signed returns, not from |r|) are highest in the extreme subset (z ≈ +1.1 to +1.25). Their weak correlation with RV22 does not establish incremental predictive information. pe_abs_r_252_m3 sits about −2 training SD throughout scoring; this distribution shift is a plausible partial, not demonstrated causal, explanation of GX-PE's calm-period over-forecasting. GX-H's intercept multiplier is 1.41 in the extreme subset vs 1.24 elsewhere.
 
 ## 7. Computational records
 

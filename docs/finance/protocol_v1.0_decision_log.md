@@ -76,6 +76,7 @@ These are approved as clarifications, not changes. Details and verification are 
 | F3 conclusions | **accepted by Researcher 1** (12 Dec 2026, 18:03 IST) | See "Researcher 1 review of F3" below and the [F3 report](F3_results_report.md) §10. The F3 selection rule and the 60-test family are unchanged. |
 | CL-11 to CL-17 (F5 implementation conventions) | **acknowledged and approved by Researcher 1 as implementation conventions** (12 Dec 2026, 19:48 IST) | Pre-scoring documentation: recorded by Researcher 2 before the real-data F5 scoring run, and committed with the F5 results in 9e023f4 (18:14 IST). Later review: acknowledged by Researcher 1 after reviewing 123a0e8, i.e. after he had seen the F5 results. F5 results retained unchanged; wording changes only (see below). |
 | F4 design | **approved by Researcher 1 with amendments** (12 Dec 2026, 19:48 IST) | Review of design revision 2 (123a0e8). Amendments 1–7 are incorporated in [F4_design.md](F4_design.md) revision 3, which was committed before any real-data F4 fit. |
+| F6 results | **accepted by Researcher 1** (12 Dec 2026, 20:22 IST) | Review of [F6_results_report.md](F6_results_report.md) at 3efcf40. Five interpretive corrections applied to the report and the draft synthesis; no result changed and F6 was not rerun. F7 plan requested before any F7 computation. |
 | F4 results | **accepted by Researcher 1 as computationally complete, with the documented validation exception** (12 Dec 2026, 20:20 IST) | Review of [F4_results_report.md](F4_results_report.md) at 56abc38, written before he saw F6. His six points are in the report's §10. No result changed, F4 was not rerun, and the frozen tolerances are unchanged. |
 
 ## Researcher 1 review of F3 (12 Dec 2026, 18:03 IST; reviewed commit f4d44b0)
@@ -109,6 +110,17 @@ Continue preserving the original holdout exclusion, the private-data policy and 
 ## Researcher 1 review of F4 results (12 Dec 2026, 20:20 IST; reviewed commit 56abc38)
 
 F4 is accepted as computationally complete, with the documented validation exception (the fold-1 B4 parameter-reproduction check). The six points to keep in the final synthesis are recorded in [F4_results_report.md](F4_results_report.md) §10. Instructions: proceed with F6; consolidate the finance and D0–D6 findings on the aligned scoring populations; keep the one-day F5 risk results separate from the five-day volatility leaderboard; preserve mapping differences, feature-timing differences, the original statistical families and all limitations; no additional training, no new architectures, no holdout access, no retrospective protocol change; then prepare the integration inventory, reproducibility report and scientific synthesis for joint review before any merge into main.
+
+## Researcher 1 review of F6 results (12 Dec 2026, 20:22 IST; reviewed commit 3efcf40)
+
+F6 is accepted. Interpretive corrections, applied to [F6_results_report.md](F6_results_report.md) and the draft F7 synthesis without changing any result:
+1. The 32 severe Ridge/MLP misses lie outside the retrospective extreme subset, not necessarily in the observable calm regime.
+2. The permutation-entropy distribution shift is a plausible partial explanation of GX-PE's calm-period over-forecasting, not a demonstrated causal one.
+3. Weak correlation with RV22 does not establish incremental predictive information.
+4. Diffusion scaling is computed from the log-price path reconstructed from signed returns, not from absolute returns.
+5. Aggregate-based regime verification is kept distinct from independent per-origin membership verification.
+
+The three F7 documents written before this review are marked as drafts. The next step is an F7 plan ([F7_plan.md](F7_plan.md)) for review before any F7 computation: descriptive only, no new training, architectures or experiments.
 
 ## Data handling (confirmed 2026-12-12)
 
