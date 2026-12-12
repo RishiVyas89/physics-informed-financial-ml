@@ -66,10 +66,14 @@ Families are never pooled, and agreement across HAC lags is not replication. Fai
 5. The fold-1 B4 reproduction exception stands (`b4_reproduction_all_folds: false`), as does the Mathematica warning on fold 2 GX-D.
 6. F4 is a prespecified exploratory development experiment.
 
-**Across model classes** (F7 report §6), physics descriptors:
-- lowered QLIKE in 14 of 15 Ridge augmentations, 3 of 5 GX arms and 5–8 of 15 XGBoost augmentations;
-- lowered QLIKE in 0–4 of 15 for each neural policy;
-- almost never lowered MAE.
+**Across model classes** (F7 report §6). Only evaluated augmentations are counted; unevaluated matrix categories are coverage information only. Physics descriptors lowered pooled QLIKE in:
+- Ridge: 14 of 15;
+- XGBoost: 8 of 9 tuned, 5 of 9 fixed;
+- MLP: 1 of 9 tuned, 4 of 9 controlled;
+- LSTM: 0 of 4 tuned, 0 of 4 controlled;
+- GARCH-X physics arms: 3 of 4 (GX-H, GX-PE and GX-ALL; not GX-D). None of the four lowered RMSE or MAE. The conventional-feature control GX-RV is reported separately: it lowered none of the three losses.
+
+They almost never lowered MAE: only 1 of the 63 evaluated physics augmentations did (an MLP controlled configuration).
 
 The same descriptors help linear and variance-equation models on a ratio loss and rarely help flexible networks. **F6 interpretive corrections apply:**
 - Weak correlation with RV22 does not establish incremental predictive information.
@@ -99,7 +103,8 @@ The loss is −r_{t+1} over 1,007 origins. These are unadjusted adequacy diagnos
 **Membership** (F7 report §2):
 - Rebuilding the labels from the snapshot gives the D4/D6-C assignment (129 / 224 / 655 / 140) and the D5 assignment (129 / 229 / 650 / 140). The two differ at 5 origins, all high → medium.
 - The labels embedded in Researcher 1's archives agree with the matching rule at all 1,008 origins: D4 with the D4 rule; D2, D3 and D5 with the D5 rule.
-- **Still missing:** independent historical membership references outside the archives. Ridge and XGBoost carry no embedded labels; their regime statistics are verified by exact recomputation against `robustness/regimes.csv`.
+- **Accepted as documented** (Researcher 1, 22:19 IST): the two historical regime rules, their 5 differing origins and the maximum 18% regime-QLIKE sensitivity.
+- **Explicit limitation (not a merge blocker):** there are no independent historical membership references outside the archives. Ridge and XGBoost carry no embedded labels; their regime statistics are verified by exact recomputation against `robustness/regimes.csv`.
 
 **Findings over 91 configurations** (QLIKE leaders unchanged under the D5 rule):
 - **High regime and the retrospective extreme subset.** GX-ALL leads QLIKE in both (0.387; 1.046).
@@ -149,7 +154,12 @@ The loss is −r_{t+1} over 1,007 origins. These are unadjusted adequacy diagnos
 
 ## 9. Conclusion
 
-On 1,008 aligned origins and 91 configurations, Gaussian GARCH(1,1) has the lowest pooled RMSE. Squared-error Ridge has the lowest MAE, partly because of the mapping. Physics-augmented variance and linear models reach the lowest QLIKE in both streams (GX-ALL, Ridge E5).
+On 1,008 aligned origins and 91 configurations:
+- Gaussian GARCH(1,1) has the lowest pooled RMSE.
+- Squared-error Ridge has the lowest MAE, partly because of the mapping.
+- **GX-ALL-noD (QLIKE 0.4456) leads the descriptive finance leaderboard and the full 91-model QLIKE ranking.** It is the leave-one-out arm that drops the diffusion feature. **GX-ALL (0.4461) is the best principal physics-augmented arm.**
+- The best ML QLIKE is all-physics Ridge E5 (0.4914). Physics-augmented variance and linear models therefore reach the lowest QLIKE in both streams.
+- These rankings are descriptive. GX-ALL-noD was not a prespecified principal arm, and no F4 test rejects.
 
 Within the prespecified test families, few contrasts survive Holm:
 - one finance contrast (B4 vs EWMA on MAE, bandwidth-sensitive);

@@ -76,6 +76,8 @@ These are approved as clarifications, not changes. Details and verification are 
 | F3 conclusions | **accepted by Researcher 1** (12 Dec 2026, 18:03 IST) | See "Researcher 1 review of F3" below and the [F3 report](F3_results_report.md) §10. The F3 selection rule and the 60-test family are unchanged. |
 | CL-11 to CL-17 (F5 implementation conventions) | **acknowledged and approved by Researcher 1 as implementation conventions** (12 Dec 2026, 19:48 IST) | Pre-scoring documentation: recorded by Researcher 2 before the real-data F5 scoring run, and committed with the F5 results in 9e023f4 (18:14 IST). Later review: acknowledged by Researcher 1 after reviewing 123a0e8, i.e. after he had seen the F5 results. F5 results retained unchanged; wording changes only (see below). |
 | F4 design | **approved by Researcher 1 with amendments** (12 Dec 2026, 19:48 IST) | Review of design revision 2 (123a0e8). Amendments 1–7 are incorporated in [F4_design.md](F4_design.md) revision 3, which was committed before any real-data F4 fit. |
+| F7 results | **accepted by Researcher 1 as computationally complete** (12 Dec 2026, 22:19 IST) | Review of the four F7 documents at 7fb9ecd. Documentation corrections only (physics-augmentation denominators, GX-ALL-noD named as finance QLIKE leader, regime-rule acceptance); no rerun. |
+| PR #1 merge | **regular merge commit approved by Researcher 1** (12 Dec 2026, 22:19 IST), conditional on the corrections and the final integrity checks passing | Merged on GitHub by Researcher 2, not from the analysis session. |
 | F7 plan | **approved in principle by Researcher 1, with six amendments** (12 Dec 2026, 21:41 IST) | Review of [F7_plan.md](F7_plan.md) at 8123f78. Amendments recorded in the plan's §0 before any F7 computation. Private D2–D5 forecast supplement received and verified against its manifest. |
 | F6 results | **accepted by Researcher 1** (12 Dec 2026, 20:22 IST) | Review of [F6_results_report.md](F6_results_report.md) at 3efcf40. Five interpretive corrections applied to the report and the draft synthesis; no result changed and F6 was not rerun. F7 plan requested before any F7 computation. |
 | F4 results | **accepted by Researcher 1 as computationally complete, with the documented validation exception** (12 Dec 2026, 20:20 IST) | Review of [F4_results_report.md](F4_results_report.md) at 56abc38, written before he saw F6. His six points are in the report's §10. No result changed, F4 was not rerun, and the frozen tolerances are unchanged. |
@@ -134,6 +136,23 @@ Approved in principle, with amendments:
 6. Preserve every existing validation exception, mapping difference, feature-timing difference, original statistical family and the holdout exclusion.
 
 He supplied the private D2–D5 forecast archives. The independent per-origin membership verification is preferred before F7 closes; if historical membership records are unavailable, reconstructed checks are distinguished from direct agreement with archived labels. He is checking whether the original XGBoost archives and independent membership references exist. No new training, refitting or inference is authorised. Stop for joint review before merging PR #1 into main. The repository is to be made private, retaining collaborator access (a GitHub setting for the repository owner; not changed from this session).
+
+## Researcher 1 review of F7 results (12 Dec 2026, 22:19 IST; reviewed commit 7fb9ecd)
+
+F7 is accepted as computationally complete. The score reproduction, supplementary checksums, 91-model leaderboard and regime verification were found satisfactory. Final documentation corrections, with no training, forecasting, inference, model development or F7 numerical rerun:
+1. **Physics-augmentation summary.** Unevaluated matrix categories are not counted as configurations. Evaluated denominators and QLIKE improvements:
+   - Ridge 15 (14 improve);
+   - XGBoost tuned 9 (8) and fixed 9 (5);
+   - MLP tuned 9 (1) and controlled 9 (4);
+   - LSTM tuned 4 (0) and controlled 4 (0).
+   The four GARCH-X physics arms are reported separately from the GX-RV control: 3 of 4 improve QLIKE numerically, and none improves RMSE or MAE. The unevaluated entries stay in `f7_physics_evidence.csv` as coverage information. Researcher 2 checked every number against the CSV, and all agree.
+2. **Leaders.** The synthesis conclusion names GX-ALL-noD (QLIKE 0.4456) as the overall descriptive finance leaderboard leader. GX-ALL (0.4461) is the best principal physics-augmented arm.
+3. **Regime rules.** The two historical regime rules (5 differing origins; maximum 18% regime-QLIKE sensitivity) are accepted as documented. The absence of a separate historical membership reference stays an explicit limitation and is not a merge blocker.
+4. **Preserved.** All validation exceptions, original test families, mapping and feature-timing differences, the negative forecast and the holdout exclusion.
+5. **Integrity checks.** The final inventory is regenerated, and the complete PR diff against `main` is verified: frozen D0–D6 artifacts unchanged, no private data.
+6. **Repository.** Made private with collaborator access retained; done on GitHub by Researcher 2.
+
+**Merge approval.** Researcher 1 approves a regular merge commit for PR #1, preserving the complete finance-branch history, conditional on items 1–5 passing. The merge is performed on GitHub by Researcher 2. This closes the computational research phase; the joint report and presentation follow.
 
 ## Data handling (confirmed 2026-12-12)
 

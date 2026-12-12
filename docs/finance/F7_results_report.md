@@ -62,7 +62,9 @@ The two rules disagree at **5 origins, all high → medium**. The extreme flags 
 - **D2, D3 and D5 used the D5 rule; D4 and D6-C used the D4 rule.** All joint F6/F7 regime tables use the D4/D6-C assignment.
 - Switching to the D5 rule changes a regime QLIKE by at most 18%. That maximum is D4/controlled/L4 in the medium regime (2.76 → 3.25), because 5 high-volatility origins move into a 224-origin cell. Leader statements in §4 hold under both rules.
 
-**Still missing** (Researcher 1 is checking):
+**Accepted as documented (Researcher 1's 22:19 IST review (12 Dec 2026)).** The two historical regime rules, their 5 differing origins and the maximum 18% regime-QLIKE sensitivity are accepted as documented. The absence of a separate historical membership reference stays an explicit limitation. It is not a merge blocker.
+
+**Still missing (explicit limitation):**
 - Independent historical membership references outside the forecast archives, such as dated D6-C membership records. Check B compares with labels embedded in the archives: these are the original per-origin records, but they are not a second, independent source.
 - Ridge E1–E5 and XGBoost have no embedded labels. Their regime statistics are verified only by recomputation with the reconstructed D4 labels against `robustness/regimes.csv` (§1). That reproduction is exact for all 71 configurations.
 
@@ -156,18 +158,24 @@ P2 is the closest ML analogue of GARCH: an intercept plus non-negative daily, we
 
 ## 6. Physics-descriptor evidence across model classes
 
-Matched augmentations against their own baselines are counted from `f7_physics_evidence.csv`. ML rows are archived; F4 rows are new and computed against B4. "Lower" counts the augmentations whose pooled loss fell.
+Matched augmentations are counted against their own baselines from `f7_physics_evidence.csv`. ML rows are archived; F4 rows are new and computed against B4. "Lower" counts the evaluated augmentations whose pooled loss fell. **Only rows with status `evaluated` are counted.** The matrix's 46 `not evaluated` category entries stay in the CSV as coverage information. They are not configurations, and the earlier version of this table wrongly counted them as such (corrected after Researcher 1's 22:19 IST review (12 Dec 2026)).
 
-| Family / policy | Augmentations | Lower QLIKE | Lower RMSE | Lower MAE | Original-family Holm result |
-|---|---|---|---|---|---|
-| Ridge (tuned) | 15 | 14 | 5 | 0 | exploratory DM only (no family) |
-| XGBoost tuned / fixed | 15 / 15 | 8 / 5 | 1 / 1 | 0 / 0 | 0 of 228 |
-| MLP tuned / controlled (D2) | 15 / 15 | 1 / 4 | 0 / 1 | 0 / 1 | 42 of 108, all favouring the conventional MLP |
-| LSTM tuned / controlled (D4) | 15 / 15 | 0 / 0 | 1 / 0 | 0 / 0 | 0 of 48 |
-| GARCH-X (F4, prespecified) | 5 | 3 | 0 | 0 | 0 of 72 |
+| Family / policy | Evaluated augmentations | Not evaluated (coverage only) | Lower QLIKE | Lower RMSE | Lower MAE | Original-family Holm result |
+|---|---|---|---|---|---|---|
+| Ridge (tuned) | 15 | 0 | 14 | 5 | 0 | exploratory DM only (no family) |
+| XGBoost tuned | 9 | 6 | 8 | 1 | 0 | 0 of 228 (XGBoost family) |
+| XGBoost fixed | 9 | 6 | 5 | 1 | 0 | (same family) |
+| MLP tuned (D2) | 9 | 6 | 1 | 0 | 0 | 42 of 108, all favouring the conventional MLP |
+| MLP controlled (D2) | 9 | 6 | 4 | 1 | 1 | (same family) |
+| LSTM tuned (D4) | 4 | 11 | 0 | 1 | 0 | 0 of 48 |
+| LSTM controlled (D4) | 4 | 11 | 0 | 0 | 0 | (same family) |
+| GARCH-X physics arms (F4: GX-H, GX-PE, GX-D, GX-ALL) | 4 | – | 3 (GX-H, GX-PE, GX-ALL) | 0 | 0 | 0 of 72 (F4 family) |
+| GARCH-X conventional-feature control (F4: GX-RV) | 1 | – | 0 | 0 | 0 | (same family) |
+
+GX-RV adds ln RV22_past, a conventional feature, so it is reported apart from the physics arms. Against B4, the QLIKE changes are: GX-H −3.4%, GX-PE −2.7%, GX-D +1.6%, GX-ALL −7.0%, GX-RV +1.4%.
 
 **Reading.**
-- Physics descriptors mostly lower QLIKE in linear and variance-equation models (Ridge, GARCH-X), less often in trees, and rarely in neural networks.
+- Physics descriptors mostly lower QLIKE in linear and variance-equation models (Ridge 14/15; GARCH-X physics arms 3/4), less often in trees (8/9 tuned, 5/9 fixed), and rarely in neural networks (MLP 1/9 and 4/9; LSTM 0/4 and 0/4).
 - They almost never lower MAE.
 - No prespecified family establishes an incremental benefit.
 - **F6 corrections apply here.** Weak correlation with RV22 does not establish incremental information. The diffusion exponent comes from the signed-return log-price path. GX-PE's distribution shift is a plausible partial explanation, not a causal one.

@@ -66,7 +66,7 @@ The supplement's `README.md`, `SHA256_MANIFEST.csv` and `verification.json` were
 
 **Regime labels embedded in the archives:** D2, D3 and D5 use the D5 rule (129 / 229 / 650); D4 uses the D4/D6-C rule (129 / 224 / 655). Agreement is reported in F7 report §2.
 
-**Still missing** (Researcher 1 is checking): independent historical membership references outside the forecast archives.
+**Explicit limitation (accepted by Researcher 1, 22:19 IST; not a merge blocker):** there are no independent historical membership references outside the forecast archives. The two historical regime rules (5 differing origins; maximum 18% regime-QLIKE sensitivity) are accepted as documented.
 
 ## 4. Comparison rules for D7
 

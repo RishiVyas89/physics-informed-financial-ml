@@ -86,4 +86,4 @@ Order of dependencies: F3 reads the private F2 ledger; F5 reads the F3 selection
 - Mathematica's FindMinimum gave a warning on F4 fold 2 GX-D. The optimum still agrees with Python.
 - Mathematica's Spearman tie handling differs from SciPy by up to 2.2e-5 (F1).
 - ML phases used two regime-threshold rules (D4 vs D5 training populations), which differ at 5 origins. F7 uses the D4/D6-C labels and reports the D5-rule sensitivity: at most an 18% change in a regime QLIKE, with no change of regime leader.
-- Independent historical membership references outside the forecast archives are not available yet (Researcher 1 is checking).
+- There are no independent historical membership references outside the forecast archives. This is an explicit limitation, accepted by Researcher 1 (22:19 IST) as not blocking the merge.
