@@ -1,6 +1,6 @@
 # Protocol clarification log
 
-Protocol: `python/finance/f_protocol.json`, id `F-econometrics-v0.1-F0-proposed`. **The protocol file is not edited by anything in this log.**
+Protocol: `python/finance/f_protocol.json`, id `F-econometrics-v0.1-F0-proposed`, kept unchanged. **CL-1 to CL-5 were approved by decision 5 of the PR #1 review and are part of protocol v1.0** (`python/finance/f_protocol_v1.0.json`; decision log `docs/finance/protocol_v1.0_decision_log.md`). CL-6 (EGARCH centring) is recorded there.
 
 A *clarification* fixes how the code implements a point the protocol states but leaves underspecified. It does not change any model, sample, information set, mapping, loss, test family or decision rule. A change to the protocol would need a new protocol version agreed with Researcher 1 before any scoring.
 
@@ -22,11 +22,11 @@ Every entry here was decided before any model was fitted or scored on the real d
 
 The F0 regression tests (23/23) and the F2 Mathematica cross-check (21/21) still pass with the new environment.
 
-## Approved decisions awaiting protocol v1.0
+## Approved decisions (now in protocol v1.0)
 
 | ID | Decided | Decision | Basis | Status |
 |---|---|---|---|---|
-| D-A5 | 2026-12-12, Researcher 2 (option A of [egarch_t_moments.md](egarch_t_moments.md)) | Candidate A5_EGARCH111_t is replaced by **A5_EGARCH111_GED**: EGARCH(1,1,1) with unit-variance generalised-error innovations of shape ν, ν > 1. Index 10 and the selection rule are unchanged. Multi-step forecasts use the project's seeded simulator (`egarch_sim.py`); arch with a seeded `rng` callable is the cross-check | Under Student-t innovations, E[σ^p_{t+h}] is infinite for h ≥ 2 (both forecast mappings undefined). Under the GED with ν > 1, all moments are finite | approved; the ν lower bound (1.05 proposed; arch's default is 1.01) is to be fixed in v1.0. To be entered in v1.0 with decisions 1–7, before any F3 fit |
+| D-A5 | 2026-12-12, Researcher 2 (option A of [egarch_t_moments.md](egarch_t_moments.md)) | Candidate A5_EGARCH111_t is replaced by **A5_EGARCH111_GED**: EGARCH(1,1,1) with unit-variance generalised-error innovations of shape ν, ν > 1. Index 10 and the selection rule are unchanged. Multi-step forecasts use the project's seeded simulator (`egarch_sim.py`); arch with a seeded `rng` callable is the cross-check | Under Student-t innovations, E[σ^p_{t+h}] is infinite for h ≥ 2 (both forecast mappings undefined). Under the GED with ν > 1, all moments are finite | **entered in protocol v1.0** (2026-12-12) with ν ∈ [1.05, 500]; a fitted ν at the bound is flagged |
 
 **Verification (synthetic, `test_oi1_egarch.py`, 10/10).** GED draws have unit variance and the correct E|z|. The seeded simulator equals arch's simulation with the same draws (2×10⁻¹⁶). Monte Carlo converges to the exact moments (by quadrature) at ν = 1.05, 1.4 and 2, with |z| ≤ 1.9 at 10⁴–10⁶ paths, and GED with ν = 2 reproduces the Gaussian exactly.
 

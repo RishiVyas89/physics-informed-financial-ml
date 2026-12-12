@@ -1,4 +1,5 @@
-"""F2 conventional volatility models, implemented as specified in python/finance/f_protocol.json.
+"""F2 conventional volatility models, implemented as specified in python/finance/f_protocol_v1.0.json
+(unchanged for F2 from v0.1, python/finance/f_protocol.json).
 
 Models (protocol `candidate_models.F2_conventional`):
     B1_HV22       RV5_hat = sqrt(5/22) * RV22_past, no parameters

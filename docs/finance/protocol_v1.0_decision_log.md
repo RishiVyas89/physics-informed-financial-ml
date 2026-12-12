@@ -1,0 +1,78 @@
+# Protocol v1.0: decision log
+
+**Protocol:** [`python/finance/f_protocol_v1.0.json`](../../python/finance/f_protocol_v1.0.json) (`F-econometrics-v1.0`). It supersedes v0.1, [`f_protocol.json`](../../python/finance/f_protocol.json), which is kept unchanged as the record of the proposal. v1.0 stores v0.1's SHA-256.
+
+**Review:** Researcher 1 (Pranay) reviewed PR #1, and Researcher 2 approved all of his decisions on 2026-12-12.
+
+**Timing:** every decision below was made **before any model was fitted or scored on the real development folds**. F1 was descriptive only, and F0/F2-preparation used synthetic data only.
+
+## Decisions on PR #1
+
+| # | Decision (Researcher 1, approved) | How v1.0 implements it |
+|---|---|---|
+| 1 | Keep all 60 tests in one primary Holm-corrected family. Clearly distinguish bandwidth sensitivity checks from independent comparisons | `evaluation.family_size` keeps 5 comparisons × 3 losses × 4 HAC lags = 60 tests and one Holm correction. `evaluation.bandwidth_sensitivity` states that the four lags (4, 10, 20, 40) test the *same* comparison–loss hypothesis, so there are 15 distinct hypotheses. All 60 enter Holm, which is conservative. Results are grouped by comparison–loss, and agreement across lags is never counted as replication. `holm_timing`: Holm is applied once, when all 60 p-values exist (after F3). F2 reports C1 and C2 unadjusted |
+| 2 | M (matched estimation window) primary, L (longer history) secondary. Clarify that M is a matched-history convention, not an identical information set to the ML models | `information_sets.M_versus_ML_information_set`: M uses exactly the returns contained in the ML training origins' RV5 labels, but the ML models' rolling features (252/504-session Hurst, entropy and diffusion windows, RV22) also use returns before P₀. So the econometric models see slightly *less* history than the ML models. L (all returns from position 1) bounds the effect. L results are descriptive and never enter the test family |
+| 3 | Primary mapping sqrt(E[five-session cumulative variance]). Expected realised volatility by simulation as the prespecified secondary mapping. Explain the Jensen gap and its implications for RMSE, MAE and QLIKE | `forecast_mapping.jensen_gap_and_losses` (see below) |
+| 4 | Advanced-model selection by inner-validation QLIKE only, with the deterministic tie-break. Freeze the handling of failed candidates and incomplete-fold comparisons before scoring | `model_selection.failed_candidates_and_incomplete_folds`, rules R1–R6 (see below) |
+| 5 | Approve CL-1 to CL-5 | `clarifications` (see below) |
+| 6 | OI-1: own seeded EGARCH simulator as primary, arch with an explicitly seeded `rng` callable as cross-check; verify reproducibility, innovation conventions and Monte Carlo convergence (Gaussian and Student-t); check that the multi-step expected variance of EGARCH-t is finite | Done; see the note to Researcher 1 below |
+| 7 | Python 3.13.3 and Mathematica 13.0.1 acceptable with documented environments | `environment.approved`; `requirements-finance.txt` |
+
+### Note to Researcher 1 on decision 6 (OI-1 and A5)
+
+The investigation you asked for found that **the multi-step expected variance of EGARCH-t is not finite**. So **A5_EGARCH111_t has been replaced by A5_EGARCH111_GED** (decision D-A5, approved by Researcher 2 on 2026-12-12, before any F3 fit).
+
+- **The result.** Under Student-t innovations, E[σ^p_{t+h} | F_t] = ∞ for every p > 0 and h ≥ 2, unless α ≤ −|γ|. The cause is that the Student-t has no moment generating function, and the h = 2 term contains E[exp(α|z| + γz)]. So both the primary and the secondary mapping are infinite for EGARCH-t.
+- **Why simulation hides it.** In a synthetic example (α = 0.15, γ = −0.08, ν = 6), the integral diverges only beyond |z| ≈ 100, which simulation essentially never reaches. The simulated mean therefore *looks* converged (5.957 at 10⁶ paths, stable across seeds) while the target is infinite. Derivation and numbers: [egarch_t_moments.md](egarch_t_moments.md).
+- **The replacement.** A5 is now EGARCH with unit-variance GED innovations (as in Nelson 1991), shape **ν ∈ [1.05, 500]**. All moments are finite for ν > 1. A fitted ν at the bound is flagged in the results, not substituted. Index 10 and the selection rule are unchanged.
+- **The simulator** ([egarch_sim.py](../../python/finance/egarch_sim.py)) is verified in [test_oi1_egarch.py](../../python/finance/test_oi1_egarch.py), 10/10:
+  - innovation conventions: unit variance, and E|z| checked by quadrature for the normal, t and GED laws;
+  - seeded reproducibility;
+  - bitwise agreement with arch when arch is fed the same seeded draws, for normal, t and GED;
+  - Gaussian Monte Carlo matching the exact closed-form moments;
+  - GED Monte Carlo matching exact quadrature moments at ν = 1.05, 1.4 and 2;
+  - the mean of E[ln σ²] matching theory for all three laws.
+- **arch's own seeding.** arch's `random_state` argument does not seed `method="simulation"`; the same seed gave 4.332, 4.349 and 4.323. It is never used.
+
+## Jensen gap and the three losses (decision 3)
+
+Let S = Σ_{h=1..5} r²_{t+h}. The target is RV5 = √S.
+
+- **The gap.** The primary forecast is √E[S|F_t] and the secondary is E[√S|F_t]. By Jensen's inequality, √E[S] ≥ E[√S]. On synthetic GARCH(1,1) the gap is about 5–6% (F0 and F2 preparation).
+- **QLIKE.** It is evaluated on squares (target² = S, forecast²), and its expected value is minimised by forecast² = E[S|F_t]: **the primary mapping is the QLIKE-consistent forecast.** QLIKE is robust to noise in an unbiased variance proxy (Patton 2011). The secondary mapping understates E[S] and is penalised.
+- **RMSE.** On RV5, RMSE is minimised by E[√S|F_t], i.e. the secondary mapping. The primary mapping carries an upward bias of about the size of the gap and pays a squared-bias penalty. The ML models are trained by squared error and so target E[√S|F_t]. RMSE comparisons against them therefore partly reflect the mapping, not only forecasting skill.
+- **MAE.** It is minimised by the conditional median of √S, which lies below both mappings for right-skewed S. Neither mapping is MAE-optimal.
+- **Consequence.** Each loss is read against the quantity the forecast estimates. QLIKE is the loss consistent with the primary mapping, and the mapping is not switched after scoring. The secondary mapping is reported alongside, so readers can see how much of an RMSE/MAE gap is due to the mapping.
+
+## Frozen rules for failed candidates and incomplete folds (decision 4)
+
+- **R1 (failure).** A model fails in a fold when all three starts fail, or when any of its primary-mapping forecasts in that fold is non-finite or non-positive. It then has no forecasts in that fold: no substitution, no refit with other settings, no partial fold.
+- **R2 (selection eligibility).** A candidate whose inner-window fit fails is ineligible for selection in that fold. If all five A candidates fail in the inner window, "F3 selected" is undefined in that fold.
+- **R3 (no fallback).** If the selected candidate then fails its outer-window fit, "F3 selected" has no forecasts in that fold. The next-ranked candidate is not used.
+- **R4 (incomplete comparisons).** A comparison uses only folds where both models have all 252 forecasts.
+  - With fewer than 4 such folds, it is reported as "incomplete (k/4 folds)" and tested on those folds only.
+  - With 0 folds, or a degenerate HAC variance, the test is "not estimable" and enters Holm with p = 1. The family stays at 60 tests.
+- **R5 (bounds).** A fitted ν or λ at a bound is flagged. It does not make the model fail.
+- **R6.** R1–R5 are frozen before any real-data fit.
+
+## Clarifications (decision 5)
+
+These are approved as clarifications, not changes. Details and verification are in [protocol_clarifications.md](protocol_clarifications.md).
+
+- **CL-1:** `model_index` = 1-based position in the candidate list (B1 = 1 … A5 = 10).
+- **CL-2:** ARCH(1) retry starts are α = 0.05, then 0.10, with ω = mean(x²)(1 − α).
+- **CL-3:** the secondary mapping is undefined for B1_HV22.
+- **CL-4:** B2b uses a bounded search plus an explicit evaluation of both bounds; a λ at a bound is flagged.
+- **CL-5:** folds come from the audited `evaluate_xgboost_physics.folds` (primary). The independent `fold_plan` must agree exactly. scikit-learn 1.9.1 and xgboost 3.4.1 are pinned in `.venv-finance`.
+- **CL-6 (new implementation note; for Researcher 1's acknowledgement):** EGARCH centres |z| with E|z| under the innovation law, as v0.1 says. arch always uses √(2/π), so estimates are mapped with ω = ω_arch − α(√(2/π) − E|z|) and reported in the protocol centring. It is the same model and likelihood under a different parameterisation.
+
+## Data handling (confirmed 2026-12-12)
+
+- The private handoff ZIP is outside the repository. No `.zip` file exists in the working tree, and none is tracked.
+- Dated per-origin forecasts are written only to `results/tables/finance/private/`, which is gitignored.
+- The original test period is never accessed. The snapshot ends at the 2023-03-21 cutoff, and the F0 data check confirms this.
+- The D0–D6 ML research and its archived results are read-only references and are never modified.
+
+## Reference
+
+Patton, A. J. (2011). Volatility forecast comparison using imperfect volatility proxies. *Journal of Econometrics* 160(1), 246–256. doi:10.1016/j.jeconom.2010.03.034 (verified via Crossref, 2026-12-12).
