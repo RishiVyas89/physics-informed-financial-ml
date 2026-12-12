@@ -24,6 +24,7 @@ OUT = ROOT / "results" / "tables" / "finance" / "oi1_egarch_simulation.json"
 SEED = 20261211
 P_ARCH = (0.0, 0.15, -0.08, 0.97)          # (omega, alpha, gamma, beta), arch centring, as in F0
 NU = 6.0
+NU_GED = 1.4
 RESULTS, FAILURES = {}, []
 
 
@@ -80,13 +81,13 @@ def main():
     a1 = es.forecast_origins([lns2, lns2 + 0.1], model_params("normal"), "normal", fold=2, model_index=9)
     a2 = es.forecast_origins([lns2, lns2 + 0.1], model_params("normal"), "normal", fold=2, model_index=9)
     a3 = es.forecast_origins([lns2, lns2 + 0.1], model_params("normal"), "normal", fold=3, model_index=9)
-    b1 = es.forecast_origins([lns2], model_params("t", NU), "t", fold=2, model_index=10, nu=NU)
+    b1 = es.forecast_origins([lns2], model_params("ged", NU_GED), "ged", fold=2, model_index=10, nu=NU_GED)
     _ = np.random.random(1000)                      # global numpy state must not matter
-    b2 = es.forecast_origins([lns2], model_params("t", NU), "t", fold=2, model_index=10, nu=NU)
+    b2 = es.forecast_origins([lns2], model_params("ged", NU_GED), "ged", fold=2, model_index=10, nu=NU_GED)
     check("seeded_reproducibility",
           np.array_equal(a1["var_path"], a2["var_path"]) and np.array_equal(b1["expected_rv"], b2["expected_rv"])
           and not np.array_equal(a1["var_path"], a3["var_path"]),
-          seeds={"fold2_A4": SEED + 200 + 9, "fold3_A4": SEED + 300 + 9, "fold2_A5": SEED + 200 + 10})
+          seeds={"fold2_A4": SEED + 200 + 9, "fold3_A4": SEED + 300 + 9, "fold2_A5_GED": SEED + 200 + 10})
 
     # The arch default (random_state) is not reproducible: documents OI-1.
     eps, _ = gc.simulate_egarch(5000, *P_ARCH, np.random.default_rng(SEED + 1))
@@ -97,24 +98,24 @@ def main():
 
     # ------------------------------------------------------------ 3. cross-check against arch with a seeded rng
     cross = {}
-    for dist, nu in (("normal", None), ("t", NU)):
+    for dist, nu in (("normal", None), ("t", NU), ("ged", NU_GED)):
         params = list(P_ARCH) + ([nu] if nu else [])
-        res = arch_model(eps, mean="Zero", vol="EGARCH", p=1, o=1, q=1, dist=dist if dist == "t" else "normal",
+        res = arch_model(eps, mean="Zero", vol="EGARCH", p=1, o=1, q=1, dist=dist,
                          rescale=False).fix(params)
         s2_next = res.forecast(horizon=1, reindex=False).variance.to_numpy()[-1, 0]
-        rs_arch = es.rng_for(4, 10 if nu else 9)
+        rs_arch = es.rng_for(4, 9 if dist == "normal" else 10)
         f_arch = res.forecast(horizon=5, method="simulation", simulations=10_000, reindex=False,
                               rng=lambda size: es.draw(rs_arch, dist, size, nu))
         arch_path = f_arch.variance.to_numpy()[-1]
         arch_sims = f_arch.simulations.values[-1]                      # (paths, horizon) returns
         ours = es.forecast_origins([np.log(s2_next)], model_params(dist, nu), dist, fold=4,
-                                   model_index=10 if nu else 9, nu=nu)
-        rs_own = es.rng_for(4, 10 if nu else 9)
+                                   model_index=9 if dist == "normal" else 10, nu=nu)
+        rs_own = es.rng_for(4, 9 if dist == "normal" else 10)
         own = es.forecast_origin(np.log(s2_next), model_params(dist, nu), dist, rs_own, nu)
         arch_rv = float(np.sqrt((arch_sims ** 2).sum(axis=1)).mean())
         cross[dist] = {"max_rel_var_path_gap": float(np.max(np.abs(ours["var_path"][0] / arch_path - 1))),
                        "rel_expected_rv_gap": abs(own["expected_rv"] / arch_rv - 1)}
-    check("matches_arch_with_seeded_rng_normal_and_t",
+    check("matches_arch_with_seeded_rng_normal_t_ged",
           all(v["max_rel_var_path_gap"] < 1e-12 and v["rel_expected_rv_gap"] < 1e-12 for v in cross.values()),
           detail=cross, note="model-centred omega mapped to arch's sqrt(2/pi) centring")
 
@@ -133,7 +134,7 @@ def main():
     # Finite target for both laws: E[ln s2[t+h]] = omega (1+..+beta^(h-2)) + beta^(h-1) ln s2[t+1] when |z| is
     # centred with its own E|z| (E[g(z)] = 0). This also confirms the centring convention.
     cen = {}
-    for dist, nu in (("normal", None), ("t", NU)):
+    for dist, nu in (("normal", None), ("t", NU), ("ged", NU_GED)):
         w, a, g, b = model_params(dist, nu)
         rs = np.random.RandomState(SEED + 5)
         z = es.draw(rs, dist, (1_000_000, 5), nu)
@@ -142,8 +143,30 @@ def main():
         target = np.array([w * sum(b ** k for k in range(h - 1)) + b ** (h - 1) * lns2 for h in range(1, 6)])
         zstat = (ln.mean(0) - target) / (ln.std(0, ddof=1) / np.sqrt(ln.shape[0]) + 1e-300)
         cen[dist] = {"max_abs_z_h2_to_h5": float(np.max(np.abs(zstat[1:])))}
-    check("log_variance_mean_matches_theory_normal_and_t", all(v["max_abs_z_h2_to_h5"] < 4 for v in cen.values()),
+    check("log_variance_mean_matches_theory_normal_t_ged", all(v["max_abs_z_h2_to_h5"] < 4 for v in cen.values()),
           detail=cen)
+
+    # GED (A5 replacement): finite moments; Monte Carlo converges to the exact value (quadrature), incl. near nu = 1.
+    ged = {}
+    for nu_g in (1.05, NU_GED, 2.0):
+        w, a, g, b = model_params("ged", nu_g)
+        exact_g = es.exact_var_path(lns2, w, a, g, b, "ged", nu_g)
+        rows = {}
+        for paths in (10_000, 100_000, 1_000_000):
+            o = es.forecast_origin(lns2, (w, a, g, b), "ged", np.random.RandomState(SEED + 77 + paths), nu_g,
+                                   paths=paths)
+            rows[paths] = {"sum_var": o["sum_var"], "se": o["sum_var_se"], "z": (o["sum_var"] - exact_g.sum()) / o["sum_var_se"]}
+        ged[nu_g] = {"exact_sum": float(exact_g.sum()), "mc": rows}
+    w, a, g, b = model_params("normal")
+    gauss_vs_ged2 = abs(es.exact_var_path(lns2, *model_params("ged", 2.0), "ged", 2.0).sum()
+                        - es.exact_var_path(lns2, w, a, g, b, "normal").sum())
+    check("ged_mc_converges_to_exact", all(abs(r["z"]) < 4 for v in ged.values() for r in v["mc"].values())
+          and gauss_vs_ged2 < 1e-8, detail=ged, ged_nu2_equals_gaussian_gap=gauss_vs_ged2,
+          note="GED with nu = 2 is the Gaussian: exact paths agree")
+    zg = es.draw(np.random.RandomState(SEED), "ged", 4_000_000, NU_GED)
+    check("ged_draws_unit_variance_and_e_abs", abs(zg.var() - 1) < 0.01
+          and abs(np.abs(zg).mean() - es.e_abs_z("ged", NU_GED)) < 3e-3,
+          sample_var=zg.var(), sample_e_abs=np.abs(zg).mean(), e_abs=es.e_abs_z("ged", NU_GED))
 
     # Student-t: E[s2[t+h]] is infinite for h >= 2 (see docs/finance/egarch_t_moments.md). The simulated mean
     # is still finite and looks stable, which is the hazard: show it across seeds and path counts.
@@ -167,7 +190,7 @@ def main():
           note=f"alpha={a}, gamma={g}, nu={NU}: integral over |z|<M diverges as M grows")
 
     OUT.write_text(json.dumps({"meta": {"seed": SEED, "data": "synthetic only", "failures": FAILURES,
-                                        "parameters_arch_centring": P_ARCH, "nu": NU},
+                                        "parameters_arch_centring": P_ARCH, "nu_t": NU, "nu_ged": NU_GED},
                                "checks": RESULTS}, indent=1, allow_nan=False), encoding="utf-8")
     print(f"\n{len(RESULTS) - len(FAILURES)}/{len(RESULTS)} checks passed")
     return 1 if FAILURES else 0

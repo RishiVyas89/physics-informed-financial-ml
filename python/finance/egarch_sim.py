@@ -42,7 +42,49 @@ def draw(rs, dist, size, nu=None):
         return rs.standard_normal(size)
     if dist == "t":
         return rs.standard_t(nu, size) * np.sqrt((nu - 2) / nu)
+    if dist == "ged":
+        # |z| = G^(1/nu) / sqrt(Gamma(3/nu)/Gamma(1/nu)), G ~ Gamma(1/nu, 1), random sign: density proportional to
+        # exp(-|z sqrt(Gamma(3/nu)/Gamma(1/nu))|^nu), unit variance (same construction as arch's GED simulator)
+        mag = rs.standard_gamma(1 / nu, size) ** (1.0 / nu)
+        sign = 2.0 * rs.randint(0, 2, size) - 1.0
+        return mag * sign / np.sqrt(np.exp(special.gammaln(3 / nu) - special.gammaln(1 / nu)))
     raise ValueError(dist)
+
+
+def ged_pdf(x, nu):
+    """Unit-variance GED density."""
+    k = np.sqrt(np.exp(special.gammaln(3 / nu) - special.gammaln(1 / nu)))
+    return nu * k / (2 * np.exp(special.gammaln(1 / nu))) * np.exp(-np.abs(k * x) ** nu)
+
+
+def ged_logpdf(x, nu):
+    k = np.sqrt(np.exp(special.gammaln(3 / nu) - special.gammaln(1 / nu)))
+    return np.log(nu * k / 2) - special.gammaln(1 / nu) - np.abs(k * x) ** nu
+
+
+def mgf_g(s, alpha, gamma, c, logpdf):
+    """E exp(s (alpha (|z| - c) + gamma z)) for a symmetric density, by quadrature in log space
+    (finite for the GED with nu > 1; each term is exp(linear - |kx|^nu), so no overflow)."""
+    from scipy import integrate
+    f = lambda x: np.exp(s * (alpha + gamma) * x + logpdf(x)) + np.exp(s * (alpha - gamma) * x + logpdf(x))
+    return float(np.exp(-s * alpha * c) * integrate.quad(f, 0, np.inf, limit=1000)[0])
+
+
+def exact_var_path(lns2_next, omega, alpha, gamma, beta, dist, nu=None, horizon=HORIZON):
+    """Exact E[s2[t+h] | F_t], h = 1..H, model centring (c = E|z|), by the product formula.
+    Gaussian: closed form; GED: quadrature. Not defined (infinite) for Student-t when h >= 2."""
+    c = e_abs_z(dist, nu)
+    out = [float(np.exp(lns2_next))]
+    for h in range(2, horizon + 1):
+        det = omega * sum(beta ** k for k in range(h - 1)) + beta ** (h - 1) * lns2_next
+        if dist == "normal":
+            fac = [gaussian_mgf_g(beta ** (h - 1 - j), alpha, gamma, c) for j in range(1, h)]
+        elif dist == "ged":
+            fac = [mgf_g(beta ** (h - 1 - j), alpha, gamma, c, lambda x: ged_logpdf(x, nu)) for j in range(1, h)]
+        else:
+            raise ValueError("infinite for Student-t innovations when h >= 2 (docs/finance/egarch_t_moments.md)")
+        out.append(float(np.exp(det) * np.prod(fac)))
+    return np.array(out)
 
 
 def omega_for_arch(omega, alpha, dist, nu=None):

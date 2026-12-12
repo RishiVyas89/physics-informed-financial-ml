@@ -1,6 +1,6 @@
 # EGARCH with Student-t innovations: are multi-step variance forecasts finite?
 
-Prepared 2026-12-12 for the decision on candidate A5_EGARCH111_t. The numerical checks are in [test_oi1_egarch.py](../../python/finance/test_oi1_egarch.py), with results in `results/tables/finance/oi1_egarch_simulation.json`. **No option below has been chosen; that decision is yours.**
+Prepared 2026-12-12 for the decision on candidate A5_EGARCH111_t. The numerical checks are in [test_oi1_egarch.py](../../python/finance/test_oi1_egarch.py), with results in `results/tables/finance/oi1_egarch_simulation.json`. **Decision (2026-12-12): option A, EGARCH-GED.** It is recorded as D-A5 in [protocol_clarifications.md](protocol_clarifications.md); the ν lower bound is to be fixed in protocol v1.0. The GED simulation is verified in `test_oi1_egarch.py`: Monte Carlo matches exact quadrature moments at ν = 1.05, 1.4 and 2.
 
 ## 1. Result
 
