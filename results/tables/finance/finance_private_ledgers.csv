@@ -1,0 +1,10 @@
+path,bytes,sha256,rows,columns,key_columns,value_column_pattern
+results/tables/finance/private/f2_forecasts.csv,672363,ddfa1c9a81cbcac318b12566e3d5a59b5d16c2c8b499951b4e5f634fd46ce92b,1008.0,35.0,Date|fold|session_position|actual|ridge_E0,<model>|L|primary; <model>|L|secondary; <model>|L|var_h1; <model>|M|primary; <model>|M|secondary; <model>|M|var_h1
+results/tables/finance/private/f2_mathematica_forecasts.json,152750,a21c26d8f0851a5c5e3edcd6638265108a4a77a9d6a0888391689c470595d918,,,JSON,
+results/tables/finance/private/f2_real_windows.json,12118,622f419dbd8f3698a9a5c7caf90038c310fe6bdba54e6fc3b72d00c521e6fae8,,,JSON,
+results/tables/finance/private/f3_forecasts.csv,503743,b2f4a003e650faca1ded13a26b2a71ba3d507ffd1ec95a05461b7fc3a034bc0d,1008.0,26.0,Date|fold|session_position|actual,<model>|L|primary; <model>|L|secondary; <model>|M|primary; <model>|M|secondary
+results/tables/finance/private/f4_forecasts.csv,566489,d8f9351963ea396a4a20f0e4fae556b471c73e0af25fa6672a82ee5f3be7f776,1008.0,29.0,Date|fold|session_position|actual,<model>|primary; <model>|revert; <model>|secondary
+results/tables/finance/private/f4_mathematica_forecasts.json,174898,1a170d3ad20b458339fda6e447bee90c033f5451c7db469c294aac55c64b501e,,,JSON,
+results/tables/finance/private/f4_mathematica_input.json,10459,b1b78b43a2aa0522d9d19b7f75473876f5b3ab65fe77562aa7ffa47b1f3424a8,,,JSON,
+results/tables/finance/private/f5_forecasts.csv,462352,17bcfd2aa2f149beb0040c4ffc93fe469d0e9de1350beab1a7d1c1d8c63440e0,1007.0,24.0,Date|fold|session_position|loss_next,<model>|0.95|ES; <model>|0.95|VaR; <model>|0.99|ES; <model>|0.99|VaR
+results/tables/finance/private/f6_origin_regimes.csv,30476,173059948d5c7688a0563fd5b8bbcf44703b9f5189b9a6d3e86724b8af763ff9,1008.0,5.0,Date|session_position|fold|regime|retrospective_extreme,

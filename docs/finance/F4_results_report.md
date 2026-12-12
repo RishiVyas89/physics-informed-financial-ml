@@ -172,3 +172,14 @@ Reproduce (requires the private F2 outputs and the D1 forecasts):
 ```powershell
 .\.venv-finance\Scripts\python.exe python/finance/compare_f4_mathematica.py
 ```
+
+## 10. Researcher 1 review (12 Dec 2026, 20:20 IST; reviewed commit 56abc38)
+
+Researcher 1 accepts F4 as computationally complete, with the documented validation exception. He asked that the following six points be kept in the final synthesis. This section was added after the review, and nothing above it was changed.
+
+1. **None of the 72 F4 tests is rejected after Holm.** There is no established incremental forecasting benefit against either B4 or GX-RV.
+2. **The positive |r|-Hurst coefficient in all four folds is an in-sample association only.** It does not establish causality, genuine long-range memory or incremental forecasting value.
+3. **GX-ALL has the lowest descriptive pooled QLIKE**: 0.4461, against B4's 0.4795, i.e. 6.96% lower. (Researcher 1's message says "approximately 6.97%"; the value computed from `f4_results.json` is 6.962%.) It worsens RMSE (+0.3%) and MAE (+4.9%), and it remains exploratory.
+4. **The fold-specific results differ.** GX-H's QLIKE improvement over B4 is concentrated mainly in fold 2 (−0.099, against −0.019 in fold 1 and +0.009 and +0.043 in folds 3 and 4). GX-PE's largest improvement is in fold 4 (−0.046; −0.023 in fold 2; worse than B4 in folds 1 and 3).
+5. **The fold-1 B4 parameter-reproduction exception (§2) is accepted** without loosening the frozen tolerance and without rerunning F4. `b4_reproduction_all_folds: false` and the Mathematica FindMinimum warning for GX-D in fold 2 are kept as recorded.
+6. **F4 is a prespecified exploratory development experiment, not independent confirmatory evidence.** Its features were prespecified but not independent of earlier development findings (design §5), and it uses development data that both streams have analysed repeatedly.
