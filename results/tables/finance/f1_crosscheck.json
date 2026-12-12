@@ -1,0 +1,202 @@
+{
+ "pass": true,
+ "mathematica_version": "13.0.1 for Microsoft Windows (64-bit) (January 28, 2022)",
+ "comparisons": [
+  {
+   "quantity": "moments mean/sd/skew/exkurt",
+   "max_gap": 1.4534760445001465e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "Student-t MLE (loc, scale, nu)",
+   "max_gap": 5.729017523025581e-05,
+   "tolerance": 0.002,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "Normal MLE (mu, sigma)",
+   "max_gap": 0.0,
+   "tolerance": 1e-12,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "Hill alpha left/right (k = 2% n)",
+   "max_gap": 1.3070086504481276e-15,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "ACF r, lags 1-100",
+   "max_gap": 3.469446951953614e-17,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "ACF |r|, lags 1-100",
+   "max_gap": 1.6653345369377348e-16,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "ACF r^2, lags 1-100",
+   "max_gap": 3.3306690738754696e-16,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "ARCH-robust s.e. of ACF r",
+   "max_gap": 1.3877787807814457e-17,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "DFA H of |r| (project DFA grid)",
+   "max_gap": 5.551115123125783e-16,
+   "tolerance": 1e-09,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "corr(r_t, r_{t+k}^2), k = 1-20",
+   "max_gap": 8.326672684688674e-17,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "corr(r_t, |r_{t+k}|), k = 1-20",
+   "max_gap": 9.71445146547012e-17,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "corr(r_t^2, r_{t+k}), k = 1-20",
+   "max_gap": 6.938893903907228e-17,
+   "tolerance": 1e-12,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "news-impact decile means (next RV5^2)",
+   "max_gap": 2.3941183286758403e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "news-impact decile means (next r^2)",
+   "max_gap": 2.504766377424175e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "large-move RV5^2 ratio neg/pos",
+   "max_gap": 0.0,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "RV22 tercile edges",
+   "max_gap": 1.4742563510397478e-16,
+   "tolerance": 1e-12,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "feature means (16)",
+   "max_gap": 3.3493226775253315e-16,
+   "tolerance": 1e-12,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "Spearman, untied features (8 x 2)",
+   "max_gap": 5.551115123125783e-17,
+   "tolerance": 1e-10,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "Spearman, tied PE features (8 x 2; tie convention)",
+   "max_gap": 2.2068807783548472e-05,
+   "tolerance": 0.0001,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "feature means by RV22 tercile (16 x 3)",
+   "max_gap": 3.88983411427735e-16,
+   "tolerance": 1e-12,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T1: moments",
+   "max_gap": 1.219719086140759e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T1: corr(r_t, r_t+1^2), DFA H|r|",
+   "max_gap": 4.440892098500626e-16,
+   "tolerance": 1e-09,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T2: moments",
+   "max_gap": 2.924660207290098e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T2: corr(r_t, r_t+1^2), DFA H|r|",
+   "max_gap": 8.881784197001252e-16,
+   "tolerance": 1e-09,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T3: moments",
+   "max_gap": 6.469253691096786e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T3: corr(r_t, r_t+1^2), DFA H|r|",
+   "max_gap": 1.2212453270876722e-15,
+   "tolerance": 1e-09,
+   "relative": false,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T4: moments",
+   "max_gap": 5.124483525739283e-16,
+   "tolerance": 1e-10,
+   "relative": true,
+   "pass": true
+  },
+  {
+   "quantity": "training-only T4: corr(r_t, r_t+1^2), DFA H|r|",
+   "max_gap": 1.1102230246251565e-15,
+   "tolerance": 1e-09,
+   "relative": false,
+   "pass": true
+  }
+ ]
+}

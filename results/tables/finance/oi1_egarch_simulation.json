@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "seed": 20261211,
+  "data": "synthetic only",
+  "failures": [],
+  "parameters_arch_centring": [
+   0.0,
+   0.15,
+   -0.08,
+   0.97
+  ],
+  "nu_t": 6.0,
+  "nu_ged": 1.4
+ },
+ "checks": {
+  "innovation_conventions": {
+   "pass": true,
+   "t_sample_var": 0.9990688567970232,
+   "t_e_abs_formula": 0.75,
+   "t_e_abs_quadrature": 0.75,
+   "t_e_abs_sample": 0.7497383167985069,
+   "normal_e_abs": 0.7978845608028654,
+   "ged15_unit_variance": 0.9999999999998339,
+   "ged15_e_abs_formula": 0.7673848991402445,
+   "ged15_e_abs_quadrature": 0.7673848991459478,
+   "note": "unit variance; E|z| formulas verified by quadrature; arch centres with sqrt(2/pi) for every law"
+  },
+  "seeded_reproducibility": {
+   "pass": true,
+   "seeds": {
+    "fold2_A4": 20261420,
+    "fold3_A4": 20261520,
+    "fold2_A5_GED": 20261421
+   }
+  },
+  "arch_random_state_not_reproducible_documented": {
+   "pass": true,
+   "sums_same_seed": [
+    4.354424839806223,
+    4.3206119748939384,
+    4.344466457685212
+   ]
+  },
+  "matches_arch_with_seeded_rng_normal_t_ged": {
+   "pass": true,
+   "detail": {
+    "normal": {
+     "max_rel_var_path_gap": 2.220446049250313e-16,
+     "rel_expected_rv_gap": 0.0
+    },
+    "t": {
+     "max_rel_var_path_gap": 0.0,
+     "rel_expected_rv_gap": 0.0
+    },
+    "ged": {
+     "max_rel_var_path_gap": 2.220446049250313e-16,
+     "rel_expected_rv_gap": 2.220446049250313e-16
+    }
+   },
+   "note": "model-centred omega mapped to arch's sqrt(2/pi) centring"
+  },
+  "gaussian_mc_converges_to_exact": {
+   "pass": true,
+   "detail": {
+    "10000": {
+     "sum_var": 6.055815065286122,
+     "se": 0.009104177241831102,
+     "exact": 6.024691136830128,
+     "z": 3.418642632855201
+    },
+    "100000": {
+     "sum_var": 6.021653346650678,
+     "se": 0.002726333583400481,
+     "exact": 6.024691136830128,
+     "z": -1.1142400907748655
+    },
+    "1000000": {
+     "sum_var": 6.02563067211612,
+     "se": 0.0008626518086045585,
+     "exact": 6.024691136830128,
+     "z": 1.0891245768221858
+    }
+   },
+   "note": "exact E[s2] by the folded-normal moment generating function"
+  },
+  "log_variance_mean_matches_theory_normal_t_ged": {
+   "pass": true,
+   "detail": {
+    "normal": {
+     "max_abs_z_h2_to_h5": 0.5269097149935661
+    },
+    "t": {
+     "max_abs_z_h2_to_h5": 0.366309124797111
+    },
+    "ged": {
+     "max_abs_z_h2_to_h5": 1.3069859194286395
+    }
+   }
+  },
+  "ged_mc_converges_to_exact": {
+   "pass": true,
+   "detail": {
+    "1.05": {
+     "exact_sum": 5.904642141486997,
+     "mc": {
+      "10000": {
+       "sum_var": 5.89855177154473,
+       "se": 0.009894549393983956,
+       "z": -0.6155277718832206
+      },
+      "100000": {
+       "sum_var": 5.90765592233924,
+       "se": 0.0032286747390507164,
+       "z": 0.9334420763389368
+      },
+      "1000000": {
+       "sum_var": 5.905236241689941,
+       "se": 0.0010054247922128715,
+       "z": 0.5908947218583835
+      }
+     }
+    },
+    "1.4": {
+     "exact_sum": 5.966805037385626,
+     "mc": {
+      "10000": {
+       "sum_var": 5.966362072151947,
+       "se": 0.00914972184505969,
+       "z": -0.04841297267615136
+      },
+      "100000": {
+       "sum_var": 5.961200498971905,
+       "se": 0.002926820427324522,
+       "z": -1.9148897422599673
+      },
+      "1000000": {
+       "sum_var": 5.966575753562506,
+       "se": 0.0009269763762769878,
+       "z": -0.24734591839392925
+      }
+     }
+    },
+    "2.0": {
+     "exact_sum": 6.024691136830125,
+     "mc": {
+      "10000": {
+       "sum_var": 6.011704692806364,
+       "se": 0.008545245664934673,
+       "z": -1.5197274055034284
+      },
+      "100000": {
+       "sum_var": 6.024066399187795,
+       "se": 0.0027278824334834523,
+       "z": -0.22901926954815371
+      },
+      "1000000": {
+       "sum_var": 6.024421980274129,
+       "se": 0.0008623562316422748,
+       "z": -0.312117598412244
+      }
+     }
+    }
+   },
+   "ged_nu2_equals_gaussian_gap": 3.552713678800501e-15,
+   "note": "GED with nu = 2 is the Gaussian: exact paths agree"
+  },
+  "ged_draws_unit_variance_and_e_abs": {
+   "pass": true,
+   "sample_var": 1.000831570014705,
+   "sample_e_abs": 0.7591320456586524,
+   "e_abs": 0.7586539605025922
+  },
+  "student_t_simulated_mean_reported": {
+   "pass": true,
+   "detail": {
+    "10000": {
+     "mean": 5.961420337905047,
+     "min": 5.948518298046387,
+     "max": 5.978041556628173
+    },
+    "100000": {
+     "mean": 5.956231288779574,
+     "min": 5.953964894040728,
+     "max": 5.961362608510412
+    },
+    "1000000": {
+     "mean": 5.956841365827712,
+     "min": 5.955274204002363,
+     "max": 5.958061465121669
+    }
+   },
+   "note": "finite sample means of an infinite expectation; not a convergence result"
+  },
+  "student_t_mgf_factor_diverges": {
+   "pass": true,
+   "truncated_E_exp_g_z": {
+    "10": 1.1292942215414388,
+    "50": 1.1295816127951048,
+    "100": 1.1673218676915735,
+    "200": 2293145.1086131,
+    "400": 1.5554567444157756e+24
+   },
+   "note": "alpha=0.15, gamma=-0.08, nu=6.0: integral over |z|<M diverges as M grows"
+  }
+ }
+}

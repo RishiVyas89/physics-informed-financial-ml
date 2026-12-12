@@ -1,0 +1,146 @@
+{
+  "checks": [
+    {
+      "check": "delta = 0 recursion equals garch_core (B4) bit for bit",
+      "pass": true,
+      "detail": "max rel 0.0e+00"
+    },
+    {
+      "check": "filter recursion equals explicit loop (GARCH-X)",
+      "pass": true,
+      "detail": "max rel 4.4e-16"
+    },
+    {
+      "check": "check 1: delta = 0 fit from arch's start reproduces arch B4 params (<= 1e-4 rel)",
+      "pass": true,
+      "detail": "7.5e-05"
+    },
+    {
+      "check": "check 1: ... and log-likelihood (<= 1e-6)",
+      "pass": true,
+      "detail": "4.6e-07"
+    },
+    {
+      "check": "check 2: loglik at arch params equals arch's (<= 1e-8)",
+      "pass": true,
+      "detail": "0.0e+00"
+    },
+    {
+      "check": "check 3: forecasts at arch params equal f2_models (<= 1e-12 rel)",
+      "pass": true,
+      "detail": "3.3e-16"
+    },
+    {
+      "check": "check 4: secondary mapping equals f2_models exactly (same seed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "start value equals F2's sigma2_0 exactly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "delta recovered across 8 replications (|z| of mean < 3)",
+      "pass": true,
+      "detail": "mean 0.492 vs 0.5, z = -0.43"
+    },
+    {
+      "check": "optimum log-likelihood >= truth's in every replication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sandwich SE agrees with replication spread (ratio in [0.5, 2])",
+      "pass": true,
+      "detail": "ratio 1.22"
+    },
+    {
+      "check": "GX loglik >= B4 loglik (nested)",
+      "pass": true,
+      "detail": "gain 1.33e+00"
+    },
+    {
+      "check": "irrelevant regressor: LR statistic small (< 6.63)",
+      "pass": true,
+      "detail": "LR 2.66"
+    },
+    {
+      "check": "nested-optimum check rejects every start when B4's loglik is not attained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "a failed start is followed by the next start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "delta beyond the bound: estimate at 3 is flagged and SE undefined",
+      "pass": true,
+      "detail": "delta [3.]"
+    },
+    {
+      "check": "sigma2 positive and finite at |delta z| = 48",
+      "pass": true,
+      "detail": "min 2.00e-01"
+    },
+    {
+      "check": "overflow guard fires when |delta z| >= 50",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "degenerate (constant) regressor is refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "forecast at t unchanged when returns after t and regressors after t+1 change",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "forecast at t does depend on the regressor for date t+1 (known at t)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "standardisation moments ignore non-training entries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aligned physics value for sigma2_t does not use r_t",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aligned RV22 for sigma2_t (stored row t-1) does not use r_t",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "analytic frozen-regressor path equals Monte Carlo E[sum r^2] (|z| < 3)",
+      "pass": true,
+      "detail": "z = -1.13"
+    },
+    {
+      "check": "mean-reversion policy: h = 1 identical, h >= 2 uses omega",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "AR(1) exact E[exp(delta z_{t+h})] matches simulation, h = 2..5 (|z| < 3)",
+      "pass": true,
+      "detail": "max |z| = 0.46"
+    },
+    {
+      "check": "frozen approximation differs from the exact AR(1) expectation (Jensen and drift)",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 28,
+  "total": 28
+}
