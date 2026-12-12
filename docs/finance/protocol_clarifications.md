@@ -22,6 +22,17 @@ Every entry here was decided before any model was fitted or scored on the real d
 
 The F0 regression tests (23/23) and the F2 Mathematica cross-check (21/21) still pass with the new environment.
 
+## F3 implementation conventions (recorded 2026-12-12, before any real-data F3 fit; for Researcher 1's acknowledgement)
+
+Protocol v1.0 leaves these details open. Each is fixed here before fitting, verified on synthetic data in `test_f3_synthetic.py` (60/60), and applied identically to every fold and window.
+
+| ID | Protocol field | Convention | Implemented in |
+|---|---|---|---|
+| CL-7 | `estimation.starting_values` (A models) | The retry starts (α, β) = (0.05, 0.90), then (0.10, 0.80) are extended as follows: γ = 0 for GJR and EGARCH; ν at arch's own default start (Student-t: kurtosis based; GED: 1.5); ω by variance targeting, ω = mean(x²)(1 − α − β). For EGARCH, ω is set by log-variance targeting, ω = (1 − β) ln mean(x²). A start also fails if it returns non-finite parameters or a non-finite likelihood | `f3_models._retry_start`, `fit_model` |
+| CL-8 | `simulation_multistep`, `secondary_prespecified` (seed per fold and model) | For the inner-validation forecasts, a fresh RandomState with the same seed (20261211 + 100·fold + model_index) is used, so validation and scoring draws are each reproducible. Validation origins are never scored, so reusing the stream does not link the two | `run_f3.py` |
+| CL-9 | `information_sets.state_initialisation` ("EGARCH: arch log analogue") | EGARCH starts at ln σ²₀ = ω_arch + β ln(backcast), i.e. arch's EGARCH recursion with no shock terms at t = 0. Our own recursion equals arch's conditional variance to 8×10⁻¹⁶ (synthetic) and is checked again in every real fold | `f3_models.start_value` |
+| CL-10 | R5 (bounds) and the selection tie-break | ν counts as "at a bound" when it is within 10⁻⁴ of 1.05 or 500 (GED) or of 2.05 or 500 (t). A selection tie means exactly equal inner-validation QLIKE in floating point; it is broken by fewer parameters, then the lower ID | `f3_models.fit_model`, `select` |
+
 ## Approved decisions (now in protocol v1.0)
 
 | ID | Decided | Decision | Basis | Status |
