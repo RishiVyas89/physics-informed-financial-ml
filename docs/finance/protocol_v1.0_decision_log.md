@@ -20,7 +20,7 @@
 
 ### Note to Researcher 1 on decision 6 (OI-1 and A5)
 
-The investigation you asked for found that **the multi-step expected variance of EGARCH-t is not finite**. So **A5_EGARCH111_t has been replaced by A5_EGARCH111_GED** (decision D-A5, approved by Researcher 2 on 2026-12-12, before any F3 fit).
+The investigation you asked for found that **the multi-step expected variance of EGARCH-t is not finite**. So **A5_EGARCH111_t has been replaced by A5_EGARCH111_GED** (decision D-A5, approved by Researcher 2 on 2026-12-12, before any F3 fit, and **approved by Researcher 1 on 12 Dec 2026 at 17:52, before he had seen any F3 result**; see "Researcher 1 approvals" below).
 
 - **The result.** Under Student-t innovations, E[σ^p_{t+h} | F_t] = ∞ for every p > 0 and h ≥ 2, unless α ≤ −|γ|. The cause is that the Student-t has no moment generating function, and the h = 2 term contains E[exp(α|z| + γz)]. So both the primary and the secondary mapping are infinite for EGARCH-t.
 - **Why simulation hides it.** In a synthetic example (α = 0.15, γ = −0.08, ν = 6), the integral diverges only beyond |z| ≈ 100, which simulation essentially never reaches. The simulated mean therefore *looks* converged (5.957 at 10⁶ paths, stable across seeds) while the target is infinite. Derivation and numbers: [egarch_t_moments.md](egarch_t_moments.md).
@@ -64,7 +64,15 @@ These are approved as clarifications, not changes. Details and verification are 
 - **CL-3:** the secondary mapping is undefined for B1_HV22.
 - **CL-4:** B2b uses a bounded search plus an explicit evaluation of both bounds; a λ at a bound is flagged.
 - **CL-5:** folds come from the audited `evaluate_xgboost_physics.folds` (primary). The independent `fold_plan` must agree exactly. scikit-learn 1.9.1 and xgboost 3.4.1 are pinned in `.venv-finance`.
-- **CL-6 (new implementation note; for Researcher 1's acknowledgement):** EGARCH centres |z| with E|z| under the innovation law, as v0.1 says. arch always uses √(2/π), so estimates are mapped with ω = ω_arch − α(√(2/π) − E|z|) and reported in the protocol centring. It is the same model and likelihood under a different parameterisation.
+- **CL-6 (implementation note; approved by Researcher 1, 12 Dec 2026, 17:52):** EGARCH centres |z| with E|z| under the innovation law, as v0.1 says. arch always uses √(2/π), so estimates are mapped with ω = ω_arch − α(√(2/π) − E|z|) and reported in the protocol centring. It is the same model and likelihood under a different parameterisation.
+
+## Researcher 1 approvals after v1.0
+
+| Item | Status | Timing |
+|---|---|---|
+| CL-6 (EGARCH centring and arch reparameterisation) | **approved by Researcher 1** | Researcher 1 (Pranay) approved this in a message dated 12 Dec 2026, 17:52. Researcher 2 states that the approval was given before Researcher 1 had seen any F3 result. This is consistent with the repository record: the F3 results commit (f4d44b0) was created at 17:52:48 IST on 12 Dec 2026 and pushed after that. |
+| D-A5 (A5 = EGARCH-GED, ν ∈ [1.05, 500], flagged at bound) | **approved by Researcher 1**; it was already approved by Researcher 2 before any F3 fit | Researcher 1 (Pranay) approved this in a message dated 12 Dec 2026, 17:52. Researcher 2 states that the approval was given before Researcher 1 had seen any F3 result. This is consistent with the repository record: the F3 results commit (f4d44b0) was created at 17:52:48 IST on 12 Dec 2026 and pushed after that. |
+| CL-7 to CL-10 (F3 implementation conventions; [protocol_clarifications.md](protocol_clarifications.md)) | **awaiting Researcher 1's acknowledgement** | Recorded by Researcher 2 on 2026-12-12, before any real-data F3 fit. |
 
 ## Data handling (confirmed 2026-12-12)
 
