@@ -1,6 +1,6 @@
 # F5: one-day VaR and ES on the development folds
 
-Researcher 2, finance stream. Run 2026-12-12 on `research/financial-econometrics` under **protocol v1.0** (`risk_F5_outline`), with the implementation conventions **CL-11 to CL-17** ([protocol_clarifications.md](protocol_clarifications.md)). Those conventions were recorded before any real-data VaR/ES was computed and await Researcher 1's acknowledgement.
+Researcher 2, finance stream. Run 2026-12-12 on `research/financial-econometrics` under **protocol v1.0** (`risk_F5_outline`), with the implementation conventions **CL-11 to CL-17** ([protocol_clarifications.md](protocol_clarifications.md)). Those conventions were recorded before any real-data VaR/ES was computed. Researcher 1 acknowledged and approved them on 12 Dec 2026 at 19:48 IST, after reviewing this report (§7).
 
 **Scope.** This run produces one-session VaR and ES of the loss L_{t+1} = −r_{t+1} at **95% (primary) and 99% (secondary)** for five models:
 - historical simulation (500 sessions);
@@ -11,7 +11,7 @@ Researcher 2, finance stream. Run 2026-12-12 on `research/financial-econometrics
 
 **These backtests are model-adequacy diagnostics.** They are not part of the closed 60-test family, all p-values are unadjusted, and nothing here is confirmatory (CL-17).
 
-**Relation to Researcher 1's review (12 Dec 2026, 18:03 IST).** That review, of the F3 commit f4d44b0, asked F5 to proceed under the existing risk protocol, with all remaining VaR/ES choices documented and frozen before scoring. That is the order followed here: CL-11 to CL-17 were written before the real-data scoring run and were not changed afterwards, and the results were committed in 9e023f4 (18:14 IST). Researcher 1 has not yet reviewed CL-11 to CL-17 themselves; his acknowledgement is pending, and the scoring is not rerun.
+**Relation to Researcher 1's review (12 Dec 2026, 18:03 IST).** That review, of the F3 commit f4d44b0, asked F5 to proceed under the existing risk protocol, with all remaining VaR/ES choices documented and frozen before scoring. That is the order followed here: CL-11 to CL-17 were written before the real-data scoring run and were not changed afterwards, and the results were committed in 9e023f4 (18:14 IST). Researcher 1 reviewed CL-11 to CL-17 later, at 19:48 IST (§7). The scoring was not rerun, and no result in §1–§5 changed.
 
 ## 1. Run integrity
 
@@ -45,9 +45,9 @@ Researcher 2, finance stream. Run 2026-12-12 on `research/financial-econometrics
 | F3 selected | 82 | 0.081 | 24/17/15/26 | **<0.001** | 0.876 (0.877) | **<0.001** (<0.001) | 0.0182 |
 
 **Reading.**
-- **The GARCH-family models exceed their 95% VaR too often** (7.1–8.1% against 5%). Their exceedances are not clustered (independence p ≥ 0.6), so the failure is in the level of coverage, not in its timing.
+- **The GARCH-family models exceed their 95% VaR too often** (7.1–8.1% against 5%). The independence tests fail to reject the absence of clustering (independence p ≥ 0.6). That does not prove the exceedances are independent, but it locates the detected failure in the level of coverage rather than in its timing.
 - Historical simulation and EWMA have acceptable coverage, but for different reasons:
-  - **HS** is slow. Its exceedances bunch in the turbulent and recovery folds (16, 15 and 20) and almost vanish in the calm fold 3 (2), the classic HS pattern, although independence across consecutive sessions is not rejected.
+  - **HS** is slow. Its exceedances bunch in the turbulent and recovery folds (16, 15 and 20) and almost vanish in the calm fold 3 (2), the classic HS pattern, although the independence test across consecutive sessions fails to reject at 95%.
   - **EWMA** reacts fast and has no mean reversion. Its forecasts are higher on average than the GARCH models' (mean VaR 0.0202 against 0.0186).
 - **Why the GARCH models under-cover.** They mean-revert towards a long-run variance estimated on training windows that are calmer than some scoring periods. In addition, at 95% the unit-variance t quantile (≈ 1.58 for ν ≈ 5) lies *below* the Gaussian 1.645, so A1 has slightly more exceedances than B4. The zero-mean convention may contribute a little, but it is not tested here.
 
@@ -81,8 +81,8 @@ For pinball and FZ0, lower is better. The McNeil–Frey residuals are in units o
 
 **Reading.**
 - **At 99% the Gaussian tail fails badly:** EWMA and B4 have three times the expected exceedances (29 and 34 against 10.1).
-- **A1 GARCH-t is the only model close to adequate.** Its conditional coverage is not rejected (asymptotic p = 0.098; Monte Carlo p = 0.063). Kupiec is borderline (p = 0.046, with 17 exceedances against 10.1), and its ES severity is not rejected (McNeil–Frey p = 0.35).
-- **A1 also has the best pinball and FZ0 scores at 99%.**
+- **A1 GARCH-t is the strongest parametric candidate descriptively, but it is not adequate at 99%:** Kupiec rejects (p = 0.046, with 17 exceedances against 10.1) and Z2 rejects (p = 0.021). Its conditional coverage test fails to reject (asymptotic p = 0.098; Monte Carlo p = 0.063), and McNeil–Frey fails to reject its ES severity (p = 0.35).
+- **A1 also has the best pinball and FZ0 scores at 99%.** That ranking is exploratory and unadjusted.
 - **HS** has acceptable unconditional coverage, but its exceedances cluster (independence p = 0.02; Monte Carlo 0.006): none of the 16 falls in the calm fold 3.
 - **F3 selected** inherits its candidates' tails. Its fold-4 model (EGARCH-N) and fold-1 model (EGARCH-GED) have thinner tails than t, and it fails at 99%.
 
@@ -107,18 +107,27 @@ All 16 rows, including the pinball rows not shown here, are in `f5_results.json`
 
 ## 6. Summary
 
-1. **Coverage.** At 95%, every GARCH-family model under-covers (7–8% exceedances), and only HS and EWMA pass Kupiec. At 99%, only A1 GARCH-t and HS come close to nominal coverage, and HS clusters.
-2. **Tail severity.** Gaussian ES is too small at both levels (McNeil–Frey p ≤ 0.002 for EWMA and B4). Student-t ES (A1) is not rejected by McNeil–Frey at either level.
-3. **Joint scoring.** A1 GARCH-t has the best FZ0 at both levels. Descriptively, it is better than B4 (p ≈ 0.01–0.03 at 95%, ≈ 0.006 at 99%; unadjusted).
+1. **Coverage.** At 95%, every GARCH-family model under-covers (7–8% exceedances), and Kupiec rejects for all except HS and EWMA. At 99%, A1 GARCH-t and HS come closest to nominal coverage, but Kupiec still rejects A1 (p = 0.046) and HS clusters.
+2. **Tail severity.** Gaussian ES is too small at both levels (McNeil–Frey p ≤ 0.002 for EWMA and B4). McNeil–Frey fails to reject Student-t ES (A1) at either level; Z2, which also reflects exceedance frequency, rejects it at both.
+3. **Joint scoring.** A1 GARCH-t has the best FZ0 at both levels, and its difference from B4 has p ≈ 0.01–0.03 at 95% and ≈ 0.006 at 99%. These comparisons are **exploratory and unadjusted**: they are outside any test family and are not confirmatory evidence of superiority. A1 is the strongest descriptive parametric risk candidate, but it is not adequate at 99%, where Kupiec and Z2 reject.
 4. **Volatility forecasts versus risk forecasts.** For 5-day volatility (F2/F3), heavy tails gave no significant gain over Gaussian GARCH. For one-day tail risk, the Student-t innovation law matters clearly. **The F3 selection rule, built for volatility QLIKE, does not choose good risk models.**
 
 **Limitations.**
 - Expected exceedances are only about 50 at 95% and about 10 at 99%, so the 99% tests have little power and their asymptotic approximations are rough (see the Monte Carlo columns).
 - All parametric models use a zero conditional mean and parameters frozen per fold; refitting within folds might change coverage, but it is not part of the protocol.
 - Fold 2 (2020) and fold 4 drive most of the exceedances.
+- **Failing to reject is not evidence of adequacy.** In particular, an independence test that fails to reject does not show that exceedances are independent; with 2–3 exceedance pairs at 99% these tests have little power.
+- **McNeil–Frey bootstrap assumption.** The bootstrap treats the exceedance residuals as independent and identically distributed under the null (CL-15). Residuals from different volatility regimes, or serially dependent ones, would make its p-values approximate.
+- **Z2 simulation assumption.** Each Z2 scenario draws every origin's loss independently from that origin's predictive law (CL-16). It ignores parameter-estimation uncertainty and any dependence between origins beyond what the forecasts themselves carry.
 - These are development-period diagnostics only.
 
-## 7. Files
+## 7. Researcher 1 review (12 Dec 2026, 19:48 IST; reviewed commit 123a0e8)
+
+- CL-11 to CL-17 are acknowledged and approved as implementation conventions. They were documented before scoring (§1); the acknowledgement came later, after Researcher 1 had seen these results.
+- The F5 results are retained unchanged. No additional F5 experiments and no retrospective protocol change are required.
+- Wording changes made at his request, and nothing else: independence tests are described as failing to reject clustering, not as proving independence (§2, §6); the bootstrap and independent-origin simulation assumptions are listed as limitations (§6); A1 GARCH-t is the strongest descriptive parametric risk candidate but not adequate at 99%, because Kupiec and Z2 reject (§4, §6); its FZ0 superiority is exploratory and unadjusted (§4, §6).
+
+## 8. Files
 
 Committed (aggregate only):
 - `python/finance/f5_risk.py`, `test_f5_synthetic.py`, `run_f5.py`

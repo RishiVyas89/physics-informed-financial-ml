@@ -74,7 +74,8 @@ These are approved as clarifications, not changes. Details and verification are 
 | D-A5 (A5 = EGARCH-GED, ν ∈ [1.05, 500], flagged at bound) | **approved by Researcher 1**; it was already approved by Researcher 2 before any F3 fit | Researcher 1 (Pranay) approved this in a WhatsApp message sent on 12 Dec 2026 at 17:52 IST. Researcher 2 states that the approval was given before Researcher 1 had seen any F3 result. This is consistent with the repository record: the F3 results commit (f4d44b0) was created at 17:52:48 IST on 12 Dec 2026 and pushed after that. |
 | CL-7 to CL-10 (F3 implementation conventions; [protocol_clarifications.md](protocol_clarifications.md)) | **acknowledged by Researcher 1 as implementation clarifications** (12 Dec 2026, 18:03 IST) | Pre-fit documentation: recorded by Researcher 2 on 2026-12-12 before the real-data F3 run, and first committed with the F3 results in f4d44b0 (17:52:48 IST). Later review: acknowledged by Researcher 1 after reviewing f4d44b0, i.e. after he had seen the F3 results. |
 | F3 conclusions | **accepted by Researcher 1** (12 Dec 2026, 18:03 IST) | See "Researcher 1 review of F3" below and the [F3 report](F3_results_report.md) §10. The F3 selection rule and the 60-test family are unchanged. |
-| CL-11 to CL-17 (F5 implementation conventions) | **awaiting Researcher 1's acknowledgement** | Recorded before the real-data F5 scoring run; F5 was then committed in 9e023f4 (18:14 IST). Researcher 1's 18:03 review asked for exactly this order (documented and frozen before scoring) but did not review CL-11 to CL-17 themselves. |
+| CL-11 to CL-17 (F5 implementation conventions) | **acknowledged and approved by Researcher 1 as implementation conventions** (12 Dec 2026, 19:48 IST) | Pre-scoring documentation: recorded by Researcher 2 before the real-data F5 scoring run, and committed with the F5 results in 9e023f4 (18:14 IST). Later review: acknowledged by Researcher 1 after reviewing 123a0e8, i.e. after he had seen the F5 results. F5 results retained unchanged; wording changes only (see below). |
+| F4 design | **approved by Researcher 1 with amendments** (12 Dec 2026, 19:48 IST) | Review of design revision 2 (123a0e8). Amendments 1–7 are incorporated in [F4_design.md](F4_design.md) revision 3, which was committed before any real-data F4 fit. |
 
 ## Researcher 1 review of F3 (12 Dec 2026, 18:03 IST; reviewed commit f4d44b0)
 
@@ -88,6 +89,21 @@ Researcher 1 accepts the F3 conclusions:
 The F3 selection rule (decision 4) and the 60-test primary family (decision 1) are **not altered** by this review.
 
 Researcher 1's instructions in the same review: F4 uses Gaussian GARCH(1,1) as the primary conventional comparator, with a compact design that has explicit positivity constraints, leakage prevention, matched ablations and a prespecified treatment of unknown future physics features, sent for review before any real-data fitting; F5 proceeds under the existing risk protocol, with all remaining choices documented and frozen before scoring; the original holdout exclusion and the D0–D6 results are preserved.
+
+## Researcher 1 review of F4 design revision 2 and F5 (12 Dec 2026, 19:48 IST; reviewed commit 123a0e8)
+
+**F4.** Approved: Gaussian GARCH(1,1) as the comparator; the exponential variance-intercept formulation; the positivity constraints; training-only standardisation; matched estimation windows; independent Mathematica refits; the frozen future-feature policy as the primary approximation, with training-mean reversion as a descriptive sensitivity; the three physically motivated features. Amendments required before any real-data fit:
+
+1. Distinguish the frozen-feature approximation from the exact conditional expectation under a stochastic feature model.
+2. Extend the primary F4 family to **72 tests**: GX-H, GX-PE and GX-D against both B4 and GX-RV × three losses × four HAC bandwidths, one Holm correction. GX-RV vs B4, GX-ALL, leave-one-out and other sensitivities stay descriptive. The completed F2/F3 family is not reopened.
+3. Describe the features as prespecified before F4 fitting, but not independent of earlier development findings; keep the F1 disclosure.
+4. Correct the permutation-entropy order-4 wording: estimable at 252 observations, with greater finite-sample uncertainty.
+5. Verify the Hurst timing against the combined snapshot's lineage (the original Hurst builder was unlagged; the combined pipeline shifted Hurst by one session).
+6. Freeze optimiser starts, retry/failure criteria, the δ-bound tolerance and the secondary simulation mapping; add overflow/underflow checks; show that δ = 0 reproduces archived B4 under identical initialisation and constraints.
+
+**F5.** CL-11 to CL-17 acknowledged and approved as implementation conventions. Results retained unchanged, with wording changes only ([F5 report](F5_results_report.md) §7). No additional F5 experiments or retrospective protocol changes.
+
+Continue preserving the original holdout exclusion, the private-data policy and the frozen D0–D6 results. After the F4 amendments and validation, proceed with F4, then stop for review before F6.
 
 ## Data handling (confirmed 2026-12-12)
 
