@@ -2,6 +2,18 @@
 
 Researcher 2. Written 12 Dec 2026, after Researcher 1 accepted F6 (20:22 IST). **No F7 number has been computed.** This plan is committed and reviewed before the F7 script is written or run. F7 is the final computational milestone of the finance stream.
 
+## 0. Amendments after Researcher 1's review (12 Dec 2026, 21:41 IST; reviewed commit 8123f78)
+
+The plan is approved in principle with these amendments, which are recorded here before any F7 computation:
+1. Retain all **71 aligned ML configurations and 20 eligible finance configurations** for the 91-model joint leaderboard.
+2. The representative panel has **22 members: 14 ML and 8 finance** (§3). The membership is unchanged; only the count is corrected.
+3. **D5/P3 is the matched comparator** whenever P4's structural-regularisation benefit is discussed (§3).
+4. **Regime-table coverage is verified**, and archived aggregates are distinguished from newly verified per-origin statistics in every table (§4, §7).
+5. **Documented numerical tolerances** are used for cross-environment score reproduction (§7).
+6. Every existing validation exception, mapping difference, feature-timing difference, original statistical family and the holdout exclusion is preserved (§6).
+
+Researcher 1 supplied the private D2–D5 forecast archives (verified handoff; see [F7_integration_inventory.md](F7_integration_inventory.md)). The independent per-origin regime-membership verification is to be completed before F7 closes. If historical membership records are unavailable, reconstructed membership checks are reported separately from direct agreement with archived membership labels. No new training, refitting or inference is authorised.
+
 ## 1. Scope and constraints
 
 - **Descriptive only.** There is no new hypothesis family, no new p-value, no Holm correction and no confirmatory claim. Archived p-values are quoted only inside their original families.
@@ -35,7 +47,7 @@ Other ML populations in `population_registry.csv` (historical/val, early Hurst, 
 | D4 physics LSTM (tuned L1–L5, controlled L2–L5) | 9 |
 | **D5 physics-guided structural models (P1–P5; P0 is D1/MLP)** | 5 |
 
-**D5 is treated as the key physics-guided structural model.** Its multiscale baseline P2 and structurally regularised hybrid P4 get their own subsection. That subsection reports the fitted variance shares and the P4-vs-P3 QLIKE evidence from the original D5 family (4 of the 5 D5 Holm rejections). D5 is also compared descriptively with GARCH: both are variance-space predictors with a square-root map to volatility, and B4 and P2 share an intercept-plus-dynamic-terms structure.
+**D5 is treated as the key physics-guided structural model.** Its multiscale baseline P2 and structurally regularised hybrid P4 get their own subsection. **D5/P3, the unregularised hybrid, is the matched comparator for P4's structural-regularisation benefit**, so P3 is reported beside P4 in that subsection although it is not a panel member. That subsection reports the fitted variance shares and the P4-vs-P3 QLIKE evidence from the original D5 family (4 of the 5 D5 Holm rejections). D5 is also compared descriptively with GARCH: both are variance-space predictors with a square-root map to volatility, and B4 and P2 share an intercept-plus-dynamic-terms structure.
 
 **Finance stream, eligible models** (all on development-1008, primary mapping, M window):
 - F2: B1 HV22, B2 EWMA 0.94, B2b EWMA-ML, B3 ARCH(1), B4 GARCH(1,1)-N.
@@ -44,7 +56,7 @@ Other ML populations in `population_registry.csv` (historical/val, early Hurst, 
 
 The secondary mapping and the L window appear as sensitivity columns, never as separate leaderboard entries.
 
-**Representative panel** for detailed figures and interpretation (fixed now, before any F7 number):
+**Representative panel: 22 members (14 ML, 8 finance)**, for detailed figures and interpretation (fixed before any F7 number):
 
 | Stream | Panel member | Why |
 |---|---|---|
@@ -114,6 +126,12 @@ Of these, only `private/d1/` is in this checkout. **If Researcher 1 does not sup
 
 ## 7. Implementation and checks
 
+- **Numerical tolerances for score reproduction:**
+  - Same environment (finance ledgers vs `f2`–`f6_results.json`): |Δ| ≤ 1e-12.
+  - Cross-environment (ML scores recomputed in `.venv-finance`, Python 3.13.3, from the private archives vs `master_scores.csv`, produced in Researcher 1's environment): |Δ| ≤ 1e-12 + 1e-9·|reference| for RMSE, MAE and QLIKE. Only summation order and library versions differ.
+  - Regime statistics vs `robustness/regimes.csv`: the same cross-environment tolerance. Counts must match exactly.
+- **Regime-table coverage:** `robustness/regimes.csv` must contain every one of the 71 configurations in each of the 4 regimes, with n = 129 / 224 / 655 / 140.
+- **Labelling:** every F7 table states whether a value is an archived aggregate (read from a committed table) or a newly computed per-origin statistic (from the ledgers or private archives).
 - One script, `python/finance/run_f7.py`, run in `.venv-finance`. It verifies:
   - the snapshot checksum, and the checksum of each private file before parsing it;
   - that the finance pooled scores reproduce from the ledgers to 1e-12;

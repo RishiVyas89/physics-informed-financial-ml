@@ -1,119 +1,161 @@
-> **DRAFT: pending F7 plan approval.** Written before Researcher 1's 20:22 IST review of F6 (12 Dec 2026). It will be revised after F7 runs (see [F7_plan.md](F7_plan.md)).
+# F7: consolidated scientific synthesis, finance stream (F0–F7) with the D0–D6 ML findings
 
-# F7: consolidated scientific synthesis, finance stream (F0–F6) with the D0–D6 ML findings
+Researcher 2. Final version, 12 Dec 2026, on `research/financial-econometrics`, **for joint review before PR #1 is merged into `main`**. It is based on [F7_results_report.md](F7_results_report.md), produced under [F7_plan.md](F7_plan.md) with Researcher 1's 21:41 IST amendments.
 
-Researcher 2, prepared 12 Dec 2026 on `research/financial-econometrics` for **joint review before any merge into `main`**. Nothing here was refitted, re-forecast or re-tested. Every number is read from archived aggregate outputs: the finance `f2`–`f6` JSON files, and for the ML stream `results/tables/consolidated/master_scores.csv` and `results/tables/robustness/regimes.csv`. No new hypothesis family is introduced. The holdout was not accessed. The original statistical families keep their own multiplicity corrections. Tables: [synthesis_leaderboard_5day.csv](../../results/tables/finance/synthesis_leaderboard_5day.csv) and [synthesis_regimes.csv](../../results/tables/finance/synthesis_regimes.csv), built by [build_synthesis_tables.py](../../python/finance/build_synthesis_tables.py).
+- **Nothing was trained, refitted, re-forecast or re-tested.**
+- Archived test results appear only inside their original families. The holdout was not accessed.
+- Each number is labelled as an archived aggregate or as a newly computed per-origin statistic. The new statistics were verified against the archives within documented tolerances (F7 report §1).
+
+This replaces the pre-plan draft. The draft tables `synthesis_leaderboard_5day.csv` and `synthesis_regimes.csv` (from `build_synthesis_tables.py`) are superseded by `f7_leaderboard.csv` and `f7_regimes.csv`, and kept only as the draft record.
 
 ## 1. Common ground and what differs between the streams
 
 | Item | Finance stream | ML stream (D0–D6) |
 |---|---|---|
 | Snapshot | `ml_dataset_v1_all_physics_dev.csv`, SHA-256 `7b85f7ac…c37c29`, 2,990 sessions to 2023-03-21 | same |
-| Scoring population | 1,008 development origins, folds TimeSeriesSplit(4, test 252, gap 5); identical origins, folds and targets (atol 1e-12) | 71 configurations verified on the same 1,008 origins |
-| Target | Y = sqrt(Σ_{j=1..5} r²_{t+j}), decimal, unannualised | same |
-| **Forecast mapping** | primary sqrt(Σ_h E[σ²_{t+h}\|F_t]), the QLIKE-consistent variance forecast. Secondary: Monte Carlo E[sqrt(Σ r²)] (10,000 paths); this gap is about 6–10% (8% for B4) | direct volatility forecast, mostly trained by squared error (Ridge, XGBoost, MLP, LSTM); D5 by staged variance fit |
-| **Feature timing** | F2/F3/F5 use returns r_p for p ≤ t only. **F4 GARCH-X uses one more session of physics information than ML**: σ²_{t+1} uses the physics row t+1, computed from returns up to t (all 16 features are stored with lag 1, verified to 4.3e-15). GX-RV uses ln RV22_past at row t−1 | physics row t (lag 1: returns up to t−1); RV22_past at row t (lag 0) |
-| Estimation | training-only M window (P0 = 483) per fold, parameters frozen, filtered through scoring | outer-training rows per fold; tuned or controlled policies |
-| QLIKE | z − log z − 1, z = Y²/max(Ŷ, 1e-6)² | same |
+| Scoring population | the 1,008 development origins, TimeSeriesSplit(4, test 252, gap 5) | the same 1,008 origins: all **71** aligned configurations, verified per origin in F7 |
+| Target | Y = sqrt(Σ_{j=1..5} r²_{t+j}), decimal, unannualised | same; targets bitwise equal in every archive |
+| **Forecast mapping** | primary sqrt(Σ_h E[σ²_{t+h}\|F_t]) (QLIKE-consistent); secondary Monte Carlo E[sqrt Σ r²], a gap of about 6–10% (8% for B4) | direct volatility forecast, mostly trained on squared error (Ridge, XGBoost, MLP, LSTM). D5 uses a staged variance fit with a square-root map, plus a neural correction (P3/P4) |
+| **Feature timing** | F2/F3/F5 use r_p for p ≤ t. **F4 uses one more session of physics information than ML** (physics row t+1 for σ²_{t+1}, computed from returns up to t). GX-RV uses RV22_past row t−1 | physics row t (lag 1); RV22_past row t (lag 0); sequence models use causal contexts ending at the origin |
+| Estimation | training-only M window (from position 483) per fold; parameters frozen | outer-training rows per fold; tuned or controlled policies; five seeds per neural ensemble |
+| QLIKE | z − log z − 1, z = Y² / max(Ŷ, 1e-6)² | same |
 
-Because of the mapping and objective differences, a cross-stream ranking mixes forecast skill with the estimand each model targets. That is why GARCH models lead on QLIKE and Ridge leads on MAE (F2 §4: the secondary mapping lowers B4 MAE from 0.008752 to 0.008587, still above Ridge E0's 0.008342).
+A cross-stream ranking mixes forecast skill with the estimand each model targets. Part of Ridge's MAE lead is a mapping effect: B4's MAE falls from 0.008752 to 0.008587 under the secondary mapping, still above Ridge E0's 0.008342.
 
-## 2. Five-day volatility leaderboard (1,008 origins; finance primary mapping, M window)
+## 2. Five-session volatility: joint 91-configuration leaderboard
 
-These are descriptive pooled values from 91 rows: 20 finance and 71 ML. Ranks are out of 91.
+There are 71 ML configurations (archived aggregates, reproduced per origin to 1.2e-14) and 20 finance configurations (ledgers, primary mapping, M window). The full table is `f7_leaderboard.csv`; the 22-member panel is in the F7 report §3.
 
-| Model | Stream | RMSE | MAE | QLIKE | RMSE / MAE / QLIKE rank |
-|---|---|---|---|---|---|
-| GX-ALL-noD (F4 LOO arm) | finance | 0.014153 | 0.009078 | **0.4456** | – / – / 1 |
-| GX-ALL (F4, exploratory) | finance | 0.014178 | 0.009179 | 0.4461 | 4 / 50 / 2 |
-| A1 GARCH-t (F3) | finance | 0.014397 | 0.009235 | 0.4671 | 11 / 51 / 6 |
-| **B4 GARCH(1,1)-N** | finance | **0.014131** | 0.008752 | 0.4795 | **1** / 19 / 9 |
-| F3 selected | finance | 0.015928 | 0.009028 | 0.5833 | – |
-| Ridge E5 All Physics | ML | 0.015666 | 0.009461 | 0.4914 | best ML QLIKE |
-| Ridge E3 Absolute Physics | ML | 0.014384 | 0.008490 | 0.5672 | best ML RMSE |
-| **Ridge E0 Conventional** | ML | 0.014593 | **0.008342** | 0.8399 | 18 / **1** / 78 |
-| D1 MLP ensemble | ML | 0.016340 | 0.009127 | 0.6536 | 39 / 45 / 40 |
-| D5 P4 structural hybrid | ML | 0.016610 | 0.009065 | 0.6448 | – |
+| Loss | Lowest three of 91 | Notable positions |
+|---|---|---|
+| RMSE | B4 GARCH(1,1) 0.014131; GX-D 0.014136; GX-ALL-noD 0.014153 | Best ML: Ridge/E3 Absolute Physics, 0.014384 (rank 10) |
+| MAE | Ridge/E0 0.008342; Ridge/E4 Centered Diffusion 0.008347; Ridge/E4 Raw Diffusion 0.008374 | Best finance: B4, 0.008752 (rank 19) |
+| QLIKE | GX-ALL-noD 0.4456; GX-ALL 0.4461; GX-ALL-noH 0.4527 | Best ML: Ridge/E5 All Physics, 0.4914 (rank 12); B4 0.4795 (rank 9); D5/P2 0.5411 (rank 17) |
 
-The full table is in the CSV. Reading:
-- **Loss-specific leaders.** GARCH-family variance forecasts hold the lowest RMSE and the lowest QLIKE values. Squared-error ML models, mainly Ridge, hold the lowest MAE values (the top 10 MAE are all ML). No model leads on all three losses, in either stream. This agrees with D6-D's "loss- and model-specific usefulness".
-- **Physics descriptors give the largest QLIKE reductions in both streams.** All-physics Ridge E5 is 41.5% below Ridge E0. GX-ALL is 6.96% below B4 (0.4461 vs 0.4795). Both worsen MAE. In both streams the gain is descriptive only (§4).
-- The leaderboard is descriptive. Pooled values are dominated by fold 2 (2020).
+- **No configuration leads on more than one loss.** Variance-mapped GARCH forecasts lead RMSE and QLIKE, and squared-error Ridge leads MAE. This is D6-D's "loss- and model-specific usefulness", now on a 91-model population.
+- **Physics descriptors give the lowest QLIKE in both streams.** GX-ALL is 6.96% below B4, and all-physics Ridge E5 is 41.5% below Ridge E0. In both cases MAE is worse. Both results are descriptive (§3).
+- **Leadership depends on the fold.** A3 GJR-t leads all three losses in fold 1. The 2020 fold is led by GX-ALL-noD on QLIKE and by fixed XGBoost on RMSE and MAE. Pooled values are dominated by that fold.
+- **Negative forecast.** D4/controlled/L5 has the only raw negative forecast and the only floor hit among the 91. Its official pooled QLIKE of 893,101.949 is retained.
 
 ## 3. Statistical evidence (original families, unchanged)
 
 | Family | Tests | Holm rejections at 5% | Content |
 |---|---|---|---|
-| Finance primary C1–C5 (F2/F3) | 60 | 1 | C2 MAE at HAC lag 4 only: B4 has lower MAE than EWMA 0.94 (Holm p 0.010). Bandwidth-sensitive, not robust. No difference established for B4 vs Ridge E0, F3-selected vs B4, Ridge E0 or MLP D1 |
-| Finance F4 GARCH-X | 72 | 0 | smallest Holm p 0.133 (GX-H vs B4 MAE, lag 4, favouring B4) |
+| Finance C1–C5 (F2/F3) | 60 | 1 | C2 MAE at HAC lag 4 only: B4 has lower MAE than EWMA 0.94 (Holm p 0.010); bandwidth-sensitive |
+| Finance F4 GARCH-X | 72 | 0 | smallest Holm p 0.133 |
 | ML XGBoost | 228 | 0 | |
 | ML D1 / D2 / D3 / D4 | 36 / 108 / 48 / 48 | 0 / 42 / 0 / 0 | all 42 D2 rejections favour the conventional MLP |
-| ML D5 | 48 | 5 | P4 vs P3 QLIKE (4 bandwidths); P4 vs P2 MAE (lag 40) |
-| F5 risk backtests | n/a | unadjusted diagnostics | not a test family (CL-17) |
-| F6 | none | descriptive only | |
+| ML D5 | 48 | 5 | P4 vs P3 QLIKE at all four bandwidths; P4 vs P2 MAE at lag 40 |
+| F5 risk backtests | – | unadjusted diagnostics | outside any family (CL-17) |
+| F6, F7 | – | descriptive only | |
 
-The four HAC lags are bandwidth checks of one hypothesis. No family is pooled with another. Failing to reject is not evidence of equivalence.
+Families are never pooled, and agreement across HAC lags is not replication. Failing to reject is not evidence of equivalence. The earlier Ridge physics comparisons are exploratory DM and bootstrap evidence without a Holm family.
 
-## 4. F4 GARCH-X, as accepted by Researcher 1 (20:20 IST, 12 Dec 2026)
+## 4. Physics-guided and physics-augmented models
 
-1. None of the 72 tests rejects after Holm. No incremental forecasting benefit is established against B4 or GX-RV.
-2. The positive |r|-Hurst coefficient in all four folds (δ 0.25 / 0.22 / 0.38 / 0.34, SE ≈ 0.1) is an in-sample association. It does not establish causality, genuine long-range memory or incremental forecasting value. F1 §7 shows that short-memory GARCH reproduces DFA H of |r| between 0.73 and 0.93.
-3. GX-ALL has the lowest descriptive pooled QLIKE among the prespecified F4 arms (0.4461, 6.96% below B4; the LOO arm GX-ALL-noD is 0.4456). It worsens RMSE (+0.3%) and MAE (+4.9%). Its status stays exploratory.
-4. GX-H's QLIKE gain comes mainly from fold 2; GX-PE's largest gain is in fold 4.
-5. B4 fails reproduction check 1 in fold 1 (1.02e-4 against the frozen 1e-4 limit). This is accepted without loosening the tolerance; `b4_reproduction_all_folds: false` stands. Mathematica 13.0 refits agree for all 16 fits, with a FindMinimum warning on fold 2 GX-D.
-6. F4 is a prespecified exploratory development experiment, not independent confirmatory evidence.
+**D5, the key physics-guided structural model** (F7 report §5):
+- **P4 vs its matched comparator P3.** Structural regularisation lowered QLIKE by 3.01% (d = −0.0200; Holm p from 2.9e-7 to 1.9e-3 across the four bandwidths). P4 is lower than P3 in every regime. RMSE worsened by 0.81%, and the MAE and SE contrasts are not rejected.
+- **Wider comparators** (descriptive): generic regularisation P5 is lower than P4 on all three losses; the multiscale baseline P2 has the lowest D5 QLIKE; and B4 is lower than every D5 configuration on RMSE and QLIKE. No family compares D5 with GARCH.
+- **Structure.** P2 is the ML analogue of a variance equation: an intercept plus non-negative daily, weekly and monthly terms. Its fitted variance shares are 46.72% weekly, 38.29% intercept, 9.86% daily and 5.13% monthly. These are shares of a fitted predictor, not separate physical processes.
 
-## 5. One-day risk (F5), reported separately from the five-day leaderboard
+**F4 GARCH-X**, as accepted by Researcher 1 (20:20 IST):
+1. 0 of 72 tests reject. No incremental benefit is established against B4 or GX-RV.
+2. The positive |r|-Hurst coefficient in all four folds (δ 0.22–0.38, SE ≈ 0.1) is an in-sample association, not evidence of causality or long memory. F1 §7 shows that short-memory GARCH reproduces DFA H of |r| between 0.73 and 0.93.
+3. GX-ALL has the lowest QLIKE among the prespecified arms (0.4461, 6.96% below B4), with RMSE +0.3% and MAE +4.9%. It stays exploratory.
+4. GX-H's gain is mainly in fold 2; GX-PE's largest gain is in fold 4.
+5. The fold-1 B4 reproduction exception stands (`b4_reproduction_all_folds: false`), as does the Mathematica warning on fold 2 GX-D.
+6. F4 is a prespecified exploratory development experiment.
 
-Loss is −r_{t+1} on 1,007 origins. These are unadjusted model-adequacy diagnostics.
-- **95% VaR exceedances** (50.4 expected): HS 53, EWMA 60, B4 71, A1 75, F3 selected 82. Kupiec rejects for B4, A1 and F3 selected.
-- **99% VaR exceedances** (10.1 expected): HS 16 (clustered), EWMA 29, B4 34, A1 17, F3 selected 21. A1 is not adequate at 99% (Kupiec p 0.046, Z2 p 0.021).
-- **ES.** Gaussian ES is too small (McNeil–Frey p ≤ 0.002). Student-t ES severity is not rejected.
-- **Joint scoring.** A1 GARCH-t has the best FZ0 at both levels. This ranking is exploratory.
-- **Volatility models and risk models differ.** Heavy tails did not improve five-day volatility forecasts significantly, but they matter for one-day tails. The F3 selection rule, built for volatility QLIKE, does not pick good risk models.
-- **F6 regime decomposition.** GARCH 95% under-coverage sits in the high regime (B4 51 vs 32.7 expected). HS's correct overall 95% coverage hides errors that cancel (high 45 vs 32.7 expected; low plus medium 8 vs 17.7). A1's 99% excess comes mainly from calm regimes (low plus medium 9 vs 3.5).
+**Across model classes** (F7 report §6), physics descriptors:
+- lowered QLIKE in 14 of 15 Ridge augmentations, 3 of 5 GX arms and 5–8 of 15 XGBoost augmentations;
+- lowered QLIKE in 0–4 of 15 for each neural policy;
+- almost never lowered MAE.
 
-## 6. Regimes and stress (F6 and D6-C; same definitions, same 129 / 224 / 655 / 140 origins)
+The same descriptors help linear and variance-equation models on a ratio loss and rarely help flexible networks. **F6 interpretive corrections apply:**
+- Weak correlation with RV22 does not establish incremental predictive information.
+- The diffusion exponent comes from the log-price path reconstructed from signed returns, not from |r|.
+- The permutation-entropy shift is a plausible partial explanation of GX-PE's calm-period over-forecasting, not a demonstrated causal one.
 
-Observable regimes (terciles of RV22_past at the origin, thresholds from outer training) are kept apart from the retrospective extreme subset (target ≥ 95th percentile of the training target). F6 reproduces the D6-C thresholds to 7.6e-17 and the Ridge and MLP regime statistics to 1.5e-14. This is aggregate-based verification, not an independent per-origin membership check (see F7_plan.md).
+## 5. One-day risk (F5), reported separately from the five-session leaderboard
 
-| Regime (n) | Best finance QLIKE | B4 QLIKE | Best ML QLIKE | Best finance MAE | Best ML MAE |
-|---|---|---|---|---|---|
-| low (129) | A4 EGARCH-N 0.478 | 0.540 | D2/controlled/M10 0.405 | A5 0.00527 | D4/controlled/L2 0.00478 |
-| medium (224) | GX-H 0.529 | 0.631 | D2/controlled/M3 0.625 | GX-RV 0.00666 | XGB/tuned/X6 0.00605 |
-| high (655) | GX-ALL 0.387 | 0.416 | Ridge E5 Abs+Raw 0.421 | B4 0.01002 | Ridge E4 All Diffusion 0.00964 |
-| extreme, retrospective (140) | GX-ALL 1.046 | 1.490 | D2/controlled/M9 1.059 | A3 GJR-t 0.02167 | Ridge E5 All Physics 0.02193 |
+The loss is −r_{t+1} over 1,007 origins. These are unadjusted adequacy diagnostics.
 
-The "best" entries are minima over many configurations and carry selection bias; they are descriptive only. Findings:
-- **Errors concentrate in stress.** The worst 5% of origins carry 61–71% of squared loss for the finance models, and 77.7% for D4 L1.
-- **Every model under-predicts in the extreme subset** (forecast/target ratio 0.45–0.83).
-- **Severe under-prediction.** 72–90% of GARCH-family severe misses fall in the extreme subset. ML has 58% there and 32 outside it (B4 has 7); "outside the extreme subset" is not the observable calm regime and includes high-regime origins. GX-ALL has the fewest severe misses (31; B4 49).
-- **No model is best in every regime.** Asymmetric GARCH models win in calm periods and lose in turbulence; heavy-tailed and physics GARCH-X models do the reverse; ML references have the lowest MAE in the observable regimes.
-- **Dynamics.** Persistence rises as 2020 enters the training window (B4 0.932 → 0.953). A −2σ shock raises variance 2.1–3.1 times as much as a +2σ shock.
-- **Physics features in turbulence.** Hurst of |r| and the diffusion exponent (computed from the log-price path reconstructed from signed returns, not from |r|) are highest in the extreme subset (z ≈ +1.1 to +1.25). Their weak correlation with RV22 does not establish incremental predictive information. pe_abs_r_252_m3 sits about −2 training SD throughout scoring; this distribution shift is a plausible partial, not demonstrated causal, explanation of GX-PE's calm-period over-forecasting. GX-H's intercept multiplier is 1.41 in the extreme subset vs 1.24 elsewhere.
+| | HS500 | EWMA-N | B4-N | A1 GARCH-t | F3 selected | expected |
+|---|---|---|---|---|---|---|
+| 95% exceedances | 53 | 60 | 71 | 75 | 82 | 50.4 |
+| 99% exceedances | 16 (clustered) | 29 | 34 | 17 | 21 | 10.1 |
+
+- **Coverage.** At 95%, Kupiec rejects B4, A1 and F3 selected.
+- **Tail severity.** Gaussian ES is too small (McNeil–Frey p ≤ 0.002). Student-t ES severity is not rejected.
+- **Joint scoring.** A1 has the best FZ0 at both levels; this is exploratory. A1 is not adequate at 99% (Kupiec p 0.046, Z2 p 0.021).
+- **Volatility and risk forecasting differ.** Heavy tails did not significantly improve five-session volatility forecasts but matter for one-day tails. The QLIKE-based F3 selection rule does not pick good risk models.
+- **By regime (F6).**
+  - The GARCH family's 95% under-coverage is in the high regime (B4: 51 vs 32.7 expected).
+  - HS500's correct overall 95% coverage hides errors that cancel (high: 45 vs 32.7; low plus medium: 8 vs 17.7).
+  - A1's 99% excess comes mainly from calm regimes (low plus medium: 9 vs 3.5).
+
+## 6. Regimes and stress (D4/D6-C labels; membership verified per origin)
+
+**Membership** (F7 report §2):
+- Rebuilding the labels from the snapshot gives the D4/D6-C assignment (129 / 224 / 655 / 140) and the D5 assignment (129 / 229 / 650 / 140). The two differ at 5 origins, all high → medium.
+- The labels embedded in Researcher 1's archives agree with the matching rule at all 1,008 origins: D4 with the D4 rule; D2, D3 and D5 with the D5 rule.
+- **Still missing:** independent historical membership references outside the archives. Ridge and XGBoost carry no embedded labels; their regime statistics are verified by exact recomputation against `robustness/regimes.csv`.
+
+**Findings over 91 configurations** (QLIKE leaders unchanged under the D5 rule):
+- **High regime and the retrospective extreme subset.** GX-ALL leads QLIKE in both (0.387; 1.046).
+- **Calm conditions.** Calm regimes favour ML and asymmetric GARCH. Low QLIKE is led by D2/controlled/M10 (0.405); the best finance model there is A4 EGARCH-N (0.478). The retrospective "other" subset is led by XGB/fixed/X10 (0.271).
+- **MAE.** ML configurations have the lowest MAE in every observable regime.
+- **Stress concentration.** The worst 5% of origins carry 61–71% of squared error for the finance models, and 39–78% for ML.
+- **Extreme subset.** Every finance model under-predicts there (ratio 0.45–0.83). ML ratios range from 0.38 to 1.06. The D2 physics MLPs with ratios near 1 also have the worst pooled RMSE and MAE: they forecast high everywhere, not specifically in stress.
+- **Severe under-prediction.** For finance models, a median of 81% of severe misses fall in the retrospective extreme subset; for ML, 67%. Misses outside that subset are not necessarily in the calm regime.
+- **Dynamics (F6).**
+  - Persistence rises as 2020 enters the training window (B4: 0.932 → 0.953).
+  - A −2σ shock raises variance 2.1–3.1 times as much as a +2σ shock.
+  - Hurst of |r| and the signed-path diffusion exponent are highest in the extreme subset (z ≈ +1.1 to +1.25).
 
 ## 7. Computational records
 
-- Finance:
-  - Python and arch agree to ≤ 1.4e-15 on recursions and ≤ 4.5e-13 on likelihoods (F3, 60 fits).
-  - Synthetic suites: F0 23/23, F2, F3 60/60, F4 28/28, F5.
-  - Mathematica 13.0.1 independent refits: F2 17/17 agree; F4 16 fits, log-likelihood within 7.2e-10.
-  - No fit failed or needed a retry in F2–F4. No QLIKE floor hits.
-- ML: integrity of D6-A/B/C as recorded in [d6d_scientific_synthesis.md](../d6d_scientific_synthesis.md), "Evidence integrity". These records are unchanged by this work.
-- Environments, seeds, execution order and checksums: [F7_reproducibility_report.md](F7_reproducibility_report.md) and [F7_integration_inventory.md](F7_integration_inventory.md).
+- **Finance.**
+  - Python and arch recursions agree to ≤ 1.4e-15.
+  - Synthetic suites: F0 23/23, F3 60/60, F4 28/28, plus F2 and F5.
+  - Mathematica 13.0.1 refits: F2 17/17; F4 16 fits within 7.2e-10.
+  - F2–F4 had no failed fits and no floor hits.
+- **F7 verification.**
+  - Finance ledgers reproduce the JSON to 1.1e-16.
+  - 71 ML configurations reproduce `master_scores.csv` to 1.2e-14 relative, and `robustness/regimes.csv` to 2.0e-14.
+  - Error concentration reproduces to 5.6e-17.
+  - Regime-table coverage is 71 × 4.
+- **ML.** D6-A/B/C integrity is unchanged ([d6d_scientific_synthesis.md](../d6d_scientific_synthesis.md)).
+- Environments, seeds, order and checksums: [F7_reproducibility_report.md](F7_reproducibility_report.md) and [F7_integration_inventory.md](F7_integration_inventory.md).
 
 ## 8. Limitations (all retained)
 
-- This is a single index, a single five-session horizon and one evolving chronology. Folds are confounded with regimes, and fold 2 (2020) dominates pooled losses. Fold 1's training window contains no crash.
-- All results are development-period and repeatedly reviewed. They remain exploratory even where forecasts were generated chronologically. The original holdout was used only for historical ML benchmarks, and the finance stream never accessed it.
-- The last five targets cannot be reconstructed inside the snapshot (inherited).
-- Mapping, objective and feature-timing differences (§1) confound cross-stream comparisons. F4's extra session of physics information favours F4 relative to ML.
-- The F4 forecasts freeze features over the five-step horizon. The factor |e^{δΔz} − 1| has medians of 1–7% and a maximum of 64%.
-- The F3 selection is unstable (a different winner in each fold).
-- F5 has low power at 99%. McNeil–Frey and Z2 rely on simulation assumptions (CL-15, CL-16).
-- F6 regime cells are small: low has 129 origins, from folds 1 and 3 only. The extreme subset is retrospective and clustered.
-- Physics descriptors are statistical representations. No long memory, latent roughness, causal effect or physical law is identified.
+- **Design.** A single index, one five-session horizon and one evolving chronology. Folds are confounded with regimes, and fold 2 (2020) dominates pooled losses. Fold 1's training window contains no crash.
+- **Development-period status.** All results come from repeatedly reviewed development data and remain exploratory. The original holdout was used only for historical ML benchmarks; the finance stream never accessed it.
+- **Targets.** The last five targets cannot be reconstructed inside the snapshot.
+- **Cross-stream confounds.** Mapping, objective and feature-timing differences confound comparisons; F4's extra session of physics information favours F4. Common scoring origins do not imply identical training populations.
+- **Rankings.** Ranks over 91 configurations carry selection bias. Tuned and controlled policies answer different questions.
+- **F4 feature freezing.** F4 freezes features over the horizon (factor median 1–7%, maximum 64%).
+- **F3 selection** is unstable, with a different winner in each fold.
+- **F5.** Low power at 99%; the McNeil–Frey and Z2 simulation assumptions (CL-15, CL-16) apply.
+- **Regime cells.** The low cell has 129 origins, from folds 1 and 3 only. The extreme subset is retrospective and clustered. ML phases used two threshold rules (5 origins differ).
+- **Validation exceptions.**
+  - fold-1 B4 check 1;
+  - the Mathematica warning on fold 2 GX-D;
+  - the IG coordinate-resolution warning;
+  - the discarded 16.68% M10 figure;
+  - the membership references still missing.
+- **Interpretation.** No long memory, latent roughness, causal effect or physical law is identified.
 
 ## 9. Conclusion
 
-Across 1,008 aligned origins, Gaussian GARCH(1,1) is a strong five-day benchmark: it has the lowest pooled RMSE of 91 forecasts and a QLIKE far below Ridge E0. Ridge leads on MAE, partly because of the forecast mapping. Physics-augmented forecasts reach the lowest QLIKE in both streams (GX-ALL; Ridge E5), but no prespecified family establishes an incremental benefit after Holm. The only finance rejection is a bandwidth-sensitive MAE advantage of B4 over EWMA. For one-day tail risk, Student-t innovations matter, and no model is adequate at 99%. Stress periods dominate the errors for every model.
+On 1,008 aligned origins and 91 configurations, Gaussian GARCH(1,1) has the lowest pooled RMSE. Squared-error Ridge has the lowest MAE, partly because of the mapping. Physics-augmented variance and linear models reach the lowest QLIKE in both streams (GX-ALL, Ridge E5).
+
+Within the prespecified test families, few contrasts survive Holm:
+- one finance contrast (B4 vs EWMA on MAE, bandwidth-sensitive);
+- 42 D2 tests, all favouring the conventional MLP over physics-augmented MLPs;
+- five D5 tests. Four are the structural-regularisation contrast against its matched P3, a QLIKE benefit with an RMSE cost; one is P4 vs P2 on MAE.
+
+No family establishes an incremental benefit from adding physics descriptors as features.
+
+Stress periods dominate every model's errors, and no model is best in every regime. For one-day tail risk, Student-t innovations matter, and no model is adequate at 99%.

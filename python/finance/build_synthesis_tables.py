@@ -78,7 +78,7 @@ def regimes():
 
 ROLE = [("python/finance/test_", "synthetic validation"), ("python/finance/run_", "real-data run"),
         ("python/finance/compare_", "cross-check (Python vs Mathematica)"), ("python/finance/verify_", "data/timing verification"),
-        ("python/finance/build_", "synthesis tables"), ("python/finance/f_protocol", "frozen protocol"),
+        ("python/finance/build_", "synthesis tables (pre-plan draft)"), ("python/finance/make_", "figures (aggregate only)"), ("python/finance/f_protocol", "frozen protocol"),
         ("python/finance/", "model/library code"), ("mathematica/finance/", "Mathematica"),
         ("results/tables/finance/", "aggregate result (public)"), ("results/figures/finance/", "figure (aggregate)"),
         ("docs/finance/", "documentation"), ("requirements-finance.txt", "environment")]
