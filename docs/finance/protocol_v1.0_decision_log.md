@@ -72,7 +72,22 @@ These are approved as clarifications, not changes. Details and verification are 
 |---|---|---|
 | CL-6 (EGARCH centring and arch reparameterisation) | **approved by Researcher 1** | Researcher 1 (Pranay) approved this in a WhatsApp message sent on 12 Dec 2026 at 17:52 IST. Researcher 2 states that the approval was given before Researcher 1 had seen any F3 result. This is consistent with the repository record: the F3 results commit (f4d44b0) was created at 17:52:48 IST on 12 Dec 2026 and pushed after that. |
 | D-A5 (A5 = EGARCH-GED, ν ∈ [1.05, 500], flagged at bound) | **approved by Researcher 1**; it was already approved by Researcher 2 before any F3 fit | Researcher 1 (Pranay) approved this in a WhatsApp message sent on 12 Dec 2026 at 17:52 IST. Researcher 2 states that the approval was given before Researcher 1 had seen any F3 result. This is consistent with the repository record: the F3 results commit (f4d44b0) was created at 17:52:48 IST on 12 Dec 2026 and pushed after that. |
-| CL-7 to CL-10 (F3 implementation conventions; [protocol_clarifications.md](protocol_clarifications.md)) | **awaiting Researcher 1's acknowledgement** | Recorded by Researcher 2 on 2026-12-12, before any real-data F3 fit. |
+| CL-7 to CL-10 (F3 implementation conventions; [protocol_clarifications.md](protocol_clarifications.md)) | **acknowledged by Researcher 1 as implementation clarifications** (12 Dec 2026, 18:03 IST) | Pre-fit documentation: recorded by Researcher 2 on 2026-12-12 before the real-data F3 run, and first committed with the F3 results in f4d44b0 (17:52:48 IST). Later review: acknowledged by Researcher 1 after reviewing f4d44b0, i.e. after he had seen the F3 results. |
+| F3 conclusions | **accepted by Researcher 1** (12 Dec 2026, 18:03 IST) | See "Researcher 1 review of F3" below and the [F3 report](F3_results_report.md) §10. The F3 selection rule and the 60-test family are unchanged. |
+| CL-11 to CL-17 (F5 implementation conventions) | **awaiting Researcher 1's acknowledgement** | Recorded before the real-data F5 scoring run; F5 was then committed in 9e023f4 (18:14 IST). Researcher 1's 18:03 review asked for exactly this order (documented and frozen before scoring) but did not review CL-11 to CL-17 themselves. |
+
+## Researcher 1 review of F3 (12 Dec 2026, 18:03 IST; reviewed commit f4d44b0)
+
+Researcher 1 accepts the F3 conclusions:
+
+1. After Holm over all 60 tests there is a **single rejection** (C2, absolute error, HAC lag 4; Holm p = 0.010), and it is **bandwidth-sensitive**: it is not rejected at lags 10, 20 or 40.
+2. There is **no robust evidence that any advanced model is superior** to Gaussian GARCH(1,1) (C3 not rejected at any bandwidth).
+3. The F3-selected model's **deterioration against GARCH(1,1) is descriptive** (worse on all three losses; not significant).
+4. GARCH-t's pooled QLIKE improvement over GARCH(1,1) (0.467 vs 0.480) is **exploratory only**: it lies outside the primary family and is not a confirmatory finding.
+
+The F3 selection rule (decision 4) and the 60-test primary family (decision 1) are **not altered** by this review.
+
+Researcher 1's instructions in the same review: F4 uses Gaussian GARCH(1,1) as the primary conventional comparator, with a compact design that has explicit positivity constraints, leakage prevention, matched ablations and a prespecified treatment of unknown future physics features, sent for review before any real-data fitting; F5 proceeds under the existing risk protocol, with all remaining choices documented and frozen before scoring; the original holdout exclusion and the D0–D6 results are preserved.
 
 ## Data handling (confirmed 2026-12-12)
 

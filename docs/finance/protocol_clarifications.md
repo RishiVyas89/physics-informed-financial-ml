@@ -1,6 +1,6 @@
 # Protocol clarification log
 
-Protocol: `python/finance/f_protocol.json`, id `F-econometrics-v0.1-F0-proposed`, kept unchanged. **CL-1 to CL-5 were approved by decision 5 of the PR #1 review and are part of protocol v1.0** (`python/finance/f_protocol_v1.0.json`; decision log `docs/finance/protocol_v1.0_decision_log.md`). CL-6 (EGARCH centring) is recorded there and was **approved by Researcher 1 on 12 Dec 2026 at 17:52 IST (WhatsApp)**, before he had seen any F3 result. CL-7 to CL-10 (below) still await his acknowledgement.
+Protocol: `python/finance/f_protocol.json`, id `F-econometrics-v0.1-F0-proposed`, kept unchanged. **CL-1 to CL-5 were approved by decision 5 of the PR #1 review and are part of protocol v1.0** (`python/finance/f_protocol_v1.0.json`; decision log `docs/finance/protocol_v1.0_decision_log.md`). CL-6 (EGARCH centring) is recorded there and was **approved by Researcher 1 on 12 Dec 2026 at 17:52 IST (WhatsApp)**, before he had seen any F3 result. CL-7 to CL-10 (below) were acknowledged by Researcher 1 on 12 Dec 2026 at 18:03 IST. CL-11 to CL-17 still await his acknowledgement.
 
 A *clarification* fixes how the code implements a point the protocol states but leaves underspecified. It does not change any model, sample, information set, mapping, loss, test family or decision rule. A change to the protocol would need a new protocol version agreed with Researcher 1 before any scoring.
 
@@ -22,7 +22,9 @@ Every entry here was decided before any model was fitted or scored on the real d
 
 The F0 regression tests (23/23) and the F2 Mathematica cross-check (21/21) still pass with the new environment.
 
-## F3 implementation conventions (recorded 2026-12-12, before any real-data F3 fit; **awaiting Researcher 1's acknowledgement**)
+## F3 implementation conventions (recorded 2026-12-12, before any real-data F3 fit; acknowledged by Researcher 1 on 12 Dec 2026 at 18:03 IST)
+
+**Acknowledged by Researcher 1 on 12 Dec 2026 at 18:03 IST**, as implementation clarifications, in his review of commit f4d44b0. Two separate events: (1) pre-fit documentation: Researcher 2 wrote CL-7 to CL-10 into this file before the real-data F3 run, and they were first committed together with the F3 results in f4d44b0 (17:52:48 IST); (2) later review: Researcher 1 acknowledged them after he had seen those results. The conventions themselves are unchanged.
 
 Protocol v1.0 leaves these details open. Each is fixed here before fitting, verified on synthetic data in `test_f3_synthetic.py` (60/60), and applied identically to every fold and window.
 
@@ -34,6 +36,8 @@ Protocol v1.0 leaves these details open. Each is fixed here before fitting, veri
 | CL-10 | R5 (bounds) and the selection tie-break | ν counts as "at a bound" when it is within 10⁻⁴ of 1.05 or 500 (GED) or of 2.05 or 500 (t). A selection tie means exactly equal inner-validation QLIKE in floating point; it is broken by fewer parameters, then the lower ID | `f3_models.fit_model`, `select` |
 
 ## F5 implementation conventions (recorded 2026-12-12, before any real-data VaR/ES scoring; awaiting Researcher 1's acknowledgement)
+
+Researcher 1's review of 12 Dec 2026, 18:03 IST (of commit f4d44b0) asked F5 to proceed under the existing risk protocol, with all remaining VaR/ES choices documented and frozen before scoring. CL-11 to CL-17 were written here before the real-data scoring run, and F5 was then scored and committed (9e023f4, 18:14 IST) without any change to them. Researcher 1 had not reviewed CL-11 to CL-17 themselves at that point, and they still await his acknowledgement.
 
 Protocol v1.0 (`risk_F5_outline`) leaves these details open. Each was fixed before any real-data VaR/ES was computed and is verified in `test_f5_synthetic.py` (42/42).
 

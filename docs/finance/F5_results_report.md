@@ -11,6 +11,8 @@ Researcher 2, finance stream. Run 2026-12-12 on `research/financial-econometrics
 
 **These backtests are model-adequacy diagnostics.** They are not part of the closed 60-test family, all p-values are unadjusted, and nothing here is confirmatory (CL-17).
 
+**Relation to Researcher 1's review (12 Dec 2026, 18:03 IST).** That review, of the F3 commit f4d44b0, asked F5 to proceed under the existing risk protocol, with all remaining VaR/ES choices documented and frozen before scoring. That is the order followed here: CL-11 to CL-17 were written before the real-data scoring run and were not changed afterwards, and the results were committed in 9e023f4 (18:14 IST). Researcher 1 has not yet reviewed CL-11 to CL-17 themselves; his acknowledgement is pending, and the scoring is not rerun.
+
 ## 1. Run integrity
 
 - **Inputs.** The snapshot's SHA-256 is verified before parsing, and the audited folds agree with the independent plan.

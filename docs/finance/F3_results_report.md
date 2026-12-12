@@ -34,7 +34,7 @@ The MLP D1 forecasts (C5) were read from the private Researcher 1 outputs and we
   - no look-ahead, and state updates at every session;
   - selection and tie-breaking, plus R2 failure handling;
   - the retry and failure rules.
-- **Implementation conventions.** CL-7 to CL-10 were recorded in [protocol_clarifications.md](protocol_clarifications.md) before the real-data fit, and await Researcher 1's acknowledgement:
+- **Implementation conventions.** CL-7 to CL-10 were recorded in [protocol_clarifications.md](protocol_clarifications.md) before the real-data fit. Researcher 1 acknowledged them as implementation clarifications on 12 Dec 2026 at 18:03 IST, after reviewing these results (§10):
   - CL-7: retry vectors for γ and ν;
   - CL-8: the seed for inner-validation forecasts;
   - CL-9: the EGARCH start value;
@@ -215,3 +215,14 @@ Reproduce:
 ```
 
 `run_f3.py` needs the private F2 forecasts, so run `python/finance/run_f2.py` first on a fresh checkout.
+
+## 10. Researcher 1 review (12 Dec 2026, 18:03 IST; reviewed commit f4d44b0)
+
+Researcher 1 accepts the conclusions of this report:
+
+- The single Holm rejection (C2, absolute error, lag 4) is **bandwidth-sensitive**, not robust.
+- There is **no robust evidence of advanced-model superiority** over Gaussian GARCH(1,1).
+- The F3-selected model's deterioration against GARCH(1,1) is **descriptive**.
+- GARCH-t's QLIKE improvement is **exploratory only**, outside the primary family.
+
+The F3 selection rule and the 60-test family are unchanged. This section was added after the review; nothing above it was changed in substance, apart from noting the CL-7 to CL-10 acknowledgement in §1.
