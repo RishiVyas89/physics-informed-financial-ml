@@ -8,7 +8,7 @@ Researcher 2, finance stream.
 | 2 | 123a0e8 | reviewed by Researcher 1 on 12 Dec 2026, 19:48 IST: approved with amendments 1–7 |
 | 3 | this file | amendments 1–7 incorporated; feature timing verified (§3.1); numerics frozen (§8) |
 
-**Status:** no GARCH-X has been fitted to real data, and no physics feature has been scored against any F4 outcome. Revision 3 is committed before the first real-data fit. **The feature timing in the snapshot differs from what revision 2 stated (§3.1), so the real-data run waits for Researcher 1 to confirm the timing convention in §3.2.**
+**Status:** no GARCH-X has been fitted to real data, and no physics feature has been scored against any F4 outcome. Revision 3 is committed before the first real-data fit. **The feature timing in the snapshot differs from what revision 2 stated (§3.1).** The §3.2 convention ("proposed timing") was confirmed through Researcher 2 on 12 Dec 2026, after commit 22a5aa4 and before any real-data F4 fit; the ML-matched alternative was not chosen.
 
 ## 1. Question and comparator
 
@@ -58,7 +58,7 @@ zₜ is the standardised regressor *for* session t, which must be known at the e
 
 **Revision 2 was wrong about Hurst.** It stated that `hurst_*` at row p uses r[p−w+1 .. p]. That is the original builder's convention, before the combined pipeline's shift. Revision 2's rule was "σ²ₜ uses feature row t − 1". Applied to the snapshot, that rule would make every physics regressor end at r_{t−2} while GX-RV ends at r_{t−1}: the physics features would be one session staler than the information set allows, and staler than the conventional control. No real-data fit was made under revision 2.
 
-### 3.2 F4 timing convention (proposed; awaiting Researcher 1's confirmation)
+### 3.2 F4 timing convention (confirmed 12 Dec 2026, before any real-data fit)
 
 **Rule: every regressor for σ²ₜ is computed over a window that ends at r_{t−1}, the last return in F_{t−1}.**
 
@@ -193,6 +193,6 @@ All arms share the fold, M window, estimator, bounds, start rule, optimiser star
 
 Then, on real data and per fold: an independent Mathematica refit of GX-H, GX-PE, GX-D and GX-RV, with parameters, log-likelihoods and forecasts compared.
 
-## 10. Decision requested before fitting
+## 10. Decision before fitting
 
-**Confirm the §3.2 timing convention:** every regressor's window ends at r_{t−1} (physics row t; RV22 row t − 1), with no double lag.
+**Confirmed:** the §3.2 timing convention, in which every regressor's window ends at r_{t−1} (physics row t; RV22 row t − 1), with no double lag. Confirmed on 12 Dec 2026, after commit 22a5aa4, before any real-data fit.
