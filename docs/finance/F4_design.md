@@ -189,6 +189,8 @@ All arms share the fold, M window, estimator, bounds, start rule, optimiser star
 - The frozen-feature analytic path equals Monte Carlo under a frozen regressor.
 - The exact AR(1) expectation formula in §4 matches simulation (so that the approximation is stated correctly).
 
+**Synthetic validation status (after commit 4e31ed7, before any real-data fit):** implemented in [f4_models.py](../../python/finance/f4_models.py) and [test_f4_synthetic.py](../../python/finance/test_f4_synthetic.py), **28/28 pass** (`results/tables/finance/f4_python_synthetic.json`). The δ = 0 checks give: recursion bit-identical to B4; parameters 7.5×10⁻⁵ relative from arch's optimum (limit 10⁻⁴) and log-likelihood 4.6×10⁻⁷ (limit 10⁻⁶), with the F4 optimum never worse than arch's; forecasts within 3×10⁻¹⁶; secondary mapping and start value identical. δ is recovered (mean 0.492 against 0.5 over 8 replications), and the sandwich standard error is consistent with the replication spread (ratio 1.22). No design value was changed after the tests.
+
 Then, on real data and per fold: an independent Mathematica refit of GX-H, GX-PE, GX-D and GX-RV, with parameters, log-likelihoods and forecasts compared.
 
 ## 10. Decision requested before fitting
